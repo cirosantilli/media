@@ -12,6 +12,32 @@
   ]
 },
 {
+  "host": "beisbol-del-mundo.com",
+  "archive": "https://web.archive.org/web/20110202113807/http://beisbol-del-mundo.com/",
+  "comms": "https://web.archive.org/web/20110202113821/http://beisbol-del-mundo.com/posiciones.js",
+  "commsType": "js-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20110202113807/http://beisbol-del-mundo.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "216.147.72.253"
+  ]
+},
+{
+  "host": "breakingafghannews.com",
+  "archive": "https://web.archive.org/web/20110207221611/http://breakingafghannews.com/",
+  "comms": "https://web.archive.org/web/20110207221630/http://breakingafghannews.com/broadcast.js",
+  "commsType": "js-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20110207221611/http://breakingafghannews.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "69.161.146.88"
+  ]
+},
+{
   "host": "cyhiraeth-intlnews.com",
   "archive": "https://web.archive.org/web/20110129052403/http://www.cyhiraeth-intlnews.com/",
   "comms": "https://web.archive.org/web/20110129052501/http://www.cyhiraeth-intlnews.com/cyber.jar",
@@ -72,6 +98,19 @@
   ]
 },
 {
+  "host": "farsinewsreport.com",
+  "archive": "https://web.archive.org/web/20120722013151/http://www.farsinewsreport.com/",
+  "comms": "https://web.archive.org/web/20130926131446/http://farsinewsreport.com/newsdesk.js",
+  "commsType": "js-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20120722013151/http://www.farsinewsreport.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "69.161.133.41"
+  ]
+},
+{
   "host": "financecentraltoday.com",
   "archive": "https://web.archive.org/web/20110203041325/http://financecentraltoday.com/",
   "comms": "https://web.archive.org/web/20110203041347/http://financecentraltoday.com/report.jar",
@@ -93,6 +132,19 @@
   ],
   "commsAt": [
     "https://web.archive.org/web/20110203072201/http://firstnewssource.com/"
+  ]
+},
+{
+  "host": "futbolentodoelmundo.com",
+  "archive": "https://web.archive.org/web/20110208022108/http://futbolentodoelmundo.com/",
+  "comms": "https://web.archive.org/web/20110208022127/http://futbolentodoelmundo.com/futbol.js",
+  "commsType": "js-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20110208022108/http://futbolentodoelmundo.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "64.78.29.165"
   ]
 },
 {
@@ -189,6 +241,19 @@
   ]
 },
 {
+  "host": "intlnewsmart.com",
+  "archive": "https://web.archive.org/web/20110202053432/http://intlnewsmart.com/",
+  "comms": "https://web.archive.org/web/20110202053850/http://intlnewsmart.com/headline.js",
+  "commsType": "js-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20110202053432/http://intlnewsmart.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "64.177.80.17"
+  ]
+},
+{
   "host": "iranfootballsource.com",
   "archive": "https://web.archive.org/web/20110202091611/http://iranfootballsource.com/",
   "comms": "https://web.archive.org/web/20110202091901/http://iranfootballsource.com/futbol.js",
@@ -249,6 +314,19 @@
   ]
 },
 {
+  "host": "mideastgulfnews.com",
+  "archive": "https://web.archive.org/web/20110201133416/http://mideastgulfnews.com/",
+  "comms": "https://web.archive.org/web/20110201133901/http://mideastgulfnews.com/gulfnews.js",
+  "commsType": "js-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20110201133416/http://mideastgulfnews.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "69.161.132.39"
+  ]
+},
+{
   "host": "mideasttoday.net",
   "archive": "https://web.archive.org/web/20100923090646/http://mideasttoday.net/",
   "comms": "https://web.archive.org/web/20100923092301/http://mideasttoday.net/mideast.jar",
@@ -261,6 +339,19 @@
   ]
 },
 {
+  "host": "my-weather-and-news.com",
+  "archive": "https://web.archive.org/web/20110210124501/http://my-weather-and-news.com/",
+  "comms": "https://web.archive.org/web/20110210124643/http://my-weather-and-news.com/temp.js",
+  "commsType": "js-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20110210124501/http://my-weather-and-news.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "74.52.238.25"
+  ]
+},
+{
   "host": "mynepalnews.com",
   "archive": "https://web.archive.org/web/20110203000411/http://mynepalnews.com/",
   "comms": "https://web.archive.org/web/20110204143500/http://mynepalnews.com:80/nepali.jar",
@@ -270,6 +361,19 @@
   ],
   "commsAt": [
     "https://web.archive.org/web/20110203000411/http://mynepalnews.com/"
+  ]
+},
+{
+  "host": "negus-nek-news.com",
+  "archive": "https://web.archive.org/web/20110207203645/http://negus-nek-news.com/",
+  "comms": "https://web.archive.org/web/20110207203739/http://negus-nek-news.com/worldnews.js",
+  "commsType": "js-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20110207203645/http://negus-nek-news.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "216.120.253.142"
   ]
 },
 {
@@ -321,6 +425,19 @@
   ]
 },
 {
+  "host": "newsworthynow.com",
+  "archive": "https://web.archive.org/web/20110208071938/http://newsworthynow.com/",
+  "comms": "https://web.archive.org/web/20110208071950/http://newsworthynow.com/stories.js",
+  "commsType": "js-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20110208071938/http://newsworthynow.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "69.5.28.141"
+  ]
+},
+{
   "host": "opensourcenewstoday.com",
   "archive": "https://web.archive.org/web/20100930152116/http://www.opensourcenewstoday.com/",
   "comms": "https://web.archive.org/web/20110202050322/http://opensourcenewstoday.com/breaking.jar",
@@ -369,6 +486,19 @@
   ]
 },
 {
+  "host": "scatterednews.com",
+  "archive": "https://web.archive.org/web/20110128191739/http://scatterednews.com/",
+  "comms": "https://web.archive.org/web/20110128191828/http://scatterednews.com/js/ajax2.js",
+  "commsType": "js-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20110128191739/http://scatterednews.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "161.58.44.20"
+  ]
+},
+{
   "host": "segomonews.com",
   "archive": "https://web.archive.org/web/20110131054130/http://segomonews.com/",
   "comms": "https://web.archive.org/web/20110131054332/http://segomonews.com/myjar.jar",
@@ -411,6 +541,19 @@
     "title": "축구 리그",
     "imgDate": "2011-07-05T13:39"
   }
+},
+{
+  "host": "sportsandtravelnews.com",
+  "archive": "https://web.archive.org/web/20110210112920/http://sportsandtravelnews.com/",
+  "comms": "https://web.archive.org/web/20110210113507/http://sportsandtravelnews.com/letstravel.js",
+  "commsType": "js-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20110210112920/http://sportsandtravelnews.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "69.161.128.79"
+  ]
 },
 {
   "host": "sportsnewsfinder.com",
@@ -482,6 +625,19 @@
   ],
   "commsAt": [
     "https://web.archive.org/web/20110208191615/http://wiredworldnews.com/"
+  ]
+},
+{
+  "host": "wok-news.com",
+  "archive": "https://web.archive.org/web/20110209072407/http://wok-news.com/",
+  "comms": "https://web.archive.org/web/20110209072449/http://wok-news.com/wn.js",
+  "commsType": "js-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20110209072407/http://wok-news.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "206.217.192.118"
   ]
 },
 {
@@ -4437,6 +4593,39 @@
   "commsType": "jar-bandwidth-meter",
   "commsAt": [
     "https://web.archive.org/web/20110207210023/http://nejadnews.com/"
+  ]
+},
+{
+  "ip": "208.254.39.135",
+  "host": "pc-games-4u.com",
+  "archive": "https://web.archive.org/web/20110207132327/http://pc-games-4u.com/",
+  "comms": "https://web.archive.org/web/20110207132412/http://pc-games-4u.com/gamespeed.jar",
+  "commsType": "jar-bandwidth-meter-no-bw-properties",
+  "commsAt": [
+    "https://web.archive.org/web/20110207132327/http://pc-games-4u.com/"
+  ]
+},
+{
+  "ip": "208.254.39.137",
+  "host": "worldheadlinesnow.com",
+  "archive": "https://web.archive.org/web/20110210031518/http://worldheadlinesnow.com/home.html",
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "208.254.39.137"
+  ]
+},
+{
+  "ip": "208.254.39.140",
+  "host": "moneytreeinternationalnews.com",
+  "archive": "https://web.archive.org/web/20110202113627/http://moneytreeinternationalnews.com/",
+  "comms": "https://web.archive.org/web/20110202113640/http://moneytreeinternationalnews.com/moneytree.js",
+  "commsType": "js-polling-xml",
+  "commsAt": [
+    "https://web.archive.org/web/20110202113627/http://moneytreeinternationalnews.com/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "208.254.39.140"
   ]
 },
 {

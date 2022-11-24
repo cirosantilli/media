@@ -3,6 +3,8 @@
 
 Reads .js files from the supplied paths, or from the main archive dump by
 default. Writes inventory.json, summary.json, and endpoints.csv under ./js.
+For password-only clients, ui_type describes the login form and obfuscation_type
+uses the collectionListener name (ip or Afk). Readable scripts use no-obfuscation.
 """
 
 import argparse
@@ -28,6 +30,10 @@ MESSAGING = {
     'display_div_render': re.compile(r'\bgetElementById\s*\(\s*displayDiv\s*\)\s*\.\s*innerHTML\s*='),
     'http_client': re.compile(r'\bXMLHttpRequest\b'),
 }
+LOGIN_FORM = re.compile(r'<form\b[^>]*\bfunc1\s*\([^>]*>.*?</form\s*>', re.I | re.S)
+LOGIN_BUTTON = re.compile(r'<a\b[^>]*\bfunc1\s*\(', re.I)
+WHITE_PROMPT = re.compile(r"""<font\b[^>]*\bcolor\s*=\s*['"]?white\b[^>]*>[^<]*_loginPrompt\b""", re.I)
+FUNCTION_NAME = re.compile(r'\bfunction\s+([\w$]+)\s*\(')
 CONTENT_TRANSPORT = {
     'http_client': re.compile(r'\bXMLHttpRequest\b'),
     'poll_timer': re.compile(r'\bsetInterval\s*\('),
@@ -60,6 +66,33 @@ SCRIPT_SRC = re.compile(r"""\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", re
 POLLING_SETUP = re.compile(
     r"""\{\s*(\w+)\s*:\s*['"]([^'"\s<>]*?/[^'"\s<>]+)['"]\s*,\s*(\w+)\s*:\s*['"]([\w-]+)['"]"""
 )
+
+
+def password_ui_type(text):
+    """Inspect rows in the login form only, ignoring tables in the inbox and composer."""
+    for match in LOGIN_FORM.finditer(text):
+        form = match[0]
+        password = MESSAGING['password_input'].search(form)
+        if not password:
+            continue
+        button = LOGIN_BUTTON.search(form, password.end())
+        if not button:
+            continue
+        # The HTML can be split across concatenated JavaScript string literals.
+        if re.search(r'</?tr\b', form[password.end():button.start()], re.I):
+            return 'vertical'
+        if re.search(r'<tr\b', form[:password.start()], re.I):
+            return 'horizontal-white' if WHITE_PROMPT.search(form[:password.start()]) else 'horizontal'
+    return 'unknown'
+
+
+def password_obfuscation_type(text):
+    """Identify the variant by the declared name of collectionListener."""
+    listeners = set(FUNCTION_NAME.findall(text)) & {'collectionListener', 'ip', 'Afk'}
+    if len(listeners) != 1:
+        return 'unknown'
+    name = listeners.pop()
+    return 'no-obfuscation' if name == 'collectionListener' else name
 
 
 def password_endpoints(text, source, site):
@@ -149,6 +182,7 @@ def inspect(path, page_cache=None):
     if all(pattern.search(text) for pattern in MESSAGING.values()):
         _, _, site = archive_location(path)
         summary.update(client_family='js-password-only', client_family_evidence=list(MESSAGING),
+                       ui_type=password_ui_type(text), obfuscation_type=password_obfuscation_type(text),
                        endpoints=password_endpoints(text, path, site))
         return summary
 
@@ -195,13 +229,16 @@ def main():
             reports.append(inspect(path, endpoint_pages))
         except OSError as error:
             reports.append({'file': str(path), 'error': str(error)})
-    families = Counter(row['client_family'] for row in reports if 'client_family' in row)
+
+    def counts(field):
+        return dict(sorted(Counter(row[field] for row in reports if field in row).items()))
+
     summary = {
         'files': len(reports),
-        'client_families': dict(sorted(families.items())),
-        'content_response_formats': dict(sorted(Counter(
-            row['response_format'] for row in reports if 'response_format' in row
-        ).items())),
+        'client_families': counts('client_family'),
+        'password_ui_types': counts('ui_type'),
+        'password_obfuscation_types': counts('obfuscation_type'),
+        'content_response_formats': counts('response_format'),
         'errors': sum('error' in row for row in reports),
     }
     args.output.mkdir(parents=True, exist_ok=True)

@@ -2,7 +2,9 @@
 """Classify archived site captures offline. Run classify.py --help for the layout and metric."""
 import argparse
 from collections import defaultdict
+from datetime import datetime, timedelta
 import hashlib
+from io import BytesIO
 import json
 from os.path import relpath
 from pathlib import Path
@@ -11,6 +13,7 @@ import sys
 import threading
 from typing import NamedTuple
 from urllib.parse import urlsplit
+from zipfile import ZipFile
 
 from bs4 import BeautifulSoup, Comment
 import js as JS
@@ -18,13 +21,36 @@ import jar as JAR
 import swf as SWF
 
 REFERENCE_DUMP = Path(__file__).resolve().parents[2] / 'cia-2010-websites-dump'
-CLIENT_VERSION = 4
+CLIENT_VERSION = 5
 HIT_SCORE = .85
-POLICY = 'heuristic-v5 (maximum matched rule score; not a calibrated probability)'
+POLICY = 'heuristic-v8 (highest single or combined rule score, uncalibrated)'
 
 
 def bytes_hash(data):
     return hashlib.sha256(data).hexdigest()
+
+
+# Derived from purlicue-news.com, also reproduced on terrain-news.com and
+# kings-game.net. Compare bytecode only, so this is evidence of shared code,
+# not proof that constant-pool values or server behavior are identical.
+METER_REFERENCE = 'purlicue-news.com/20110201122820/netspeed.jar'
+METER_SIGNATURE = '90f9afd10e263edfeddbdce6164b79514a1d2e085815fbc73405cc3d143cc4f0'
+
+
+def meter_signature(raw):
+    """Fingerprint a seven-class meter after JAR.inspect has checked its limits."""
+    groups = []
+    with ZipFile(BytesIO(raw)) as archive:
+        for entry in archive.infolist():
+            if not entry.filename.endswith('.class'):
+                continue
+            cf = JAR.ClassFile(archive.read(entry))
+            # Only these two constructors contain site-specific defaults.
+            configurable = cf.parent in ('java/applet/Applet', 'java/lang/Thread')
+            bodies = [hashlib.sha256(m['code']).digest() for m in cf.methods
+                      if m['code'] and not (configurable and m['name'] == '<init>')]
+            groups.append(hashlib.sha256(b''.join(sorted(bodies))).digest())
+    return bytes_hash(b''.join(sorted(groups)))
 
 
 JS_TOKEN = re.compile(r'''"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|[A-Za-z_$][\w$]*|\s+|.''', re.S)
@@ -125,6 +151,10 @@ class Fingerprints:
                         result.update(hit_probability=.98, assessment='Distinctive recovered messaging/authenticated client family.')
                     elif family in ('jar-content-transport', 'jar-js-content-transport'):
                         result.update(hit_probability=.85, assessment='Known encrypted content-transport family; standalone messaging not established.')
+                    elif (family == 'jar-legacy-bandwidth-meter' and summary['classes'] == 7
+                          and not summary['errors'] and meter_signature(raw) == METER_SIGNATURE):
+                        result.update(rule='jar_meter_code', hit_probability=.75, reference=METER_REFERENCE,
+                                      assessment='83 method bodies match the seven-class meter after excluding two configurable constructors.')
                     elif family in ('jar-bandwidth-meter', 'jar-legacy-bandwidth-meter', 'jar-weather-client'):
                         result.update(hit_probability=.50, assessment='Known meter/weather client pattern; not sufficient evidence of covert messaging.')
                 elif kind == 'swf':
@@ -188,15 +218,19 @@ LAYOUT = ('wrap defines the size of the website', 'topbanner defines the size of
 
 
 REFERENCES = {
+    'psd_page': 'intlnewsmart.com/20110202053432/index.html; webofcheer.com/20110207150839/index.html',
+    'psd_page2_grid': 'abbozzo.net/20101228230643/index.html',
     'annotated_wrappage': 'venabucear.com/20090402140341/index.html',
     'annotated_subpages': 'www.24hoursprimenews.com/20090629065757/africa.html',
     'annotated_torso': 'www.ecobeatnews.com/20101114084050/index.html',
     'regional_feed_nav': 'kairuafricanews.com/20110207183512/index.html',
+    'world_news_nav': 'cityworldnewsnow.com/20110207135755/index.html',
     'html_applet_cabbase': 'newsworldsite.com/20110208071937/index.html',
     'annotated_feed': 'kickofffootballnews.com/20100512232625/rss_football.html',
     'css_feed_colors': 'outdooractivesports.com/20110202113838/style.css',
     'css_list_chroma': 'worldnewsandent.com/20110210043932/news.css',
-    'css_bullet_layout': 'capture-nature.com/20110201104831/photo.css; starwarsweb.net/20101230033457/force.css',
+    'css_bullet': 'starwarsweb.net/20101230033457/force.css',
+    'css_bullet_layout': 'capture-nature.com/20110201104831/photo.css',
     'css_layout': 'd-words.com/20110207095308/docnews.css',
     'js_mount_and_init': 'classymotors.net/20110106000954/index.html',
     'servlet_iframe_poll': 'www.sabiostrategies.com/20100127023557/index.html',
@@ -211,7 +245,7 @@ def css_matches(text):
     layout = [comment for comment in LAYOUT if comment in comments]
     matches = []
     if BULLET in comments:
-        matches.append(Match('css_bullet_layout', .88 if len(layout) >= 2 else .65,
+        matches.append(Match('css_bullet_layout' if layout else 'css_bullet', .88 if len(layout) >= 2 else .65,
                              'CSS comments: ' + ' | '.join([BULLET, *layout])))
     elif len(layout) >= 3:
         matches.append(Match('css_layout', .65, 'CSS comments: ' + ' | '.join(layout)))
@@ -224,6 +258,26 @@ def css_matches(text):
             and re.search(r'#infofeed\b|\.wireframemenu\b', rules)):
         matches.append(Match('css_feed_colors', .88, 'Commented #3b433a background and double #2f422d border with the feed/menu selector'))
     return matches
+
+
+def meter_layout_match(captures):
+    """Require two independent fingerprints from the same period on one site."""
+    dated = []
+    for rule, stamp, path in captures:
+        if rule not in ('jar_meter_code', 'css_bullet_layout'):
+            continue
+        try:
+            when = datetime.strptime(stamp, '%Y%m%d%H%M%S')
+        except (TypeError, ValueError):
+            continue
+        dated.append((when, rule, path))
+    dated.sort()
+    # The closest cross-rule pair must be adjacent in timestamp order.
+    for (start, first, a), (end, second, b) in zip(dated, dated[1:]):
+        if first != second and end - start <= timedelta(days=31):
+            return Match('meter_with_css', .90,
+                         'Matching meter code and CSS bullet and layout comments captured within 31 days'), [a, b]
+    return None
 
 
 # Common authoring tools indicate candidates only. Their scores never add up.
@@ -243,14 +297,95 @@ HOSTING_SETUP_MESSAGE = re.compile(
 
 
 # Cheap prefilter for the full DOM checks, including interior content pages.
-LAYOUT_MARKUP = re.compile(r'ends?_wrappage|ends_subpages|torsocontainer|rss_english_news_africa|rssfeedtitle', re.I)
+LAYOUT_MARKUP = re.compile(r'ends?_wrappage|ends_subpages|torsocontainer|rss_english_news_africa|rssfeedtitle|AP\s+Top\s+Headlines', re.I)
 REGIONAL_FEEDS = [f'rss_english_news_{region}.html' for region in
                   ('africa', 'centralafrica', 'eastafrica', 'northafrica', 'westafrica')]
+WORLD_FEEDS = ('Yahoo', 'AP Top Headlines', 'BBC News', 'CBC', 'CTV', 'Google News',
+               "Int'l Herald Tribune", 'UN News Center', 'NPR')
+WORLD_NEWS_LINKS = (
+    ('CNN - Cable News Network', 'http://www.cnn.com/'),
+    ('Guardian Unlimited', 'http://www.guardian.co.uk/'),
+    ('International Herald Tribune', 'http://www.iht.com/'),
+    ('Reuters', 'http://www.reuters.com/'),
+    ('Yahoo News', 'http://news.yahoo.com/'),
+    ('News.com.au', 'http://www.news.com.au/'),
+    ('Topix', 'http://www.topix.com/'),
+    ('Radio Netherlands', 'http://www.radionetherlands.nl/'),
+    ('Der Spiegel', 'http://www.spiegel.de/international/'),
+    ('EuroNews', 'http://www.euronews.net/'),
+    ('France 24', 'http://www.france24.com/'),
+    ('CTV News', 'http://www.ctv.ca/news'),
+    ('Sky News', 'http://news.sky.com/'),
+)
+
+
+def world_news_nav(soup):
+    # City World News has additional entries interleaved in both lists.
+    # Keep the order and the link destinations, ignoring icons and descriptions.
+    def ordered(expected, items):
+        remaining = iter(items)
+        return all(value in remaining for value in expected)
+
+    feeds = directory = False
+    for menu in soup.find_all('ul'):
+        targets = defaultdict(list)
+        links = []
+        for a in menu.find_all('a', href=True):
+            label = ' '.join(a.get_text(' ', strip=True).split())
+            href = a['href'].strip()
+            links.append((label, href))
+            target = a.get('target', '').strip()
+            if target and not target.startswith('_') and re.fullmatch(r'(?:\./|/)?[\w-]+\.html?', href, re.I):
+                targets[target].append(label)
+        feeds |= any(ordered(WORLD_FEEDS, labels) for labels in targets.values())
+        directory |= ordered(WORLD_NEWS_LINKS, links)
+    if feeds:
+        detail = 'Nine ordered local RSS links from Yahoo to NPR share one target'
+        if directory:
+            detail += ', plus 13 ordered news links with matching labels and URLs'
+        return Match('world_news_nav', .90 if directory else .65, detail)
+
+
+PSD_EXPORT = re.compile(
+    r'(?:ImageReady|Save for Web)\s+(?:Slices|Preload Script)\s*'
+    r'\(([^()\r\n]+?)\.psd(?:\s*-\s*Slices:.*?)?\)', re.I)
+PAGE_NAME = re.compile(r'(?:pg|page)[12][a-c]?', re.I)
+
+
+def photoshop_matches(soup):
+    """An exported title and its PSD name are a single piece of evidence."""
+    title = soup.title.get_text(strip=True) if soup.title else ''
+    for comment in soup.find_all(string=lambda node: isinstance(node, Comment)):
+        source = PSD_EXPORT.fullmatch(comment.strip())
+        if not source:
+            continue
+        stem = source[1]
+        same = title.casefold() == stem.casefold()
+        detail = stem + '.psd' + (f' matches <title>{title}</title>' if same else '')
+        if not PAGE_NAME.fullmatch(stem):
+            yield Match('psd_source', .30 if same else .20, detail)
+            continue
+        yield Match('psd_page', .65 if same else .40, detail)
+        # page2.psd also occurs on unrelated pages. Compare the banner and
+        # column boundaries of the very next table, including their order.
+        if stem.lower() != 'page2':
+            continue
+        table = comment.find_next_sibling()
+        if table is None or table.name != 'table' or table.get('width') != '780':
+            continue
+        sizes = [(img.get('width'), img.get('height')) for img in table.find_all('img')]
+        banner = [('195', height) for height in ('100', '99', '100') for _ in range(4)]
+        columns = [width for width, height in sizes if height == '1']
+        if sizes[:12] == banner and columns == '9 186 55 9 131 195 32 9 144 10'.split():
+            yield Match('psd_page2_grid', .88, 'page2.psd, 4 x 3 banner (195 wide, heights 100/99/100), '
+                        'spacer widths ' + ', '.join(columns))
 
 
 def layout_matches(soup):
     comments = {' '.join(c.lower().split()) for c in soup.find_all(string=lambda node: isinstance(node, Comment))}
     matches = []
+    if nav := world_news_nav(soup):
+        matches.append(nav)
     for wrapper, closing, rule, score in (
             ('wrappage', {'ends_wrappage', 'end_wrappage'}, 'annotated_wrappage', .88),
             ('subpages', {'ends_subpages'}, 'annotated_subpages', .70)):
@@ -366,7 +501,8 @@ def html_evidence(data, soup=None):
     if re.search(rb'<title\b[^>]*>\s*(?:Wayback Machine|Welcome to the US Petabox)\s*</title>|Wayback Machine.{0,100}has not archived|This URL has been excluded from the Wayback Machine', data[:16384], re.I):
         return markers, [], 'Archive error page'
     layout = LAYOUT_MARKUP.search(text)
-    if (markers['jar'] or layout or SHARED_HOST_LINK.search(text)
+    psd = PSD_EXPORT.search(text)
+    if (markers['jar'] or layout or psd or SHARED_HOST_LINK.search(text)
             or re.search(r'<form\b|\bdisplayDiv\s*=|/servlet/|<style\b|merchantquest\.net', text, re.I)):
         if soup is None:
             soup = BeautifulSoup(data, 'html.parser')
@@ -374,6 +510,8 @@ def html_evidence(data, soup=None):
             matches.extend(html_jar_matches(soup) or [Match('jar_text_mention', .10, '.jar appears in page source')])
         if layout:
             matches.extend(layout_matches(soup))
+        if psd:
+            matches.extend(photoshop_matches(soup))
         for style in soup.find_all('style'):
             matches.extend(css_matches(style.get_text()))
         for form in soup.find_all('form'):
@@ -421,10 +559,12 @@ def html_evidence(data, soup=None):
     return markers, list(dict.fromkeys(matches)), None
 
 
-def classify_html(data):
+def classify_html(data, *, collect_matches=None):
     """The scanner also needs the parsed homepage to extract links."""
     soup = BeautifulSoup(data, 'html.parser')
     markers, matches, excluded = html_evidence(data, soup)
+    if collect_matches is not None:
+        collect_matches.extend(matches)
     title = soup.title.get_text(' ', strip=True) if soup.title else ''
     score = None if excluded else max((m.score for m in matches), default=0.0)
     reasons = [f'{m.rule}: {m.detail}' for m in matches] or [excluded or 'No distinctive HTML fingerprint']
@@ -462,12 +602,18 @@ def captures(stamps, extras, root):
             yield path
 
 
-def read_manifest(root):
+def read_manifest(root, selected=None):
     """Look up actual HTTP metadata and reattach hashed paths to their original hosts."""
     by_path = {}
     extras = defaultdict(set)
-    manifest = root / 'meta.json'
-    if manifest.is_file():
+    legacy = root / 'meta.json'
+    manifests = [legacy] if legacy.is_file() else (
+        host / 'meta.json' for host in root.iterdir()
+        if not host.name.startswith('.') and (selected is None or site_name(host.name) in selected)
+        and not host.is_symlink() and host.is_dir())
+    for manifest in manifests:
+        if manifest.is_symlink() or not manifest.is_file():
+            continue
         for replay, entry in json.loads(manifest.read_text()).items():
             if not isinstance(entry, dict) or 'path' not in entry:
                 continue
@@ -520,11 +666,12 @@ def inspect_capture(path, metadata, fp):
         detail += ', reference ' + result['reference']
     if 'matching_functions' in result:
         detail += f", {result['matching_functions']} matching functions"
-    return kind, [Match(kind + '_family', result['hit_probability'], detail)], None
+    return kind, [Match(result.get('rule', kind + '_family'), result['hit_probability'], detail)], None
 
 
 def report_site(site, paths, by_path, root, fp):
     evidence = defaultdict(list)
+    dated = []
     counts = defaultdict(int)
     notes = defaultdict(list)
     for path in paths:
@@ -542,6 +689,13 @@ def report_site(site, paths, by_path, root, fp):
             notes[note].append(rel)
         for match in matches:
             evidence[match].append(rel)
+            if match.rule in ('jar_meter_code', 'css_bullet_layout'):
+                stamp = (metadata[3].split('/web/', 1)[1][:14] if metadata[3] else rel.split('/')[1])
+                dated.append((match.rule, stamp, rel))
+    combined = meter_layout_match(dated)
+    if combined:
+        match, sources = combined
+        evidence[match].extend(sources)
     score = max((m.score for m in evidence), default=0)
     label = ('HIT' if score >= HIT_SCORE else 'MISS') if counts else 'UNASSESSED'
     display = f'{score:.2f}' if counts else '-'
@@ -568,7 +722,7 @@ def main():
         'Apex and www captures share one verdict, including when either directory is passed alone. Other subdomains keep their own verdicts. '
         f'HIT requires {HIT_SCORE:.2f}; MISS means the available bytes did not reach that threshold. '
         'Scores are heuristic evidence weights. Repeated captures do not increase a score.'))
-    parser.add_argument('directory', type=Path, help='collection (meta.json or HOST/TIMESTAMP directories), or one HOST directory')
+    parser.add_argument('directory', type=Path, help='collection of HOST/TIMESTAMP directories with optional HOST/meta.json, or one HOST directory')
     parser.add_argument('--domains-file', metavar='FILE', help='only classify these hosts in a collection, one per line (- reads stdin)')
     parser.add_argument('--reference-dump', type=Path, default=REFERENCE_DUMP,
                         help='known reference dump for normalized JavaScript comparisons')
@@ -578,6 +732,11 @@ def main():
         parser.error(f'not a directory: {directory}')
     stamps = timestamps(directory)
     single = bool(stamps) or ((directory.parent / 'meta.json').is_file() and not (directory / 'meta.json').is_file())
+    if not single and (directory / 'meta.json').is_file():
+        # A host can contain only errors or hashed captures. A legacy root
+        # instead contains host subdirectories alongside its combined index.
+        single = not any(p.is_dir() and not p.name.startswith('.') and timestamps(p)
+                         for p in directory.iterdir() if not p.is_symlink())
     root = directory.parent if single else directory
     selected = {site_name(directory.name)} if single else None
     if args.domains_file is not None:
@@ -585,7 +744,7 @@ def main():
             parser.error('--domains-file requires a collection directory')
         lines = sys.stdin if args.domains_file == '-' else Path(args.domains_file).read_text().splitlines()
         selected = {site_name(line.strip()) for line in lines if line.strip()}
-    by_path, extras = read_manifest(root)
+    by_path, extras = read_manifest(root, selected)
     sites = defaultdict(list)
     for folder in root.iterdir():
         site = site_name(folder.name)
@@ -608,7 +767,7 @@ def main():
     if len(fp.messaging_functions) != 2 or len(fp.content) != 4:
         print('Some reference files for normalized JavaScript comparison are missing from ' + str(args.reference_dump), file=sys.stderr)
     results = defaultdict(list)
-    print(f'Hit threshold {HIT_SCORE:.2f} (highest matched rule per site, including www). MISS is below threshold. UNASSESSED means no usable HTML, CSS or client.')
+    print(f'Hit threshold {HIT_SCORE:.2f} (highest single or combined rule per site, including www). MISS is below threshold. UNASSESSED means no usable HTML, CSS or client.')
     for host, stamps in sorted(sites.items()):
         label, score, coverage = report_site(host, captures(sorted(stamps), sorted(hashed[host]), root), by_path, root, fp)
         results[label].append((host, score, coverage))
