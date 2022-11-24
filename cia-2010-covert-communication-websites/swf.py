@@ -127,11 +127,10 @@ def unpack_swf(raw):
     return data, pos + r.pos, meta
 
 
-def parse_tags(data, base, scope="root", depth=0):
+def iter_tags(data, base, scope="root", depth=0):
     if depth > 32:
         raise ValueError("excessive sprite nesting")
     r = Reader(data, base)
-    result = []
     while r.pos < len(data):
         offset = base + r.pos
         header = r.u2()
@@ -142,17 +141,21 @@ def parse_tags(data, base, scope="root", depth=0):
         payload = r.take(length)
         tag = dict(code=code, name=TAGS.get(code, f"Tag{code}"), offset=offset,
                    payload_offset=start, size=length, scope=scope, sha256=sha(payload), data=payload)
-        result.append(tag)
         if code == 39:
             sr = Reader(payload, start)
             sprite_id, frames = sr.u2(), sr.u2()
             tag.update(sprite_id=sprite_id, frame_count=frames)
-            result.extend(parse_tags(payload[4:], start+4, f"{scope}/sprite:{sprite_id}", depth+1))
+        yield tag
+        if code == 39:
+            yield from iter_tags(payload[4:], start+4, f"{scope}/sprite:{sprite_id}", depth+1)
         if code == 0:
             if any(r.take(len(data)-r.pos)):
                 raise ValueError("nonzero bytes after End tag")
             break
-    return result
+
+
+def parse_tags(data, base, scope="root", depth=0):
+    return list(iter_tags(data, base, scope, depth))
 
 
 def parse_actions(data, base=0, pool=None, depth=0):
@@ -427,21 +430,29 @@ def configuration(path, strings, blocks, shape):
                 recognized_family_protocol=protocol)
 
 
-def inspect(path):
+def inspect(path, *, include_tags=True):
     raw = path.read_bytes()
     data, pos, meta = unpack_swf(raw)
-    tags = parse_tags(data[pos:], pos)
+    tag_counts = collections.Counter()
+    tag_records = []
+    action_tags = []
     exports = {}
-    for t in tags:
+    warnings = []
+    for t in iter_tags(data[pos:], pos):
+        tag_counts[t["name"]] += 1
+        if include_tags:
+            tag_records.append({k: v for k, v in t.items() if k != "data"})
+        if t["code"] in (12, 59):
+            action_tags.append(t)
+        if t["code"] in (7, 34, 70, 72, 82) or (t["code"] == 26 and t["data"] and t["data"][0] & 128):
+            warnings.append(f"potential unparsed action container: tag {t['code']} at {t['offset']}")
         if t["code"] == 56:
             r = Reader(t["data"], t["payload_offset"])
             for _ in range(r.u2()):
                 char_id = r.u2()
                 exports[char_id] = r.string()
     blocks, strings = [], []
-    for t in tags:
-        if t["code"] not in (12, 59):
-            continue
+    for t in action_tags:
         skip = 2 if t["code"] == 59 else 0
         sprite = int.from_bytes(t["data"][:2], "little") if skip else None
         name = exports.get(sprite, t["scope"])
@@ -455,18 +466,16 @@ def inspect(path):
                 if v["type"] == 0:
                     strings.append(dict(kind="push_literal", block=name, offset=v["offset"], value=v["value"]))
     inventory = dict(swf=str(path), sha256=sha(raw), size=len(raw), unpacked_sha256=sha(data), **meta,
-                     tag_counts=dict(collections.Counter(t["name"] for t in tags)),
+                     tag_counts=dict(tag_counts),
                      exports=exports, blocks=len(blocks), strings=len(strings),
                      actions=sum(1 for b in blocks for _ in walk(b["actions"])),
                      action_counts=dict(collections.Counter(a["op"] for b in blocks for a in walk(b["actions"]))),
                      shape_sha256=sha("\n".join(b["shape_sha256"] for b in blocks).encode()),
                      block_shapes=[dict(name=b["name"], sha256=b["shape_sha256"]) for b in blocks],
-                     tags=[{k: v for k, v in t.items() if k != "data"} for t in tags],
-                     errors=[], warnings=[])
+                     errors=[], warnings=warnings)
+    if include_tags:
+        inventory["tags"] = tag_records
     # Do not silently present partial coverage as a complete script extraction.
-    for t in tags:
-        if t["code"] in (7, 34, 70, 72, 82) or (t["code"] == 26 and t["data"] and t["data"][0] & 128):
-            inventory["warnings"].append(f"potential unparsed action container: tag {t['code']} at {t['offset']}")
     if any(a["op"].startswith("Op") for b in blocks for a in walk(b["actions"])):
         inventory["warnings"].append("unknown action opcodes preserved without interpretation")
     return inventory, data, blocks, strings

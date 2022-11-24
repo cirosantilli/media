@@ -941,7 +941,11 @@
   "commsType": "swf",
   "commsAt": [
     "https://web.archive.org/web/20110922224011/http://www.personalselfdefense.org/iframe.html"
-  ]
+  ],
+  "cqcounter": {
+    "title": "",
+    "imgDate": "2011-07-03T00:48"
+  }
 },
 {
   "ip": "63.130.160.55",
@@ -2674,7 +2678,11 @@
   "commsUrl": "http://www.legendaryearth.com/traveler.js",
   "commsAt": [
     "https://web.archive.org/web/20110204020629/http://www.legendaryearth.com/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "",
+    "imgDate": "2011-06-05T04:09"
+  }
 },
 {
   "ip": "69.84.156.80",
@@ -3925,7 +3933,11 @@
   "source": "anonymous-data-source-1",
   "commsAt": [
     "https://web.archive.org/web/20110202001127/http://onlineenglishexercises.com/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Online English Exercises",
+    "imgDate": "2011-06-18T06:06"
+  }
 },
 {
   "ip": "204.176.39.115",
@@ -4360,7 +4372,11 @@
   "commsUrl": "http://glyphmonger.com/journalism.jar",
   "commsAt": [
     "https://web.archive.org/web/20130616024346/http://glyphmonger.com"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Glyph Monger : Words Matter.",
+    "imgDate": "2011-06-17T17:36"
+  }
 },
 {
   "ip": "208.93.112.123",
@@ -5027,7 +5043,11 @@
   "ip": "212.4.17.127",
   "host": "mundialdelfutbol.com",
   "archive": "https://web.archive.org/web/20110203053728id_/http://mundialdelfutbol.com/",
-  "source": "anonymous-data-source-1"
+  "source": "anonymous-data-source-1",
+  "cqcounter": {
+    "title": "Mundial del Fútbol",
+    "imgDate": "2011-06-15T16:05"
+  }
 },
 {
   "ip": "212.4.17.160",
@@ -5099,7 +5119,11 @@
   "source": "anonymous-data-source-1",
   "commsAt": [
     "https://web.archive.org/web/20110208070936/http://newsstone.com/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "",
+    "imgDate": "2011-07-06T16:32"
+  }
 },
 {
   "ip": "212.209.74.109",
@@ -5706,7 +5730,11 @@
   "commsUrl": "http://rokan-news.com/news.js",
   "commsAt": [
     "https://web.archive.org/web/20120204040842/http://rokan-news.com/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "index",
+    "imgDate": "2011-06-16T04:53"
+  }
 },
 {
   "ip": "216.104.38.114",
