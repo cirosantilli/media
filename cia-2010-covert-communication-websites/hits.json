@@ -57,7 +57,11 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "69.161.138.166"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Untitled Document",
+    "imgDate": "2011-06-09T01:46"
+  }
 },
 {
   "host": "branwennews.com",
@@ -254,7 +258,11 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "76.163.230.97"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Global Motion",
+    "imgDate": "2011-06-28T11:12"
+  }
 },
 {
   "host": "globalsentinelsite.com",
@@ -286,6 +294,17 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "69.161.147.225"
+  ]
+},
+{
+  "host": "gulfarabnews.com",
+  "archive": "https://web.archive.org/web/20110203100500/http://gulfarabnews.com/",
+  "commsAt": [
+    "http://gulfarabnews.com/login.html"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "199.85.211.117"
   ]
 },
 {
@@ -416,7 +435,11 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "69.161.150.219"
-  ]
+  ],
+  "cqcounter": {
+    "title": "خبر جهان",
+    "imgDate": "2011-07-01T07:05"
+  }
 },
 {
   "host": "latinamericanewsbeat.com",
@@ -455,6 +478,17 @@
   ]
 },
 {
+  "host": "meheadlinesinfo.com",
+  "archive": "https://web.archive.org/web/20100516165122/http://meheadlinesinfo.com/",
+  "commsAt": [
+    "http://meheadlinesinfo.com/login.html"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "199.85.212.151"
+  ]
+},
+{
   "host": "menewsweather.com",
   "archive": "https://web.archive.org/web/20110128205010/http://menewsweather.com/",
   "commsAt": [
@@ -463,7 +497,11 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "69.5.0.113"
-  ]
+  ],
+  "cqcounter": {
+    "title": "ME News and Weather",
+    "imgDate": "2011-07-08T23:57"
+  }
 },
 {
   "host": "mid-east-news.com",
@@ -475,7 +513,11 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "216.119.134.148"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Middle East News",
+    "imgDate": "2011-06-04T00:29"
+  }
 },
 {
   "host": "middleeastheadlines.com",
@@ -621,7 +663,11 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "69.5.19.71"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Today's News and Weather",
+    "imgDate": "2011-06-07T11:00"
+  }
 },
 {
   "host": "newsdelivered.net",
@@ -646,7 +692,11 @@
   ],
   "commsAt": [
     "https://web.archive.org/web/20110109075032/http://newsfocussite.net/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "News Focus Site",
+    "imgDate": "2011-07-05T11:32"
+  }
 },
 {
   "host": "newsmatters.info",
@@ -659,7 +709,11 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "216.117.135.47"
-  ]
+  ],
+  "cqcounter": {
+    "title": "",
+    "imgDate": "2011-06-15T03:06"
+  }
 },
 {
   "host": "newsworldintl.com",
@@ -739,7 +793,11 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "69.161.147.6"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Parone News",
+    "imgDate": "2011-07-05T00:32"
+  }
 },
 {
   "host": "pars-technews.com",
@@ -1389,7 +1447,11 @@
   "commsType": "jar-content-transport",
   "commsAt": [
     "https://web.archive.org/web/20100323000936/http://theglobalheadlines.com/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Global Headlines",
+    "imgDate": "2011-07-07T12:26"
+  }
 },
 {
   "ip": "63.130.160.51",
@@ -3902,7 +3964,11 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "74.254.12.174"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Relief Line",
+    "imgDate": "2011-06-15T13:54"
+  }
 },
 {
   "ip": "74.254.12.176",
@@ -6184,7 +6250,11 @@
   "commsType": "jar-content-transport",
   "commsAt": [
     "https://web.archive.org/web/20101229090625/http://globalinvestmentnews.net/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Global Investment News",
+    "imgDate": "2011-06-15T16:47"
+  }
 },
 {
   "ip": "212.209.90.75",
@@ -6559,7 +6629,11 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "216.93.248.194"
-  ]
+  ],
+  "cqcounter": {
+    "title": "World News Source",
+    "imgDate": "2011-06-09T23:05"
+  }
 },
 {
   "ip": "216.104.38.114",
@@ -6813,7 +6887,11 @@
   ],
   "commsAt": [
     "https://web.archive.org/web/20110202183514/http://feasting-today.com/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Feasting - make dining memorable!",
+    "imgDate": "2011-07-05T00:36"
+  }
 },
 {
   "ip": "216.120.254.157",
@@ -6827,7 +6905,11 @@
   ],
   "commsAt": [
     "https://web.archive.org/web/20110202130938/http://itiswhatitisnews.com/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "it is what it is [news]",
+    "imgDate": "2011-06-06T18:33"
+  }
 },
 {
   "ip": "219.90.61.105",

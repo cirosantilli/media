@@ -25,7 +25,7 @@ import swf as SWF
 REFERENCE_DUMP = Path(__file__).resolve().parents[2] / 'cia-2010-websites-dump'
 CLIENT_VERSION = 6
 HIT_SCORE = .85
-POLICY = 'heuristic-v13 (highest single or combined rule score, uncalibrated)'
+POLICY = 'heuristic-v14 (highest single or combined rule score, uncalibrated)'
 
 
 def bytes_hash(data):
@@ -256,6 +256,9 @@ REFERENCES = {
     'css_feed_colors': 'outdooractivesports.com/20110202113838/style.css',
     'css_list_chroma': 'worldnewsandent.com/20110210043932/news.css',
     'css_list_comments': 'todaysnewsandweather-ru.com/20110207094721/style.css',
+    'css_scroll_copyright': 'electronictechreviews.com/20110128094027/style.css',
+    'css_rss_empty_links': 'all-sport-headlines.com/20110207144843/00_darabet.htm',
+    'iframe_roll_buttons': 'all-sport-headlines.com/20110207144440/index.html',
     'css_list_descriptors': 'profile-news.com/20110128181809/profile.css',
     'login_applet_registration': 'nouvelles-d-aujourdhuis.com/20090405045548/members.html',
     'nested_feed_style': 'half-court.net/20101229100253/half_pbah.html',
@@ -296,6 +299,22 @@ FEED_STYLE_SEQUENCE = (
 )
 
 
+# The original selector omits the dot before rss_title. Keep the two empty
+# link rules too, since the individual Feed2JS class names are common.
+RSS_EMPTY_LINKS = re.compile(
+    r'\.rss-title,rss_titlea\{font-size:large;margin:0px0;padding:0;margin-bottom:1em;\}'
+    r'\.rss-items\{list-style:none;margin:0;padding:0;\}'
+    r'\.rss-item\{font-size:1[24]px;margin-bottom:1em;\}'
+    r'\.rss-itema:link,\.rss-itema:visited,\.rss-itema:active\{\}\.rss-itema:hover\{\}'
+    r'\.rss-date\{font-size:xx-small;\}'
+)
+SCROLL_COLORS = re.compile(
+    r'\.scroll\{filter:chroma\(color=#123456\);' +
+    ''.join(r'scrollbar-' + name + r'-color:#[0-9a-f]{6};'
+            for name in ('face', 'shadow', 'highlight', '3dlight', 'darkshadow', 'track', 'arrow')) + r'\}'
+)
+
+
 def css_matches(text):
     ordered = [' '.join(c.lower().split()).rstrip('. ') for c in re.findall(r'/\*(.*?)\*/', text, re.S)]
     comments = set(ordered)
@@ -321,6 +340,12 @@ def css_matches(text):
                 matches.append(Match('css_list_comments', .65, 'Ordered CSS comments: ' + ' | '.join(block[:3])))
     rules = re.sub(r'/\*.*?\*/', '', text.lower(), flags=re.S)
     compact = ''.join(rules.split())
+    if 'rss_title' in rules and RSS_EMPTY_LINKS.search(compact):
+        matches.append(Match('css_rss_empty_links', .65, 'rss_title a without a dot, empty link and hover rules, xx-small RSS date'))
+    if (SCROLL_COLORS.search(compact)
+            and any('.copyright{font-size:10px;color:#990000;margin-top:0px;}sizeofthecopyrighttext'
+                    in ''.join(comment.split()) for comment in comments)):
+        matches.append(Match('css_scroll_copyright', .88, 'Chroma #123456 with seven ordered scrollbar colours and commented .copyright rule in #990000'))
     if '.rssnewsfeed' in rules and RSS_NEWS_FEED_KEY in compact:
         matches.append(Match('css_rss_news_feed', .70, 'Four consecutive .rssNewsFeed rules with #004C87 and #2B81B5'))
     # The parser retains the second opening tag as text inside the first style.
@@ -491,6 +516,7 @@ TEMPLATE_RULES = {'css_bullet', 'css_bullet_layout', 'ordered_links', 'numbered_
 COMBINATIONS = (
     ({'jar_meter_code'}, {'css_bullet_layout'}, 'meter_with_css', .90),
     ({'textbox_feed'}, {'css_linkscroll'}, 'textbox_feed_with_css', .88),
+    ({'iframe_roll_buttons'}, {'css_rss_empty_links'}, 'iframe_roll_with_rss', .88),
     ({'feed_login_image'}, {'css_rss_news_feed'}, 'feed_login_with_css', .87),
     (LOGIN_RULES, TEMPLATE_RULES, 'login_with_template', .87),
     ({'regional_rss_rollovers'}, {'css_scrollbar_3dlight'}, 'regional_rss_with_css', .86),
@@ -541,7 +567,7 @@ HOSTING_SETUP_MESSAGE = re.compile(
 
 
 # Cheap prefilter for the full DOM checks, including interior content pages.
-LAYOUT_MARKUP = re.compile(r'iframe\.html|rssNewsFeed|middle_links|ends?_wrappage|ends_subpages|torsocontainer|rss_english_news_africa|rssfeedtitle|AP\s+Top\s+Headlines|p\.feeddirect\.com/page|images/textbox\.jpg|_rss_news\.html', re.I)
+LAYOUT_MARKUP = re.compile(r'_roll\.jpg|iframe\.html|rssNewsFeed|middle_links|ends?_wrappage|ends_subpages|torsocontainer|rss_english_news_africa|rssfeedtitle|AP\s+Top\s+Headlines|p\.feeddirect\.com/page|images/textbox\.jpg|_rss_news\.html', re.I)
 REGIONAL_FEEDS = [f'rss_english_news_{region}.html' for region in
                   ('africa', 'centralafrica', 'eastafrica', 'northafrica', 'westafrica')]
 WORLD_FEEDS = ('Yahoo', 'AP Top Headlines', 'BBC News', 'CBC', 'CTV', 'Google News',
@@ -650,7 +676,23 @@ def photoshop_matches(soup):
 FRAME_ATTRS = ('src', 'width', 'height', 'scrolling', 'frameborder', 'marginwidth', 'marginheight', 'allowtransparency')
 
 
+ROLL_FRAME_ATTRS = ('name', 'src', 'width', 'height', 'frameborder', 'framespacing', 'marginheight', 'marginwidth', 'scrolling')
+
+
 def feed_layout_matches(soup):
+    for frame in soup.find_all('iframe', src=re.compile(r'\.htm$', re.I)):
+        if (tuple(frame.attrs) != ROLL_FRAME_ATTRS or frame['scrolling'].lower() != 'yes'
+                or any(frame[k] != '0' for k in ('frameborder', 'framespacing', 'marginheight', 'marginwidth'))
+                or not all(frame[k].isdigit() for k in ('width', 'height'))):
+            continue
+        feeds = set()
+        for link in soup.find_all('a', target=frame['name'], href=re.compile(r'\.htm$', re.I), onmouseover=True):
+            swap = SWAP_IMAGE.search(link['onmouseover'])
+            image = link.find('img', src=re.compile(r'^images/[^/]+\.jpg$', re.I))
+            if swap and image and swap[1].lower() == image['src'][:-4].lower() + '_roll.jpg':
+                feeds.add(link['href'])
+        if len(feeds) >= 3:
+            yield Match('iframe_roll_buttons', .65, f"{len(feeds)} _roll.jpg buttons targeting {frame['name']} with ordered zero border, spacing and margins")
     for frame in soup.find_all('iframe', src='iframe.html'):
         if (tuple(frame.attrs) == FRAME_ATTRS and frame['scrolling'].lower() == 'no'
                 and frame['frameborder'] == frame['marginwidth'] == frame['marginheight'] == '0'
