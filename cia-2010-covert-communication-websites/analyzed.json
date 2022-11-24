@@ -1,7 +1,131 @@
 [
 {
+  "domain": "aaucinema.com",
+  "ip": "69.30.52.179"
+},
+{
+  "domain": "boxing-tko.com",
+  "ip": "69.30.52.186"
+},
+{
+  "domain": "dailygrindnews.com",
+  "ip": "76.163.202.53"
+},
+{
+  "domain": "e-remotestorage.com",
+  "ip": "69.30.52.184"
+},
+{
+  "domain": "eanews.net",
+  "ip": "69.161.146.218"
+},
+{
+  "domain": "eunewsandmore.com",
+  "ip": "69.30.52.178"
+},
+{
+  "domain": "gadget-world.info",
+  "ip": "76.162.214.16"
+},
+{
+  "domain": "global-headlinenews.com",
+  "ip": "69.30.52.169"
+},
+{
+  "domain": "globalcorefinances.net",
+  "ip": "207.36.90.150"
+},
+{
+  "domain": "globalnetnews.net",
+  "ip": "208.56.65.182"
+},
+{
+  "domain": "graniteworldindustrial.net",
+  "ip": "207.36.90.149"
+},
+{
+  "domain": "hangulscriptnews.com",
+  "ip": "69.30.52.186"
+},
+{
+  "domain": "headlinesontheside.com",
+  "ip": "76.163.126.86"
+},
+{
+  "domain": "inews-online.net",
+  "ip": "64.22.68.110"
+},
+{
+  "domain": "koreanlatestnews.com",
+  "ip": "69.30.52.177"
+},
+{
+  "domain": "ktsoccerworld.com",
+  "ip": "208.106.225.152"
+},
+{
+  "domain": "latinamericantorch.com",
+  "ip": "69.30.52.187"
+},
+{
+  "domain": "middleeastheadlines.com",
+  "ip": "76.162.10.55"
+},
+{
+  "domain": "myskynews.com",
+  "ip": "195.81.177.86"
+},
+{
+  "domain": "news-break.net",
+  "ip": "65.36.204.87"
+},
+{
+  "domain": "newsafg.com",
+  "ip": "208.178.94.137"
+},
+{
+  "domain": "newsworldintl.com",
+  "ip": "76.162.245.209"
+},
+{
+  "domain": "newsworthyreports.com",
+  "ip": "208.178.94.153"
+},
+{
+  "domain": "newsyemeni.com",
+  "ip": "208.178.94.141"
+},
+{
+  "domain": "pak-technews.com",
+  "ip": "69.30.52.162"
+},
+{
+  "domain": "pashtonewspromo.com",
+  "ip": "208.178.94.140"
+},
+{
+  "domain": "persiannewsportal.com",
+  "ip": "209.242.232.135"
+},
+{
+  "domain": "ramarosworldfootball.com",
+  "ip": "69.30.52.188"
+},
+{
+  "domain": "southoceannews.com",
+  "ip": "202.167.232.155"
+},
+{
+  "domain": "sports-news-update.com",
+  "ip": "209.242.232.139"
+},
+{
   "domain": "thedreamcore.com",
   "ip": "199.85.212.107"
+},
+{
+  "domain": "thenewstop.com",
+  "ip": "202.167.232.153"
 },
 {
   "domain": "theoutergreen.com",
@@ -20,8 +144,24 @@
   "ip": "74.254.12.172"
 },
 {
+  "domain": "thesportsreport-world.com",
+  "ip": "76.163.144.19"
+},
+{
   "domain": "thishournews.com",
   "ip": "65.61.127.173"
+},
+{
+  "domain": "timely-reporting.com",
+  "ip": "69.30.52.181"
+},
+{
+  "domain": "toparabnewstoday.com",
+  "ip": "69.30.52.167"
+},
+{
+  "domain": "ursportsnews.com",
+  "ip": "69.30.52.171"
 },
 {
   "domain": "vacationseeker.net",
@@ -36,6 +176,10 @@
   "ip": "199.85.212.103"
 },
 {
+  "domain": "wildhuntingnews.com",
+  "ip": "69.30.52.166"
+},
+{
   "domain": "windowonthesky.com",
   "ip": "66.104.175.43"
 },
@@ -48,7 +192,15 @@
   "ip": "212.209.74.111"
 },
 {
+  "domain": "worldwidereligiousnews.net",
+  "ip": "207.36.90.151"
+},
+{
   "domain": "xpressutils.com",
   "ip": "199.85.212.114"
+},
+{
+  "domain": "yourspecialnews.net",
+  "ip": "69.30.52.168"
 }
 ]

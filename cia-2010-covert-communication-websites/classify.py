@@ -3,6 +3,8 @@
 import argparse
 from collections import defaultdict
 from datetime import datetime, timedelta
+from difflib import SequenceMatcher
+from functools import lru_cache
 import hashlib
 from io import BytesIO
 import json
@@ -21,9 +23,9 @@ import jar as JAR
 import swf as SWF
 
 REFERENCE_DUMP = Path(__file__).resolve().parents[2] / 'cia-2010-websites-dump'
-CLIENT_VERSION = 5
+CLIENT_VERSION = 6
 HIT_SCORE = .85
-POLICY = 'heuristic-v8 (highest single or combined rule score, uncalibrated)'
+POLICY = 'heuristic-v10 (highest single or combined rule score, uncalibrated)'
 
 
 def bytes_hash(data):
@@ -94,8 +96,18 @@ def javascript_functions(text):
 
 
 class Fingerprints:
+    @property
+    def directories(self):
+        # Many light-scan workers can see their first directory simultaneously.
+        if self._directories is None:
+            with self.lock:
+                if self._directories is None:
+                    self._directories = LinkDirectories(self.dump)
+        return self._directories
+
     def __init__(self, dump=REFERENCE_DUMP, relative_to=None):
         self.dump = dump
+        self._directories = None
         self.relative_to = relative_to
         self.lock = threading.Lock()
         self.content = {}
@@ -194,6 +206,8 @@ class Fingerprints:
                                 if all(pattern.search(text) for pattern in patterns.values()):
                                     result.update(hit_probability=.85, assessment=f'Polling, renderer, HTTP compatibility and {format_name} parser match the recovered content client.')
                                     break
+                    if result['hit_probability'] is None and (tabs := ajax_tabs(text)):
+                        result.update(rule=tabs.rule, hit_probability=tabs.score, assessment=tabs.detail)
             except Exception as error:
                 result.update(error=str(error), assessment='Static inspection incomplete; do not treat as a negative result.')
             if result.get('reference') and self.relative_to is not None:
@@ -218,6 +232,16 @@ LAYOUT = ('wrap defines the size of the website', 'topbanner defines the size of
 
 
 REFERENCES = {
+    'transparent_iframe': 'thefreshnews.com/20091209022355/index.html',
+    'css_rss_news_feed': 'athletepro.net/20101229003530/default.css',
+    'feed_login_image': 'world-news-source.com/20110210043739/index.html',
+    'ajax_tabs': 'www.al-rashidrealestate.com/20101030144531/index.html',
+    'flash_servlet_gateway': 'tee-shot.net/20110107045605/iframe.html',
+    'css_scroll_layout': 'rowleyworldpost.com/20110207112047/style.css',
+    'middle_links_menu': 'world-news-online.net/20101226225311/index.html',
+    'numbered_news_feeds': 'purlicue-news.com/20110201122747/index.html',
+    'promo_form': 'newsafg.com/20110208063122/index.html?t=1 (unconfirmed)',
+    'promo_frameset': 'newsafg.com/20110208063031/index.html (unconfirmed)',
     'psd_page': 'intlnewsmart.com/20110202053432/index.html; webofcheer.com/20110207150839/index.html',
     'psd_page2_grid': 'abbozzo.net/20101228230643/index.html',
     'annotated_wrappage': 'venabucear.com/20090402140341/index.html',
@@ -240,6 +264,22 @@ REFERENCES = {
 }
 
 
+# Compare the full sequence, including the two colours and list formatting.
+# The selector name alone occurs in unrelated feeds.
+RSS_NEWS_FEED = """
+.rssNewsFeed a:link, .rssNewsFeed a:visited {
+    margin: 0; text-decoration: underline; color: #004C87; line-height: 14px;
+    font-weight: normal; font-family: Verdana, Geneva, sans-serif; font-size: 0.9em;
+}
+.rssNewsFeed a:hover, .rssNewsFeed a:active {
+    margin: 0; font-weight: normal; text-decoration: underline; color: #2B81B5;
+}
+.rssNewsFeed ul { margin-top: 16px; margin-left: 5px; }
+.rssNewsFeed li { margin-top: 12px; list-style-position: inside; list-style-type: circle; }
+"""
+RSS_NEWS_FEED_KEY = ''.join(RSS_NEWS_FEED.lower().split())
+
+
 def css_matches(text):
     comments = {' '.join(c.lower().split()).rstrip('. ') for c in re.findall(r'/\*(.*?)\*/', text, re.S)}
     layout = [comment for comment in LAYOUT if comment in comments]
@@ -250,6 +290,12 @@ def css_matches(text):
     elif len(layout) >= 3:
         matches.append(Match('css_layout', .65, 'CSS comments: ' + ' | '.join(layout)))
     rules = re.sub(r'/\*.*?\*/', '', text.lower(), flags=re.S)
+    if '.rssnewsfeed' in rules and RSS_NEWS_FEED_KEY in ''.join(rules.split()):
+        matches.append(Match('css_rss_news_feed', .70, 'Four consecutive .rssNewsFeed rules with #004C87 and #2B81B5'))
+    # Both invalid declarations survive in the same selectors across copies.
+    if (re.search(r'#container\s*\{[^}]*height\s*:\s*100%\s+auto\s*;', rules)
+            and re.search(r'\.scroll\s*\{[^}]*background\s*:\s*#1234\s*;[^}]*scrollbar-arrow-color\s*:\s*#0000000\s*;', rules)):
+        matches.append(Match('css_scroll_layout', .88, '#container height 100% auto, .scroll #1234 and seven-zero scrollbar arrow'))
     if ('whole list info' in comments and 'row & description of link' in comments
             and re.search(r'\bchroma\(\s*color\s*=\s*#123456\s*\)', rules)
             and re.search(r'scrollbar-face-color\s*:\s*#123456\b', rules)):
@@ -260,11 +306,151 @@ def css_matches(text):
     return matches
 
 
-def meter_layout_match(captures):
-    """Require two independent fingerprints from the same period on one site."""
+# Use exact URLs in first-occurrence order. A five-link window only finds
+# candidates. Check the actual anchors on both pages before scoring.
+ABSOLUTE_HREF = re.compile(rb'''\bhref\s*=\s*["'](https?://[^"'\s<>]+)''', re.I)
+
+
+def link_windows(data):
+    if data.count(b'http') < 5:
+        return
+    urls = list(dict.fromkeys(ABSOLUTE_HREF.findall(data)))
+    for i in range(len(urls) - 4):
+        yield tuple(urls[i:i + 5])
+
+
+def directory_links(soup, site):
+    links = {}
+    for tag in soup.find_all('a', href=True):
+        href = tag['href'].strip()
+        if not href.lower().startswith(('http://', 'https://')):
+            continue
+        try:
+            host = site_name(urlsplit(href).hostname or '')
+        except ValueError:
+            continue
+        if host and host != site and not host.endswith('.' + site):
+            links[href] = host
+    return links
+
+
+class LinkDirectories:
+    """Find ordered link directories in historical captures of catalogued sites."""
+
+    def __init__(self, dump):
+        dump = self.dump = dump.resolve()
+        self.windows = defaultdict(list)
+        if not dump.is_dir():
+            return
+        catalog = json.loads(Path(__file__).with_name('hits.json').read_text())
+        known = {site_name(row['host']) for row in catalog}
+        paths, _ = read_manifest(dump, known)
+        seen = set()
+        for path, (_, mime, status, replay) in sorted(paths.items()):
+            if status != 200 or (mime != 'text/html' and path.suffix.lower() not in HTML_EXT):
+                continue
+            if not path.is_relative_to(dump):
+                continue
+            rel = path.relative_to(dump)
+            host = site_name(rel.parts[0])
+            if (host not in known or not '2007' <= replay.split('/web/')[1][:4] <= '2013'
+                    or not path.is_file() or not path.resolve().is_relative_to(dump)):
+                continue
+            data = path.read_bytes()
+            windows = tuple(link_windows(data))
+            if not windows or (host, windows) in seen:
+                continue
+            seen.add((host, windows))
+            for window in windows:
+                self.windows[window].append((host, path))
+
+    @lru_cache(maxsize=128)
+    def reference(self, host, path):
+        return directory_links(BeautifulSoup(path.read_bytes(), 'html.parser'), host)
+
+    def match(self, data, site, soup=None):
+        refs = {ref for w in link_windows(data) for ref in self.windows.get(w, ()) if ref[0] != site}
+        if not refs:
+            return None
+        links = directory_links(soup if soup is not None else BeautifulSoup(data, 'html.parser'), site)
+        best = None
+        for host, path in sorted(refs):
+            other = self.reference(host, path)
+            common = links.keys() & other.keys()
+            if len({links[u] for u in common}) < 5:
+                continue
+            start, _, run = SequenceMatcher(None, list(links), list(other), autojunk=False).find_longest_match()
+            if run < 5:
+                continue
+            sequence = list(links)[start:start + run]
+            if len({links[u] for u in sequence}) < 4:
+                continue
+            score = .78 if run >= 10 or len(common) >= 20 else .60
+            detail = (f'{len(common)} shared URLs, {run} consecutive from {sequence[0]} to {sequence[-1]}, '
+                      f'reference {path.relative_to(self.dump)}')
+            if best is None or (score, run, len(common)) > best[:3]:
+                best = score, run, len(common), detail
+        if best:
+            score, run, total, detail = best
+            rule = 'ordered_links' if score >= .78 or (run >= 6 and total >= 10) else 'directory_overlap'
+            return Match(rule, score, detail)
+
+
+def flash_gateway_matches(soup):
+    for obj in soup.find_all('object'):
+        params = {p.get('name', '').lower(): p.get('value', '').strip() for p in obj.find_all('param')}
+        movie, gateway = params.get('movie', ''), params.get('flashvars', '')
+        if not (re.fullmatch(r'[\w.-]+\.swf', movie, re.I)
+                and re.fullmatch(r'gatewayUrl=/?servlet/[\w-]+', gateway, re.I)):
+            continue
+        duplicate = obj.find('embed', src=movie, flashvars=gateway)
+        strong = duplicate is not None and params.get('wmode', '').lower() == 'transparent'
+        yield Match('flash_servlet_gateway', .90 if strong else .70,
+                    f'{movie}, {gateway}' + (' repeated in transparent embed' if strong else ''))
+
+
+def frame_matches(soup):
+    # Four February 2011 archives share this template. No established hit
+    # links the form to the other families, so report it for review only.
+    for frameset in soup.find_all('frameset'):
+        rows = frameset.get('rows', '').replace(' ', '')
+        frames = frameset.find_all('frame', recursive=False)
+        if rows in ('*,50', '50,*') and len(frames) == 2:
+            i = 0 if rows.startswith('50') else 1
+            if (frames[i].get('src') == '?t=1' and
+                    re.match(r'https?://', frames[1-i].get('src', ''), re.I)):
+                yield Match('promo_frameset', .45, 'External page with a 50px ?t=1 frame')
+    for form in soup.find_all('form'):
+        if (form.get('method', '').lower() == 'post'
+                and re.fullmatch(r'https://[\w.-]+/\?cid=[a-f0-9]{4}&t=1', form.get('action', ''), re.I)
+                and {'promo', 'pos'} <= {i.get('name') for i in form.find_all('input')}
+                and form.find('input', type='submit', onclick=re.compile(r'doClick\(this,\s*60,\s*true\)'))):
+            yield Match('promo_form', .75, 'promo and pos, HTTPS cid/t=1 and doClick(this,60,true); unconfirmed group')
+
+
+def feed_menu_match(soup):
+    labels = iter(('cbc', 'euronews', 'google news', 'reuters', 'bbc', 'cnn'))
+    expected = next(labels)
+    for a in soup.find_all('a', target='news', href=re.compile(r'^newsfeed\d\d\.html$')):
+        if expected == 'cbc' and a['href'] != 'newsfeed02.html':
+            continue
+        if a.get_text(strip=True).lower().startswith(expected):
+            expected = next(labels, None)
+            if expected is None:
+                return Match('numbered_news_feeds', .70, 'CBC at newsfeed02.html, then EuroNews, Google News, Reuters, BBC and CNN targeting news')
+
+
+LOGIN_RULES = {'hosting_cgi_link', 'shared_host_cgi_link', 'shared_host_login_link',
+               'doteasy_account_link', 'merchantquest_x_link', 'maydan_link'}
+TEMPLATE_RULES = {'css_bullet', 'css_bullet_layout', 'ordered_links', 'numbered_news_feeds', 'middle_links_menu'}
+DATED_RULES = LOGIN_RULES | TEMPLATE_RULES | {'jar_meter_code', 'css_rss_news_feed', 'feed_login_image'}
+
+
+def combined_match(captures):
+    """Require independent evidence from the same site and period."""
     dated = []
     for rule, stamp, path in captures:
-        if rule not in ('jar_meter_code', 'css_bullet_layout'):
+        if rule not in DATED_RULES:
             continue
         try:
             when = datetime.strptime(stamp, '%Y%m%d%H%M%S')
@@ -272,12 +458,21 @@ def meter_layout_match(captures):
             continue
         dated.append((when, rule, path))
     dated.sort()
-    # The closest cross-rule pair must be adjacent in timestamp order.
-    for (start, first, a), (end, second, b) in zip(dated, dated[1:]):
-        if first != second and end - start <= timedelta(days=31):
-            return Match('meter_with_css', .90,
-                         'Matching meter code and CSS bullet and layout comments captured within 31 days'), [a, b]
+    for left, right, name, score in (
+            ({'jar_meter_code'}, {'css_bullet_layout'}, 'meter_with_css', .90),
+            ({'feed_login_image'}, {'css_rss_news_feed'}, 'feed_login_with_css', .87),
+            (LOGIN_RULES, TEMPLATE_RULES, 'login_with_template', .87)):
+        # The closest cross-group pair must be adjacent after filtering.
+        eligible = [item for item in dated if item[1] in left or item[1] in right]
+        for (start, first, a), (end, second, b) in zip(eligible, eligible[1:]):
+            if (first in left) != (second in left) and end - start <= timedelta(days=31):
+                return Match(name, score, f'{first} and {second} within 31 days'), list(dict.fromkeys((a, b)))
     return None
+
+
+def meter_layout_match(captures):
+    """Retain the meter-only API for older scanner copies."""
+    return combined_match(item for item in captures if item[0] in ('jar_meter_code', 'css_bullet_layout'))
 
 
 # Common authoring tools indicate candidates only. Their scores never add up.
@@ -297,7 +492,7 @@ HOSTING_SETUP_MESSAGE = re.compile(
 
 
 # Cheap prefilter for the full DOM checks, including interior content pages.
-LAYOUT_MARKUP = re.compile(r'ends?_wrappage|ends_subpages|torsocontainer|rss_english_news_africa|rssfeedtitle|AP\s+Top\s+Headlines', re.I)
+LAYOUT_MARKUP = re.compile(r'iframe\.html|rssNewsFeed|middle_links|ends?_wrappage|ends_subpages|torsocontainer|rss_english_news_africa|rssfeedtitle|AP\s+Top\s+Headlines', re.I)
 REGIONAL_FEEDS = [f'rss_english_news_{region}.html' for region in
                   ('africa', 'centralafrica', 'eastafrica', 'northafrica', 'westafrica')]
 WORLD_FEEDS = ('Yahoo', 'AP Top Headlines', 'BBC News', 'CBC', 'CTV', 'Google News',
@@ -381,9 +576,37 @@ def photoshop_matches(soup):
                         'spacer widths ' + ', '.join(columns))
 
 
+# The old sites vary the pixel dimensions, but preserve even the attribute
+# order. Match real elements only, excluding example code and comments.
+FRAME_ATTRS = ('src', 'width', 'height', 'scrolling', 'frameborder', 'marginwidth', 'marginheight', 'allowtransparency')
+
+
+def feed_layout_matches(soup):
+    for frame in soup.find_all('iframe', src='iframe.html'):
+        if (tuple(frame.attrs) == FRAME_ATTRS and frame['scrolling'].lower() == 'no'
+                and frame['frameborder'] == frame['marginwidth'] == frame['marginheight'] == '0'
+                and frame['allowtransparency'].lower() == 'true'
+                and all(re.fullmatch(r'[1-9][0-9]{0,3}', frame[k]) for k in ('width', 'height'))):
+            yield Match('transparent_iframe', .88,
+                        f"iframe.html {frame['width']}x{frame['height']} with ordered scrolling, border, margins and transparency")
+    if not any(box.find('script', src=re.compile(r'feed2js\.php', re.I))
+               for box in soup.find_all(class_='rssNewsFeed')):
+        return
+    for link in soup.find_all('a', href=True):
+        if (link.get('title', '').lower() == 'login'
+                and link.find('img', alt=re.compile('^login$', re.I), src=re.compile(r'(?:^|/)secure\.jpg$', re.I))):
+            yield Match('feed_login_image', .65, 'Feed2JS in .rssNewsFeed with secure.jpg Login link to ' + link['href'])
+
+
 def layout_matches(soup):
     comments = {' '.join(c.lower().split()) for c in soup.find_all(string=lambda node: isinstance(node, Comment))}
-    matches = []
+    matches = list(feed_layout_matches(soup))
+    if soup.find('iframe', attrs={'name': 'middle_links', 'src': 'links_home.html'}):
+        links = {a['href'] for a in soup.find_all('a', target='middle_links',
+                                                 href=re.compile(r'^links_[a-z_]+\.html$'))}
+        if 'links_home.html' in links and len(links) >= 5:
+            matches.append(Match('middle_links_menu', .70,
+                                 f'{len(links)} links_*.html pages targeting the middle_links iframe at links_home.html'))
     if nav := world_news_nav(soup):
         matches.append(nav)
     for wrapper, closing, rule, score in (
@@ -432,9 +655,10 @@ def layout_matches(soup):
 JAR_SUFFIX = re.compile(r'\.jar(?:$|;)', re.I)
 MERCHANTQUEST_LINK = re.compile(
     r'(?:https?:)?//(?P<subdomains>(?:[a-z0-9-]+\.)*)merchantquest\.net\.?(?::[0-9]+)?(?:[/#?]|$)', re.I)
+DOTEASY_ACCOUNT = re.compile(r'https://dprhcp\d+\.doteasy\.com/~[\w-]+/[\w-]+\.(?:php|html?)(?:$|[?#])', re.I)
 SHARED_HOST_LINK = re.compile(
     r'(?:https?:)?//(?:[\w.-]+\.(?:ixwebhosting\.com|hostexcellence\.com|accu-find\.com|safesecureweb\.com|'
-    r'securewebsession\.com|hrwebservices\.net|hostassured\.com)|secure-cart\.net)(?::\d+)?/', re.I)
+    r'securewebsession\.com|hrwebservices\.net|doteasy\.com|hostassured\.com)|secure-cart\.net)(?::\d+)?/', re.I)
 HOSTING_CGI_LINK = re.compile(
     r'(?:https?:)?//[\w.-]+\.c\d+\.(?:ixwebhosting|hostexcellence)\.com/cgi-bin/[\w-]+\.cgi(?:$|[?#])', re.I)
 SHARED_ACCOUNT_CGI = re.compile(
@@ -443,6 +667,8 @@ SHARED_ACCOUNT_CGI = re.compile(
     r'|(?:www\d+\.safesecureweb\.com|secure\d+\.securewebsession\.com|host\.hostassured\.com)/[\w.-]+/cgi-bin/'
     r'|(?:securehost\d+\.hrwebservices\.net|secure-cart\.net)/~[\w-]+/cgi-bin/'
     r')[\w-]+\.cgi(?:$|[?#])', re.I)
+SHARED_ACCOUNT_PAGE = re.compile(
+    r'https://[\w.-]+\.c\d+\.(?:ixwebhosting|hostexcellence)\.com/(?:chat|register)\.(?:html?|php)(?:$|[?#])', re.I)
 SHARED_ACCOUNT_LOGIN = re.compile(
     r'https://(?:[\w.-]+\.c\d+\.(?:ixwebhosting|hostexcellence)\.com/|host\.hostassured\.com/[\w.-]+/)'
     r'(?:login|logon|members?)\.(?:html?|php|asp)(?:$|[?#])', re.I)
@@ -476,11 +702,29 @@ def html_jar_matches(soup):
             if (archive and re.fullmatch(r'(?:[\w$]+\.)+[\w$]+', code.removesuffix('.class')) and len(params) == 1
                     and params[0].get('name', '').lower() == 'cabbase'
                     and params[0].get('value', '').strip().lower() == archive[1].lower() + '.cab'):
-                matches.append(Match('html_applet_cabbase', .78, f'{code}, {archive[0]} and matching CABBASE with MAYSCRIPT'))
+                size = (tag.get('width'), tag.get('height'))
+                specific = size == ('250', '175') and re.fullmatch(r'[\w$]+\.applet\.[\w$]+', code.removesuffix('.class'))
+                matches.append(Match('html_applet_cabbase', .88 if specific else .78,
+                                     f'{code}, {archive[0]} and matching CABBASE with MAYSCRIPT' + (' at 250x175' if specific else '')))
     return matches
 
 
-def html_evidence(data, soup=None):
+def ajax_tabs(text):
+    # This identifies navigation code. Keep it out of the rules
+    # that promote a site on the strength of a shared-host login.
+    if '.delegate(' not in text or 'li.selected' not in text:
+        return None
+    # Require the three operations inside the same short handler, followed
+    # by a click on the initially selected link.
+    for handler in re.finditer(r"\.delegate\('a',\s*'click',\s*function\(e\)\s*\{([^{}]{1,600})\}\);"
+                               r"\s*\$\([^;]{0,80} li\.selected a'\)\.click\(\)", text.replace('"', "'")):
+        body = handler[1]
+        if ("$(this).parent().addClass('selected').siblings().removeClass('selected')" in body
+                and 'e.preventDefault()' in body and ".load($(this).attr('href'))" in body):
+            return Match('ajax_tabs', .65, 'Delegated tab clicks, selected siblings, load from href and automatic initial click')
+
+
+def html_evidence(data, soup=None, *, fp=None, site=None):
     text = data.decode('utf-8', 'replace')
     matches = []
     markers = {}
@@ -500,12 +744,21 @@ def html_evidence(data, soup=None):
         return markers, [], 'Hosting provider error page'
     if re.search(rb'<title\b[^>]*>\s*(?:Wayback Machine|Welcome to the US Petabox)\s*</title>|Wayback Machine.{0,100}has not archived|This URL has been excluded from the Wayback Machine', data[:16384], re.I):
         return markers, [], 'Archive error page'
+    if site and fp and data.count(b'http') >= 5:
+        directory = fp.directories.match(data, site_name(site), soup)
+        if directory:
+            matches.append(directory)
     layout = LAYOUT_MARKUP.search(text)
     psd = PSD_EXPORT.search(text)
     if (markers['jar'] or layout or psd or SHARED_HOST_LINK.search(text)
-            or re.search(r'<form\b|\bdisplayDiv\s*=|/servlet/|<style\b|merchantquest\.net', text, re.I)):
+            or re.search(r'\.delegate\(|members?\.html|<form\b|<frameset\b|gatewayUrl=|newsfeed02\.html|\bdisplayDiv\s*=|/servlet/|<style\b|merchantquest\.net', text, re.I)):
         if soup is None:
             soup = BeautifulSoup(data, 'html.parser')
+        if 'gatewayurl=' in text.lower():
+            matches.extend(flash_gateway_matches(soup))
+        matches.extend(frame_matches(soup))
+        if 'newsfeed02.html' in text and (feed := feed_menu_match(soup)):
+            matches.append(feed)
         if markers['jar']:
             matches.extend(html_jar_matches(soup) or [Match('jar_text_mention', .10, '.jar appears in page source')])
         if layout:
@@ -530,7 +783,12 @@ def html_evidence(data, soup=None):
                     and form.get('autocomplete', '').lower() == 'off'
                     and any(i.get('type', '').lower() == 'submit' and i.get('tabindex') == '2' for i in inputs)):
                 matches.append(Match('webmail_servlet_form', .89, f'POST to {action}, userid/login at tab indices 1/2'))
-        scripts = '\n'.join(tag.get_text() for tag in soup.find_all('script'))
+        sources = [tag.get_text() for tag in soup.find_all('script')]
+        for source in sources:
+            if tabs := ajax_tabs(source):
+                matches.append(tabs)
+                break
+        scripts = '\n'.join(sources)
         mount = re.search(r'''\bdisplayDiv\s*=\s*["']([\w:-]+)["']''', scripts)
         # Some originals have duplicate body onload attributes; HTML parsers discard one.
         startup = re.search(r'window\.onload\s*=\s*func0\b', scripts) or re.search(
@@ -542,12 +800,20 @@ def html_evidence(data, soup=None):
             matches.append(Match('servlet_iframe_poll', .90, f'Inline iframe config for {poll[1]}, 4000 ms polling and onload assignment'))
         for link in soup.find_all(['a', 'area'], href=True):
             href = link['href'].strip()
-            if HOSTING_CGI_LINK.match(href):
+            if (link.get('target') == '_parent' and href.lower().startswith('https://')
+                    and href.lower().endswith(('/members.html', '/today.cgi'))
+                    and link.get_text(strip=True) == 'ميدان'):
+                matches.append(Match('maydan_link', .45, 'ميدان targets _parent at ' + href))
+            if DOTEASY_ACCOUNT.match(href):
+                matches.append(Match('doteasy_account_link', .55, href))
+            elif HOSTING_CGI_LINK.match(href):
                 matches.append(Match('hosting_cgi_link', .65, href))
             elif SHARED_ACCOUNT_CGI.match(href):
                 matches.append(Match('shared_host_cgi_link', .55, href))
             elif SHARED_ACCOUNT_LOGIN.match(href):
                 matches.append(Match('shared_host_login_link', .50, href))
+            elif SHARED_ACCOUNT_PAGE.match(href):
+                matches.append(Match('shared_host_chat_or_registration', .40, href))
             merchantquest = MERCHANTQUEST_LINK.match(href.strip())
             if merchantquest:
                 # FutureQuest documented x<customer>.merchantquest.net for shared HTTPS.
@@ -559,10 +825,10 @@ def html_evidence(data, soup=None):
     return markers, list(dict.fromkeys(matches)), None
 
 
-def classify_html(data, *, collect_matches=None):
+def classify_html(data, *, collect_matches=None, fp=None, site=None):
     """The scanner also needs the parsed homepage to extract links."""
     soup = BeautifulSoup(data, 'html.parser')
-    markers, matches, excluded = html_evidence(data, soup)
+    markers, matches, excluded = html_evidence(data, soup, fp=fp, site=site)
     if collect_matches is not None:
         collect_matches.extend(matches)
     title = soup.title.get_text(' ', strip=True) if soup.title else ''
@@ -632,7 +898,7 @@ def read_manifest(root, selected=None):
     return by_path, extras
 
 
-def inspect_capture(path, metadata, fp):
+def inspect_capture(path, metadata, fp, site=None):
     name, mime, status, replay = metadata
     if not 200 <= status < 300:
         return None, [], None
@@ -646,7 +912,7 @@ def inspect_capture(path, metadata, fp):
     elif (JS.HTML_RESPONSE.match(head.removeprefix(b'\xef\xbb\xbf')) or
           (suffix not in CLIENT_EXT and 'javascript' not in mime and
            (HTML_HEAD.search(head) or (mime == 'text/html' or suffix in HTML_EXT) and b'<' in head))):
-        _, matches, excluded = html_evidence(path.read_bytes())
+        _, matches, excluded = html_evidence(path.read_bytes(), fp=fp, site=site)
         return (None if excluded else 'html'), matches, excluded
     elif mime == 'text/css' or suffix == '.css':
         return 'css', css_matches(path.read_text(errors='replace')), None
@@ -680,7 +946,7 @@ def report_site(site, paths, by_path, root, fp):
         if rel.startswith('.by-url/') and metadata[3]:
             rel += ' (' + metadata[3] + ')'
         try:
-            kind, matches, note = inspect_capture(path, metadata, fp)
+            kind, matches, note = inspect_capture(path, metadata, fp, site)
         except (OSError, UnicodeError) as error:
             kind, matches, note = None, [], str(error)
         if kind:
@@ -689,10 +955,10 @@ def report_site(site, paths, by_path, root, fp):
             notes[note].append(rel)
         for match in matches:
             evidence[match].append(rel)
-            if match.rule in ('jar_meter_code', 'css_bullet_layout'):
+            if match.rule in DATED_RULES:
                 stamp = (metadata[3].split('/web/', 1)[1][:14] if metadata[3] else rel.split('/')[1])
                 dated.append((match.rule, stamp, rel))
-    combined = meter_layout_match(dated)
+    combined = combined_match(dated)
     if combined:
         match, sources = combined
         evidence[match].extend(sources)
@@ -725,7 +991,7 @@ def main():
     parser.add_argument('directory', type=Path, help='collection of HOST/TIMESTAMP directories with optional HOST/meta.json, or one HOST directory')
     parser.add_argument('--domains-file', metavar='FILE', help='only classify these hosts in a collection, one per line (- reads stdin)')
     parser.add_argument('--reference-dump', type=Path, default=REFERENCE_DUMP,
-                        help='known reference dump for normalized JavaScript comparisons')
+                        help='known reference dump for JavaScript and ordered link comparisons')
     args = parser.parse_args()
     directory = args.directory.resolve()
     if not directory.is_dir():

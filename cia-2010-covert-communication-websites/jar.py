@@ -2,8 +2,9 @@
 """Statically inspect archived applet JARs. Never loads or executes their classes.
 
 Uses only Python's standard library; OpenSSL is optional for certificates.
-Input defaults to ../../cia-2010-websites-dump/ relative to the working
-directory. Reports, including endpoints.csv, are written to jar/.
+Pass individual files, archive directories, or both. Input defaults to
+../../cia-2010-websites-dump/ relative to the working directory.
+Reports, including endpoints.csv, are written to jar/ by default.
 This file is self-contained; --self-test runs its embedded regression checks.
 """
 
@@ -669,9 +670,9 @@ def date_rows(inventory, root=None):
     rows = []
     for artifact in inventory:
         file = artifact.get("jar", artifact.get("swf", ""))
-        if root is not None:
+        if root is not None and Path(file).is_relative_to(root):
             file = str(Path(file).relative_to(root))
-        artifact_type = "swf" if "swf" in artifact else Path(file).suffix.lstrip(".").lower()
+        artifact_type = "swf" if "swf" in artifact else Path(file.partition("?")[0]).suffix.lstrip(".").lower()
         if artifact.get("valid_zip") is False:
             artifact_type = "non-archive"
 
@@ -895,28 +896,49 @@ def write_certificates(inventory, path):
     return len(rows)
 
 
+def input_files(paths, extensions):
+    """Keep explicit files even if renamed. Filter directory scans by extension."""
+    files = set()
+    for path in paths:
+        if path.is_file():
+            files.add(path.resolve())
+        elif path.is_dir():
+            files.update(
+                file.resolve() for file in path.rglob("*")
+                if ".git" not in file.relative_to(path).parts
+                and file.name.partition("?")[0].lower().endswith(extensions)
+                and file.is_file()
+            )
+        else:
+            raise ValueError(f"input path does not exist: {path}")
+    return sorted(files)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("directory", nargs="?", type=Path,
-                        default=Path("../../cia-2010-websites-dump/"),
-                        help="input directory (default: ../../cia-2010-websites-dump/, relative to cwd)")
+    parser.add_argument("paths", nargs="*", type=Path, help="JAR/ZIP files or archive directories")
+    parser.add_argument("--output", type=Path, default=Path("jar"), help="report directory (default: %(default)s)")
     parser.add_argument("--self-test", action="store_true", help="run embedded tests against the input directory")
     args = parser.parse_args()
-    directory = args.directory.resolve()
-    if not directory.is_dir():
-        parser.error(f"input directory does not exist or is not a directory: {args.directory}")
+    inputs = args.paths or [Path("../../cia-2010-websites-dump/")]
+    directory = inputs[0].resolve() if len(inputs) == 1 and inputs[0].is_dir() else None
     if args.self_test:
         global ROOT
+        if directory is None:
+            parser.error("--self-test requires one existing dump directory")
         ROOT = directory
         suite = unittest.TestSuite(unittest.defaultTestLoader.loadTestsFromTestCase(c)
                                    for c in (DecoderTests, DateTests, PathTests, CertificateTests,))
         return 0 if unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful() else 1
-    output = Path.cwd() / "jar"
-    output.mkdir(exist_ok=True)
-    paths = [p for p in directory.rglob("*") if p.is_file() and p.suffix.lower() in ('.jar', '.zip')]
+    try:
+        paths = input_files(inputs, (".jar", ".zip"))
+    except ValueError as error:
+        parser.error(str(error))
+    output = args.output
+    output.mkdir(parents=True, exist_ok=True)
     summaries = []
     with (output / "strings.jsonl").open("w") as out, (output / "configs.jsonl").open("w") as configs:
-        for p in sorted(paths):
+        for p in paths:
             def emit(record):
                 line = json.dumps(dict(jar=str(p), **record), ensure_ascii=True) + "\n"
                 out.write(line)

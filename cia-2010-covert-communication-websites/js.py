@@ -15,7 +15,7 @@ from pathlib import Path
 import re
 from urllib.parse import urljoin, urlsplit
 
-from jar import archive_location, parse_endpoint, write_endpoints
+from jar import archive_location, input_files, parse_endpoint, write_endpoints
 
 
 DEFAULT_DUMP = Path(__file__).resolve().parents[2] / 'cia-2010-websites-dump'
@@ -209,22 +209,14 @@ def main():
     parser.add_argument('--output', type=Path, default=Path('js'), help='report directory (default: %(default)s)')
     args = parser.parse_args()
 
-    scripts = set()
-    for path in args.paths or [DEFAULT_DUMP]:
-        if path.is_dir():
-            scripts.update(
-                file.resolve() for file in path.rglob('*')
-                if '.git' not in file.relative_to(path).parts and file.is_file()
-                and file.name.partition('?')[0].lower().endswith('.js')
-            )
-        elif path.is_file():
-            scripts.add(path.resolve())
-        else:
-            parser.error(f'input path does not exist: {path}')
+    try:
+        scripts = input_files(args.paths or [DEFAULT_DUMP], ('.js',))
+    except ValueError as error:
+        parser.error(str(error))
 
     reports = []
     endpoint_pages = {}
-    for path in sorted(scripts):
+    for path in scripts:
         try:
             reports.append(inspect(path, endpoint_pages))
         except OSError as error:
