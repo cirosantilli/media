@@ -406,7 +406,11 @@
   "commsType": "jar-password-only",
   "commsAt": [
     "https://web.archive.org/web/20110207103008/http://soccerguidesite.com/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "축구 리그",
+    "imgDate": "2011-07-05T13:39"
+  }
 },
 {
   "host": "sportsnewsfinder.com",
@@ -705,7 +709,11 @@
   "source": "anonymous-data-source-1",
   "commsAt": [
     "https://web.archive.org/web/20101230073658/http://worldnewscenter.net/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "مركز أخبار العالم",
+    "imgDate": "2011-06-01T10:22"
+  }
 },
 {
   "ip": "62.22.61.196",
@@ -2359,7 +2367,11 @@
   "source": "anonymous-data-source-1",
   "commsAt": [
     "https://web.archive.org/web/20110208110213/http://stylishlydressed.com/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Stylishly Dress - Fashion News and Information to keep you looking your best",
+    "imgDate": "2011-06-06T19:39"
+  }
 },
 {
   "ip": "66.175.106.155",
@@ -3896,7 +3908,11 @@
   "archive": "https://web.archive.org/web/20101230025246id_/http://guidetoelectronics.net/",
   "commsAt": [
     "/login.html"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Guide to Electronics",
+    "imgDate": "2011-07-02T09:09"
+  }
 },
 {
   "ip": "204.176.39.110",
@@ -4183,7 +4199,11 @@
   "source": "anonymous-data-source-1",
   "commsAt": [
     "https://web.archive.org/web/20110208112820/http://subcontinentnews.com/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "SubcontinentNews.com : The news you need.",
+    "imgDate": "2011-06-19T08:30"
+  }
 },
 {
   "ip": "207.210.250.142",
@@ -4361,7 +4381,11 @@
   "commsUrl": "http://sec-larsports.com/field.jar",
   "commsAt": [
     "https://web.archive.org/web/20131013220735/http://sec-larsports.com"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Sec-Lar Sports",
+    "imgDate": "2011-06-24T05:25"
+  }
 },
 {
   "ip": "208.93.112.122",
@@ -4664,7 +4688,11 @@
   "source": "anonymous-data-source-1",
   "commsAt": [
     "http://zufash-dawn.com/logon.htm"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Untitled Document",
+    "imgDate": "2011-06-06T17:09"
+  }
 },
 {
   "ip": "209.162.192.56",
@@ -5240,7 +5268,11 @@
   "commsUrl": "https://secureserver.construction-zones.com/email/WebmailServlet",
   "commsAt": [
     "https://web.archive.org/web/20091130144158/http://construction-zones.com:80/login.html"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Coinstruction Environmental Impact",
+    "imgDate": "2011-06-20T01:13"
+  }
 },
 {
   "ip": "212.209.79.34",
@@ -6036,7 +6068,11 @@
   "commsType": "swf",
   "commsAt": [
     "https://web.archive.org/web/20101230040534/http://the-meridian.net/iframe.html"
-  ]
+  ],
+  "cqcounter": {
+    "title": "index",
+    "imgDate": "2011-06-07T09:20"
+  }
 },
 {
   "ip": "219.90.61.109",
@@ -6179,7 +6215,11 @@
   "host": "race26point2.com",
   "archive": "https://web.archive.org/web/20110202020622id_/http://race26point2.com/",
   "commsType": "cgi",
-  "commsUrl": "https://secure.race26point2.com/cgi-bin/foot.cgi"
+  "commsUrl": "https://secure.race26point2.com/cgi-bin/foot.cgi",
+  "cqcounter": {
+    "title": ":: race26point2 ::",
+    "imgDate": "2011-06-06T06:42"
+  }
 },
 {
   "ip": "219.90.62.233",
