@@ -5370,6 +5370,30 @@
   ]
 },
 {
+  "ip": "212.209.79.52",
+  "host": "newel-adserver.com",
+  "archive": "https://web.archive.org/web/20110208032943/http://newel-adserver.com/",
+  "commsUrl": "http://www.newel-adserver.com/newel.jar",
+  "commsType": "jar",
+  "commsAt": [
+    "https://web.archive.org/web/20070912120401/http://www.newel-adserver.com/ad.html"
+  ],
+  "cqcounter": {
+    "img": "blank"
+  }
+},
+{
+  "ip": "212.209.79.52",
+  "host": "neweladserver1.com",
+  "archive": "https://web.archive.org/web/20110208032943/http://neweladserver1.com/",
+  "comms": "https://web.archive.org/web/20100811000902/http://www.neweladserver1.com/newel.jar",
+  "commsType": "jar",
+  "commsAt": [
+    "https://web.archive.org/web/20080320192219/http://www.neweladserver1.com/ad.html"
+  ],
+  "source": "anonymous-data-source-1"
+},
+{
   "ip": "212.209.79.53",
   "host": "ourscubaworld.com",
   "archive": "https://web.archive.org/web/20110202112552/http://ourscubaworld.com/",
