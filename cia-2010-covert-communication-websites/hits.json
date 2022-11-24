@@ -86,6 +86,18 @@
   ]
 },
 {
+  "host": "cricket-enthusiast.com",
+  "commsType": "js",
+  "commsAt": [
+    "https://web.archive.org/web/20130902030816/https://xcricket-enthusiast.merchantquest.net/members.php"
+  ],
+  "source": "shared-ssl-cdx-search",
+  "cqcounter": {
+    "title": "Cricket Enthusiast",
+    "imgDate": "2011-07-08T23:01"
+  }
+},
+{
   "host": "cyhiraeth-intlnews.com",
   "archive": "https://web.archive.org/web/20110129052403/http://www.cyhiraeth-intlnews.com/",
   "comms": "https://web.archive.org/web/20110129052501/http://www.cyhiraeth-intlnews.com/cyber.jar",
@@ -108,6 +120,30 @@
   "commsAt": [
     "https://web.archive.org/web/20130526130749/http://dailynewsandsports.com/"
   ]
+},
+{
+  "host": "e-global-opportunities.org",
+  "archive": "https://web.archive.org/web/20110630221124/http://e-global-opportunities.org/",
+  "commsUrl": "https://e-global-opportunities.c4.ixwebhosting.com/cgi-bin/house.cgi",
+  "commsType": "cgi",
+  "additionalComms": [
+    {
+      "commsUrl": "https://e-global-opportunities.c12.ixsecure.com/cgi-bin/house.cgi",
+      "commsType": "cgi"
+    }
+  ],
+  "commsAt": [
+    "https://web.archive.org/web/20110926050418/http://e-global-opportunities.org/distressed.htm",
+    "https://web.archive.org/web/20111028004858/http://e-global-opportunities.org/distressed.htm"
+  ],
+  "source": "shared-ssl-cdx-search",
+  "dnsA20110203": [
+    "76.163.64.191"
+  ],
+  "cqcounter": {
+    "title": "index",
+    "imgDate": "2011-06-24T07:39"
+  }
 },
 {
   "host": "euronewsonline.net",
@@ -218,6 +254,15 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "76.163.230.97"
+  ]
+},
+{
+  "host": "globalsentinelsite.com",
+  "archive": "https://web.archive.org/web/20110201094751/http://globalsentinelsite.com/",
+  "comms": "https://web.archive.org/web/20110201094846/http://globalsentinelsite.com/steps.jar",
+  "commsType": "jar-password-only",
+  "commsAt": [
+    "https://web.archive.org/web/20110201094751/http://globalsentinelsite.com/"
   ]
 },
 {
@@ -386,6 +431,18 @@
   ]
 },
 {
+  "host": "live-healthy-now.com",
+  "archive": "https://web.archive.org/web/20110202201254/http://live-healthy-now.com/",
+  "commsAt": [
+    "https://host.hostassured.com/live-healthy-now/chat.html"
+  ],
+  "source": "shared-ssl-cdx-search",
+  "cqcounter": {
+    "title": "index",
+    "imgDate": "2011-06-04T01:20"
+  }
+},
+{
   "host": "magneticfieldnews.com",
   "archive": "https://web.archive.org/web/20100515102926/http://magneticfieldnews.com/",
   "comms": "https://web.archive.org/web/20100515103300/http://magneticfieldnews.com/science.jar",
@@ -418,6 +475,17 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "216.119.134.148"
+  ]
+},
+{
+  "host": "middleeastheadlines.com",
+  "archive": "https://web.archive.org/web/20110201132556/http://middleeastheadlines.com/",
+  "commsAt": [
+    "https://middleeastheadlines.c4.ixwebhosting.com/lunchtime.html"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "76.162.10.55"
   ]
 },
 {
@@ -507,6 +575,19 @@
   ]
 },
 {
+  "host": "news-break.net",
+  "archive": "https://web.archive.org/web/20101229185221/http://news-break.net/",
+  "commsUrl": "https://www111.safesecureweb.com/newsbreak/cgi-bin/ma.cgi",
+  "commsType": "cgi",
+  "commsAt": [
+    "https://web.archive.org/web/20101229185221/http://news-break.net/"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "65.36.204.87"
+  ]
+},
+{
   "host": "news-latina.com",
   "archive": "https://web.archive.org/web/20110208065123/http://news-latina.com/",
   "comms": "https://web.archive.org/web/20110208065133/http://news-latina.com/news.jar",
@@ -581,6 +662,17 @@
   ]
 },
 {
+  "host": "newsworldintl.com",
+  "archive": "https://web.archive.org/web/20110208071937/http://newsworldintl.com/",
+  "commsAt": [
+    "https://newsworldintl.c4.ixwebhosting.com/login.html"
+  ],
+  "source": "anonymous-data-source-1",
+  "dnsA20110203": [
+    "76.162.245.209"
+  ]
+},
+{
   "host": "newsworldsite.com",
   "archive": "https://web.archive.org/web/20110208071937/http://newsworldsite.com/",
   "comms": "https://web.archive.org/web/20110208071946/http://newsworldsite.com/steps.jar",
@@ -603,6 +695,15 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "69.5.28.141"
+  ]
+},
+{
+  "host": "nouvelles-d-aujourdhuis.com",
+  "archive": "https://web.archive.org/web/20110128173431/http://nouvelles-d-aujourdhuis.com/",
+  "commsUrl": "http://nouvelles-d-aujourdhuis.com/Headlines.jar",
+  "commsType": "jar",
+  "commsAt": [
+    "https://web.archive.org/web/20090405045548/http://nouvelles-d-aujourdhuis.com/members.html"
   ]
 },
 {
@@ -817,6 +918,26 @@
   "source": "anonymous-data-source-1",
   "dnsA20110203": [
     "206.217.192.118"
+  ]
+},
+{
+  "host": "yourglobalecon.com",
+  "archive": "https://web.archive.org/web/20110208154727/http://yourglobalecon.com/",
+  "commsUrl": "https://sslserver.com/yourglobalecon.com/cgi-bin/hedge.cgi",
+  "commsType": "cgi",
+  "additionalComms": [
+    {
+      "commsUrl": "https://sslserver.com/yourglobalecon.com/cgi-bin/main.cgi",
+      "commsType": "cgi"
+    }
+  ],
+  "commsAt": [
+    "https://web.archive.org/web/20110208154727/http://yourglobalecon.com/",
+    "https://web.archive.org/web/20040301193736/http://yourglobalecon.com/about.htm"
+  ],
+  "source": "shared-ssl-cdx-search",
+  "dnsA20110203": [
+    "216.169.150.228"
   ]
 },
 {

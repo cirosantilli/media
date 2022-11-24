@@ -1,11 +1,22 @@
 [
 {
   "domain": "aaucinema.com",
-  "ip": "69.30.52.179"
+  "ip": "69.30.52.179",
+  "note": "No Wayback captures found for 2007-2013."
+},
+{
+  "domain": "africainnews.com",
+  "ip": "72.167.232.43",
+  "note": "Likely false positive. The 2010 homepage identifies the site as a Newsmine property. The Flash file contains news headlines and links to Newsmine search, advertising and other properties. https://web.archive.org/web/20100617123110/http://www.africainnews.com/ https://web.archive.org/web/20110202135525/http://africainnews.com/africainnews.swf DNSHistory lists 72.167.232.43 from 2009-12-29 to 2010-07-28. ViewDNS also lists it on 2011-09-08, then 68.178.232.100, 68.178.232.99, 97.74.42.79 and 50.63.202.92. Checked 72.167.232.33 - 72.167.232.53 and 97.74.42.69 - 97.74.42.89."
 },
 {
   "domain": "boxing-tko.com",
-  "ip": "69.30.52.186"
+  "ip": "69.30.52.186",
+  "note": "No Wayback captures found for 2007-2013."
+},
+{
+  "domain": "cisultan.com",
+  "note": "False positive. The C&I Sultan clothing store preloads all five atlanta.serversecured.net/~cisultan/ rollover images on its homepage, including index_72_vanity_over.jpg for Vanity Fair. https://web.archive.org/web/20090207082758id_/http://cisultan.com/"
 },
 {
   "domain": "dailygrindnews.com",
@@ -13,7 +24,8 @@
 },
 {
   "domain": "e-remotestorage.com",
-  "ip": "69.30.52.184"
+  "ip": "69.30.52.184",
+  "note": "No Wayback captures found for 2007-2013."
 },
 {
   "domain": "eanews.net",
@@ -21,7 +33,8 @@
 },
 {
   "domain": "eunewsandmore.com",
-  "ip": "69.30.52.178"
+  "ip": "69.30.52.178",
+  "note": "No Wayback captures found for 2007-2013."
 },
 {
   "domain": "gadget-world.info",
@@ -29,7 +42,8 @@
 },
 {
   "domain": "global-headlinenews.com",
-  "ip": "69.30.52.169"
+  "ip": "69.30.52.169",
+  "note": "No Wayback captures found for 2007-2013."
 },
 {
   "domain": "globalcorefinances.net",
@@ -45,7 +59,8 @@
 },
 {
   "domain": "hangulscriptnews.com",
-  "ip": "69.30.52.186"
+  "ip": "69.30.52.186",
+  "note": "No Wayback captures found for 2007-2013. Possible visual match in the CQ Counter screenshot."
 },
 {
   "domain": "headlinesontheside.com",
@@ -57,35 +72,26 @@
 },
 {
   "domain": "koreanlatestnews.com",
-  "ip": "69.30.52.177"
+  "ip": "69.30.52.177",
+  "note": "No Wayback captures found for 2007-2013."
 },
 {
   "domain": "ktsoccerworld.com",
-  "ip": "208.106.225.152"
+  "ip": "208.106.225.152",
+  "note": "Likely false positive. The 2009 homepage advertises a one-time $40 fee for over 20 football training sessions and printable PDFs. Both registration and login use www2382.ssldomain.com. The login offers password recovery and a Remember Me cookie. https://web.archive.org/web/20090616122051/http://www.ktsoccerworld.com/index.asp https://web.archive.org/web/20090616122116/http://www.ktsoccerworld.com/ktlogin.asp"
 },
 {
   "domain": "latinamericantorch.com",
-  "ip": "69.30.52.187"
-},
-{
-  "domain": "middleeastheadlines.com",
-  "ip": "76.162.10.55"
+  "ip": "69.30.52.187",
+  "note": "No Wayback captures found for 2007-2013."
 },
 {
   "domain": "myskynews.com",
   "ip": "195.81.177.86"
 },
 {
-  "domain": "news-break.net",
-  "ip": "65.36.204.87"
-},
-{
   "domain": "newsafg.com",
   "ip": "208.178.94.137"
-},
-{
-  "domain": "newsworldintl.com",
-  "ip": "76.162.245.209"
 },
 {
   "domain": "newsworthyreports.com",
@@ -97,7 +103,8 @@
 },
 {
   "domain": "pak-technews.com",
-  "ip": "69.30.52.162"
+  "ip": "69.30.52.162",
+  "note": "No Wayback captures found for 2007-2013. Possible visual match in the CQ Counter screenshot."
 },
 {
   "domain": "pashtonewspromo.com",
@@ -108,8 +115,14 @@
   "ip": "209.242.232.135"
 },
 {
+  "domain": "profitflownews.com",
+  "ip": "209.133.118.3",
+  "note": "Possible hit based on initials only. No archived link to secure-cert.net/~pfn/space.php. The 2011 homepage has an empty body and CQ Counter is empty."
+},
+{
   "domain": "ramarosworldfootball.com",
-  "ip": "69.30.52.188"
+  "ip": "69.30.52.188",
+  "note": "No Wayback captures found for 2007-2013."
 },
 {
   "domain": "southoceannews.com",
@@ -153,15 +166,23 @@
 },
 {
   "domain": "timely-reporting.com",
-  "ip": "69.30.52.181"
+  "ip": "69.30.52.181",
+  "note": "No Wayback captures found for 2007-2013."
+},
+{
+  "domain": "todaysolar.com",
+  "ip": "74.208.62.112",
+  "note": "Likely false positive. The NetObjects Fusion homepage passes four product images and links to products.html to DynamicBanner.class. AdBannerDeploy.jar implements the banner transitions. https://web.archive.org/web/20110207094740/http://todaysolar.com/ https://web.archive.org/web/20110207094748/http://todaysolar.com/AdBannerDeploy.jar DNSHistory lists 74.208.62.112 from 2009-08-11 to 2011-03-01 and ViewDNS lists it on 2012-11-12."
 },
 {
   "domain": "toparabnewstoday.com",
-  "ip": "69.30.52.167"
+  "ip": "69.30.52.167",
+  "note": "No Wayback captures found for 2007-2013."
 },
 {
   "domain": "ursportsnews.com",
-  "ip": "69.30.52.171"
+  "ip": "69.30.52.171",
+  "note": "No Wayback captures found for 2007-2013."
 },
 {
   "domain": "vacationseeker.net",
@@ -177,7 +198,8 @@
 },
 {
   "domain": "wildhuntingnews.com",
-  "ip": "69.30.52.166"
+  "ip": "69.30.52.166",
+  "note": "No Wayback captures found for 2007-2013."
 },
 {
   "domain": "windowonthesky.com",
@@ -201,6 +223,7 @@
 },
 {
   "domain": "yourspecialnews.net",
-  "ip": "69.30.52.168"
+  "ip": "69.30.52.168",
+  "note": "The only 2007-2013 Wayback capture is the US Petabox landing page. https://web.archive.org/web/20130715230358/http://yourspecialnews.net/"
 }
 ]

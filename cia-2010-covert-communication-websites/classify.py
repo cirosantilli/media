@@ -25,7 +25,7 @@ import swf as SWF
 REFERENCE_DUMP = Path(__file__).resolve().parents[2] / 'cia-2010-websites-dump'
 CLIENT_VERSION = 6
 HIT_SCORE = .85
-POLICY = 'heuristic-v10 (highest single or combined rule score, uncalibrated)'
+POLICY = 'heuristic-v13 (highest single or combined rule score, uncalibrated)'
 
 
 def bytes_hash(data):
@@ -244,6 +244,8 @@ REFERENCES = {
     'promo_frameset': 'newsafg.com/20110208063031/index.html (unconfirmed)',
     'psd_page': 'intlnewsmart.com/20110202053432/index.html; webofcheer.com/20110207150839/index.html',
     'psd_page2_grid': 'abbozzo.net/20101228230643/index.html',
+    'idea_header_buttons': 'conquermstoday.com/20110207220642/index.html',
+    'feeddirect_buttons': 'globaltourist.net/20061126213720/news.html',
     'annotated_wrappage': 'venabucear.com/20090402140341/index.html',
     'annotated_subpages': 'www.24hoursprimenews.com/20090629065757/africa.html',
     'annotated_torso': 'www.ecobeatnews.com/20101114084050/index.html',
@@ -253,6 +255,14 @@ REFERENCES = {
     'annotated_feed': 'kickofffootballnews.com/20100512232625/rss_football.html',
     'css_feed_colors': 'outdooractivesports.com/20110202113838/style.css',
     'css_list_chroma': 'worldnewsandent.com/20110210043932/news.css',
+    'css_list_comments': 'todaysnewsandweather-ru.com/20110207094721/style.css',
+    'css_list_descriptors': 'profile-news.com/20110128181809/profile.css',
+    'login_applet_registration': 'nouvelles-d-aujourdhuis.com/20090405045548/members.html',
+    'nested_feed_style': 'half-court.net/20101229100253/half_pbah.html',
+    'css_linkscroll': 'material-science.org/20110828105040/materials.css',
+    'textbox_feed': 'material-science.org/20110828104924/index.html',
+    'css_scrollbar_3dlight': 'iraniangoalkicks.com/20110202092029/style.css',
+    'regional_rss_rollovers': 'fastnews-online.com/20110202145228/index.html',
     'css_bullet': 'starwarsweb.net/20101230033457/force.css',
     'css_bullet_layout': 'capture-nature.com/20110201104831/photo.css',
     'css_layout': 'd-words.com/20110207095308/docnews.css',
@@ -280,8 +290,15 @@ RSS_NEWS_FEED = """
 RSS_NEWS_FEED_KEY = ''.join(RSS_NEWS_FEED.lower().split())
 
 
+FEED_STYLE_SEQUENCE = (
+    '.style1{font-size:11px}.style4{font-size:9}.style5{font-size:12px;font-weight:bold;}'
+    '.style6{font-size:14px;font-weight:bold;}.style7{font-size:12px;font-weight:bold;color:'
+)
+
+
 def css_matches(text):
-    comments = {' '.join(c.lower().split()).rstrip('. ') for c in re.findall(r'/\*(.*?)\*/', text, re.S)}
+    ordered = [' '.join(c.lower().split()).rstrip('. ') for c in re.findall(r'/\*(.*?)\*/', text, re.S)]
+    comments = set(ordered)
     layout = [comment for comment in LAYOUT if comment in comments]
     matches = []
     if BULLET in comments:
@@ -289,9 +306,35 @@ def css_matches(text):
                              'CSS comments: ' + ' | '.join([BULLET, *layout])))
     elif len(layout) >= 3:
         matches.append(Match('css_layout', .65, 'CSS comments: ' + ' | '.join(layout)))
+    # profile-news has an extra "wh" colour note before the first descriptor.
+    # Preserve repetitions and order within the list block.
+    descriptor = 'controls descriptor text for links'
+    if 'whole box info' in comments and descriptor in comments:
+        for i, comment in enumerate(ordered):
+            if comment != 'whole box info':
+                continue
+            block = [c for c in ordered[i:i+7] if c != 'wh']
+            if block[:6] == ['whole box info', descriptor, descriptor, 'item info', 'link on item info', 'red']:
+                matches.append(Match('css_list_descriptors', .88, 'Ordered CSS comments: ' + ' | '.join(block[:6])))
+                break
+            if block[:3] == ['whole box info', descriptor, 'link on item info']:
+                matches.append(Match('css_list_comments', .65, 'Ordered CSS comments: ' + ' | '.join(block[:3])))
     rules = re.sub(r'/\*.*?\*/', '', text.lower(), flags=re.S)
-    if '.rssnewsfeed' in rules and RSS_NEWS_FEED_KEY in ''.join(rules.split()):
+    compact = ''.join(rules.split())
+    if '.rssnewsfeed' in rules and RSS_NEWS_FEED_KEY in compact:
         matches.append(Match('css_rss_news_feed', .70, 'Four consecutive .rssNewsFeed rules with #004C87 and #2B81B5'))
+    # The parser retains the second opening tag as text inside the first style.
+    if ('<!--<styletype="text/css"><!--' in compact and 'background-image:url();' in compact
+            and FEED_STYLE_SEQUENCE in compact):
+        matches.append(Match('nested_feed_style', .90, 'Duplicate style opener, empty background URL and .style1/4/5/6/7 sequence with unitless font-size: 9'))
+    if re.search(r'body\{scrollbar-face-color:#[0-9a-f]{6};scrollbar-shadow-color:#ffffff;'
+                 r'scrollbar-highlight-color:#ffffff;scrollbar-3dlight-color:#d8d892;'
+                 r'scrollbar-darkshadow-color:#ffffff;scrollbar-track-color:#ffffff;'
+                 r'scrollbar-arrow-color:#[0-9a-f]{6};?\}', compact):
+        matches.append(Match('css_scrollbar_3dlight', .65, 'Seven ordered BODY scrollbar colors with #d8d892 between white highlights and shadows'))
+    if re.search(r'\.linkscroll\w*\{position:absolute;filter:chroma\(color=#123456\);'
+                 r'width:\d+px;height:\d+px;z-index:1;overflow:auto;[^}]*scrollbar-track-color:#123456\b', compact):
+        matches.append(Match('css_linkscroll', .65, 'Absolute linkscroll panel with Chroma, pixel dimensions, z-index:1, overflow:auto and #123456 track'))
     # Both invalid declarations survive in the same selectors across copies.
     if (re.search(r'#container\s*\{[^}]*height\s*:\s*100%\s+auto\s*;', rules)
             and re.search(r'\.scroll\s*\{[^}]*background\s*:\s*#1234\s*;[^}]*scrollbar-arrow-color\s*:\s*#0000000\s*;', rules)):
@@ -442,8 +485,17 @@ def feed_menu_match(soup):
 
 LOGIN_RULES = {'hosting_cgi_link', 'shared_host_cgi_link', 'shared_host_login_link',
                'doteasy_account_link', 'merchantquest_x_link', 'maydan_link'}
-TEMPLATE_RULES = {'css_bullet', 'css_bullet_layout', 'ordered_links', 'numbered_news_feeds', 'middle_links_menu'}
-DATED_RULES = LOGIN_RULES | TEMPLATE_RULES | {'jar_meter_code', 'css_rss_news_feed', 'feed_login_image'}
+TEMPLATE_RULES = {'css_bullet', 'css_bullet_layout', 'ordered_links', 'numbered_news_feeds', 'middle_links_menu',
+                  'idea_header_buttons', 'feeddirect_buttons'}
+# Highest score first, since combined_match returns the first qualifying pair.
+COMBINATIONS = (
+    ({'jar_meter_code'}, {'css_bullet_layout'}, 'meter_with_css', .90),
+    ({'textbox_feed'}, {'css_linkscroll'}, 'textbox_feed_with_css', .88),
+    ({'feed_login_image'}, {'css_rss_news_feed'}, 'feed_login_with_css', .87),
+    (LOGIN_RULES, TEMPLATE_RULES, 'login_with_template', .87),
+    ({'regional_rss_rollovers'}, {'css_scrollbar_3dlight'}, 'regional_rss_with_css', .86),
+)
+DATED_RULES = {rule for left, right, _, _ in COMBINATIONS for rule in left | right}
 
 
 def combined_match(captures):
@@ -458,10 +510,7 @@ def combined_match(captures):
             continue
         dated.append((when, rule, path))
     dated.sort()
-    for left, right, name, score in (
-            ({'jar_meter_code'}, {'css_bullet_layout'}, 'meter_with_css', .90),
-            ({'feed_login_image'}, {'css_rss_news_feed'}, 'feed_login_with_css', .87),
-            (LOGIN_RULES, TEMPLATE_RULES, 'login_with_template', .87)):
+    for left, right, name, score in COMBINATIONS:
         # The closest cross-group pair must be adjacent after filtering.
         eligible = [item for item in dated if item[1] in left or item[1] in right]
         for (start, first, a), (end, second, b) in zip(eligible, eligible[1:]):
@@ -492,7 +541,7 @@ HOSTING_SETUP_MESSAGE = re.compile(
 
 
 # Cheap prefilter for the full DOM checks, including interior content pages.
-LAYOUT_MARKUP = re.compile(r'iframe\.html|rssNewsFeed|middle_links|ends?_wrappage|ends_subpages|torsocontainer|rss_english_news_africa|rssfeedtitle|AP\s+Top\s+Headlines', re.I)
+LAYOUT_MARKUP = re.compile(r'iframe\.html|rssNewsFeed|middle_links|ends?_wrappage|ends_subpages|torsocontainer|rss_english_news_africa|rssfeedtitle|AP\s+Top\s+Headlines|p\.feeddirect\.com/page|images/textbox\.jpg|_rss_news\.html', re.I)
 REGIONAL_FEEDS = [f'rss_english_news_{region}.html' for region in
                   ('africa', 'centralafrica', 'eastafrica', 'northafrica', 'westafrica')]
 WORLD_FEEDS = ('Yahoo', 'AP Top Headlines', 'BBC News', 'CBC', 'CTV', 'Google News',
@@ -547,6 +596,23 @@ PSD_EXPORT = re.compile(
 PAGE_NAME = re.compile(r'(?:pg|page)[12][a-c]?', re.I)
 
 
+SWAP_IMAGE = re.compile(r"""MM_swapImage\(\s*['"][^'"]+['"]\s*,\s*['"]['"]\s*,\s*['"]([^'"]+)['"]""", re.I)
+
+
+def rollover_buttons(soup, suffix):
+    """Count distinct navigation images paired with their actual hover images."""
+    buttons = set()
+    for link in soup.find_all('a', href=True, onmouseover=True):
+        swap = SWAP_IMAGE.search(link['onmouseover'])
+        if not swap:
+            continue
+        for image in link.find_all('img', src=True):
+            src = image['src'].lower()
+            if src.endswith('_btn.jpg') and src[:-4] + suffix + '.jpg' == swap[1].lower():
+                buttons.add(src)
+    return len(buttons)
+
+
 def photoshop_matches(soup):
     """An exported title and its PSD name are a single piece of evidence."""
     title = soup.title.get_text(strip=True) if soup.title else ''
@@ -557,6 +623,9 @@ def photoshop_matches(soup):
         stem = source[1]
         same = title.casefold() == stem.casefold()
         detail = stem + '.psd' + (f' matches <title>{title}</title>' if same else '')
+        if (stem.lower() == 'idea' and soup.find('img', width='800', src=re.compile(r'(?:^|/)index_header\.jpg$', re.I))
+                and (count := rollover_buttons(soup, '_rollover')) >= 3):
+            yield Match('idea_header_buttons', .78, f'idea.psd, 800px index_header.jpg and {count} _btn_rollover.jpg buttons')
         if not PAGE_NAME.fullmatch(stem):
             yield Match('psd_source', .30 if same else .20, detail)
             continue
@@ -601,6 +670,26 @@ def feed_layout_matches(soup):
 def layout_matches(soup):
     comments = {' '.join(c.lower().split()) for c in soup.find_all(string=lambda node: isinstance(node, Comment))}
     matches = list(feed_layout_matches(soup))
+    for cell in soup.find_all('td', background='images/textbox.jpg'):
+        panel = cell.find('div', id='Layer1', class_=re.compile(r'^linkscroll\w*$', re.I))
+        if panel and panel.find('script', src=re.compile(r'//www\.feed2js\.org//feed2js\.php\?', re.I)):
+            matches.append(Match('textbox_feed', .70, 'images/textbox.jpg cell with Layer1 linkscroll panel and double slash Feed2JS URL'))
+            break
+    frames = {frame['name'] for frame in soup.find_all('iframe', attrs={'name': True})}
+    feeds = set()
+    for link in soup.find_all('a', href=re.compile(r'_rss_news\.html$', re.I)):
+        stem = link['href'].lower().removesuffix('_rss_news.html')
+        rollover = link.get('onmouseover', '').lower()
+        image = link.find('img', src=True)
+        if (link.get('target') in frames and 'mm_swapimage(' in rollover
+                and f'images/{stem}_over.' in rollover and image
+                and image['src'].lower() in (f'images/{stem}.gif', f'images/{stem}.jpg')):
+            feeds.add(stem)
+    if len(feeds) >= 4:
+        matches.append(Match('regional_rss_rollovers', .60, f'{len(feeds)} _rss_news.html links targeting iframes with matching image and _over rollover names'))
+    if (soup.find('script', src=re.compile(r'^(?:https?:)?//p\.feeddirect\.com/page\?', re.I))
+            and (count := rollover_buttons(soup, '_over')) >= 3):
+        matches.append(Match('feeddirect_buttons', .70, f'FeedDirect news script and {count} _btn_over.jpg buttons'))
     if soup.find('iframe', attrs={'name': 'middle_links', 'src': 'links_home.html'}):
         links = {a['href'] for a in soup.find_all('a', target='middle_links',
                                                  href=re.compile(r'^links_[a-z_]+\.html$'))}
@@ -658,12 +747,13 @@ MERCHANTQUEST_LINK = re.compile(
 DOTEASY_ACCOUNT = re.compile(r'https://dprhcp\d+\.doteasy\.com/~[\w-]+/[\w-]+\.(?:php|html?)(?:$|[?#])', re.I)
 SHARED_HOST_LINK = re.compile(
     r'(?:https?:)?//(?:[\w.-]+\.(?:ixwebhosting\.com|hostexcellence\.com|accu-find\.com|safesecureweb\.com|'
-    r'securewebsession\.com|hrwebservices\.net|doteasy\.com|hostassured\.com)|secure-cart\.net)(?::\d+)?/', re.I)
+    r'securewebsession\.com|hrwebservices\.net|doteasy\.com|hostassured\.com|ixsecure\.com)|secure-cart\.net|sslserver\.com)(?::\d+)?/', re.I)
 HOSTING_CGI_LINK = re.compile(
-    r'(?:https?:)?//[\w.-]+\.c\d+\.(?:ixwebhosting|hostexcellence)\.com/cgi-bin/[\w-]+\.cgi(?:$|[?#])', re.I)
+    r'(?:https?:)?//[\w.-]+\.c\d+\.(?:ixwebhosting|hostexcellence|ixsecure)\.com/cgi-bin/[\w-]+\.cgi(?:$|[?#])', re.I)
 SHARED_ACCOUNT_CGI = re.compile(
     r'https://(?:'
     r'secure\d+\.accu-find\.com/[\w-]+-bin/'
+    r'|sslserver\.com/(?:[\w-]+\.)+[a-z]+/cgi-bin/'
     r'|(?:www\d+\.safesecureweb\.com|secure\d+\.securewebsession\.com|host\.hostassured\.com)/[\w.-]+/cgi-bin/'
     r'|(?:securehost\d+\.hrwebservices\.net|secure-cart\.net)/~[\w-]+/cgi-bin/'
     r')[\w-]+\.cgi(?:$|[?#])', re.I)
@@ -699,6 +789,11 @@ def html_jar_matches(soup):
             archive = re.fullmatch(r'([\w-]+)\.jar', tag.get('archive', '').strip(), re.I)
             code = tag.get('code', '').strip()
             params = tag.find_all('param')
+            if archive and code and tag.find_parent(id='login'):
+                info = soup.find(id='login_info')
+                if info and info.find('a', href=re.compile(r'^(?:\./)?error\.html$', re.I)):
+                    matches.append(Match('login_applet_registration', .87,
+                                         f'{archive[0]} ({code}) with MAYSCRIPT in #login and #login_info linking to error.html'))
             if (archive and re.fullmatch(r'(?:[\w$]+\.)+[\w$]+', code.removesuffix('.class')) and len(params) == 1
                     and params[0].get('name', '').lower() == 'cabbase'
                     and params[0].get('value', '').strip().lower() == archive[1].lower() + '.cab'):
