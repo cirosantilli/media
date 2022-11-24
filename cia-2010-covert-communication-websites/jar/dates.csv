@@ -1,41 +1,108 @@
 file,artifact_type,kind,entry,member,raw_value,local_datetime,timezone,utc_datetime
 plugged-into-news.net/20101229222249/weatherbug.zip,zip,zip_entry_timestamp,,,2005-06-02T15:08:10,2005-06-02T15:08:10,unspecified,
+plugged-into-news.net/20131101104829/weatherbug.zip,zip,zip_entry_timestamp,,,2005-06-02T15:08:10,2005-06-02T15:08:10,unspecified,
 plugged-into-news.net/20101229222249/weatherbug.zip,zip,wayback_capture,,,20101229222249,2010-12-29T22:22:49,UTC,2010-12-29T22:22:49Z
+plugged-into-news.net/20131101104829/weatherbug.zip,zip,wayback_capture,,,20131101104829,2013-11-01T10:48:29,UTC,2013-11-01T10:48:29Z
 travelxtreme.net/20101226193020/xtreme.jar,jar,zip_entry_timestamp,,,2006-03-03T11:47:52,2006-03-03T11:47:52,unspecified,
+travelxtreme.net/20110109214912/xtreme.jar,jar,zip_entry_timestamp,,,2006-03-03T11:47:52,2006-03-03T11:47:52,unspecified,
 travelxtreme.net/20101226193020/xtreme.jar,jar,zip_entry_timestamp,,,2006-03-03T11:47:54,2006-03-03T11:47:54,unspecified,
+travelxtreme.net/20110109214912/xtreme.jar,jar,zip_entry_timestamp,,,2006-03-03T11:47:54,2006-03-03T11:47:54,unspecified,
 travelxtreme.net/20101226193020/xtreme.jar,jar,wayback_capture,,,20101226193020,2010-12-26T19:30:20,UTC,2010-12-26T19:30:20Z
+travelxtreme.net/20110109214912/xtreme.jar,jar,wayback_capture,,,20110109214912,2011-01-09T21:49:12,UTC,2011-01-09T21:49:12Z
+www.travelxtreme.net/20111011203450/xtreme.jar,jar,zip_entry_timestamp,,,2006-03-03T11:47:52,2006-03-03T11:47:52,unspecified,
+www.travelxtreme.net/20111011203450/xtreme.jar,jar,zip_entry_timestamp,,,2006-03-03T11:47:54,2006-03-03T11:47:54,unspecified,
+www.travelxtreme.net/20111011203450/xtreme.jar,jar,wayback_capture,,,20111011203450,2011-10-11T20:34:50,UTC,2011-10-11T20:34:50Z
+inkfreenews.com/20110201181047/break.jar,jar,zip_entry_timestamp,,,2006-04-19T14:38:02,2006-04-19T14:38:02,unspecified,
+inkfreenews.com/20110201181047/break.jar,jar,zip_entry_timestamp,,,2006-04-19T14:38:04,2006-04-19T14:38:04,unspecified,
+inkfreenews.com/20110201181047/break.jar,jar,wayback_capture,,,20110201181047,2011-02-01T18:10:47,UTC,2011-02-01T18:10:47Z
+yundongxinwen.com/20110208231323/SportHealth.jar,jar,zip_entry_timestamp,,,2006-04-26T14:59:24,2006-04-26T14:59:24,unspecified,
+yundongxinwen.com/20110208231323/SportHealth.jar,jar,zip_entry_timestamp,,,2006-04-26T14:59:26,2006-04-26T14:59:26,unspecified,
+yundongxinwen.com/20110208231323/SportHealth.jar,jar,wayback_capture,,,20110208231323,2011-02-08T23:13:23,UTC,2011-02-08T23:13:23Z
 fastnews-online.com/20110202145441/worldnews.jar,jar,zip_entry_timestamp,,,2006-05-04T14:17:26,2006-05-04T14:17:26,unspecified,
 fastnews-online.com/20110202145441/worldnews.jar,jar,zip_entry_timestamp,,,2006-05-04T14:17:28,2006-05-04T14:17:28,unspecified,
 fastnews-online.com/20110202145441/worldnews.jar,jar,wayback_capture,,,20110202145441,2011-02-02T14:54:41,UTC,2011-02-02T14:54:41Z
 factorforcenews.com/20110202125321/factorspeed.jar,jar,zip_entry_timestamp,,,2006-07-12T23:11:36,2006-07-12T23:11:36,unspecified,
 factorforcenews.com/20110202125321/factorspeed.jar,jar,wayback_capture,,,20110202125321,2011-02-02T12:53:21,UTC,2011-02-02T12:53:21Z
 world-news-online.net/20101226225412/scrollingnews.jar,jar,zip_entry_timestamp,,,2006-07-21T11:50:44,2006-07-21T11:50:44,unspecified,
+world-news-online.net/20110112185847/scrollingnews.jar,jar,zip_entry_timestamp,,,2006-07-21T11:50:44,2006-07-21T11:50:44,unspecified,
 world-news-online.net/20101226225412/scrollingnews.jar,jar,zip_entry_timestamp,,,2006-07-21T11:50:46,2006-07-21T11:50:46,unspecified,
+world-news-online.net/20110112185847/scrollingnews.jar,jar,zip_entry_timestamp,,,2006-07-21T11:50:46,2006-07-21T11:50:46,unspecified,
 world-news-online.net/20101226225412/scrollingnews.jar,jar,wayback_capture,,,20101226225412,2010-12-26T22:54:12,UTC,2010-12-26T22:54:12Z
-world-news-online.net/20131208104410/scrollingnews.jar,non-archive,wayback_capture,,,20131208104410,2013-12-08T10:44:10,UTC,2013-12-08T10:44:10Z
+world-news-online.net/20110112185847/scrollingnews.jar,jar,wayback_capture,,,20110112185847,2011-01-12T18:58:47,UTC,2011-01-12T18:58:47Z
 information-junky.com/20110201160020/infoweather.jar,jar,zip_entry_timestamp,,,2006-09-07T19:58:40,2006-09-07T19:58:40,unspecified,
 information-junky.com/20110201160020/infoweather.jar,jar,wayback_capture,,,20110201160020,2011-02-01T16:00:20,UTC,2011-02-01T16:00:20Z
+especialesmonedas.com/20110201130814/Invest.jar,jar,zip_entry_timestamp,,,2006-09-11T14:36:02,2006-09-11T14:36:02,unspecified,
+especialesmonedas.com/20110201130814/Invest.jar,jar,zip_entry_timestamp,,,2006-09-11T14:36:04,2006-09-11T14:36:04,unspecified,
+especialesmonedas.com/20110201130814/Invest.jar,jar,wayback_capture,,,20110201130814,2011-02-01T13:08:14,UTC,2011-02-01T13:08:14Z
 worldedgenews.com/20110210022316/WENUpdater.jar,jar,zip_entry_timestamp,,,2006-11-03T09:07:36,2006-11-03T09:07:36,unspecified,
 worldedgenews.com/20110210022316/WENUpdater.jar,jar,wayback_capture,,,20110210022316,2011-02-10T02:23:16,UTC,2011-02-10T02:23:16Z
 globalinvestmentnews.net/20101229090847/ginews.jar,jar,zip_entry_timestamp,,,2006-12-20T18:10:58,2006-12-20T18:10:58,unspecified,
+globalinvestmentnews.net/20111018021808/ginews.jar,jar,zip_entry_timestamp,,,2006-12-20T18:10:58,2006-12-20T18:10:58,unspecified,
 globalinvestmentnews.net/20101229090847/ginews.jar,jar,wayback_capture,,,20101229090847,2010-12-29T09:08:47,UTC,2010-12-29T09:08:47Z
+globalinvestmentnews.net/20111018021808/ginews.jar,jar,wayback_capture,,,20111018021808,2011-10-18T02:18:08,UTC,2011-10-18T02:18:08Z
 latinamericanewsbeat.com/20100513191045/today.jar,jar,zip_entry_timestamp,,,2007-01-16T12:19:34,2007-01-16T12:19:34,unspecified,
+latinamericanewsbeat.com/20110201202244/today.jar,jar,zip_entry_timestamp,,,2007-01-16T12:19:34,2007-01-16T12:19:34,unspecified,
 latinamericanewsbeat.com/20100513191045/today.jar,jar,zip_entry_timestamp,,,2007-01-16T12:19:36,2007-01-16T12:19:36,unspecified,
+latinamericanewsbeat.com/20110201202244/today.jar,jar,zip_entry_timestamp,,,2007-01-16T12:19:36,2007-01-16T12:19:36,unspecified,
 latinamericanewsbeat.com/20100513191045/today.jar,jar,zip_entry_timestamp,,,2007-01-16T12:19:40,2007-01-16T12:19:40,unspecified,
+latinamericanewsbeat.com/20110201202244/today.jar,jar,zip_entry_timestamp,,,2007-01-16T12:19:40,2007-01-16T12:19:40,unspecified,
 latinamericanewsbeat.com/20100513191045/today.jar,jar,certificate_notBefore,META-INF/INLINE.DSA,5758b1809ac551b2911fc7a1dba8e0c6405734665b94c2a696d6e7ed6f3e6458,Jan 16 17:19:40 2007 GMT,2007-01-16T17:19:40,UTC,2007-01-16T17:19:40Z
+latinamericanewsbeat.com/20110201202244/today.jar,jar,certificate_notBefore,META-INF/INLINE.DSA,5758b1809ac551b2911fc7a1dba8e0c6405734665b94c2a696d6e7ed6f3e6458,Jan 16 17:19:40 2007 GMT,2007-01-16T17:19:40,UTC,2007-01-16T17:19:40Z
 latinamericanewsbeat.com/20100513191045/today.jar,jar,certificate_notAfter,META-INF/INLINE.DSA,5758b1809ac551b2911fc7a1dba8e0c6405734665b94c2a696d6e7ed6f3e6458,Apr 16 17:19:40 2007 GMT,2007-04-16T17:19:40,UTC,2007-04-16T17:19:40Z
+latinamericanewsbeat.com/20110201202244/today.jar,jar,certificate_notAfter,META-INF/INLINE.DSA,5758b1809ac551b2911fc7a1dba8e0c6405734665b94c2a696d6e7ed6f3e6458,Apr 16 17:19:40 2007 GMT,2007-04-16T17:19:40,UTC,2007-04-16T17:19:40Z
 latinamericanewsbeat.com/20100513191045/today.jar,jar,wayback_capture,,,20100513191045,2010-05-13T19:10:45,UTC,2010-05-13T19:10:45Z
+latinamericanewsbeat.com/20110201202244/today.jar,jar,wayback_capture,,,20110201202244,2011-02-01T20:22:44,UTC,2011-02-01T20:22:44Z
 nepalnewsbrief.com/20110207221911/regionweather.jar,jar,zip_entry_timestamp,,,2007-01-22T14:24:10,2007-01-22T14:24:10,unspecified,
 nepalnewsbrief.com/20110207221911/regionweather.jar,jar,wayback_capture,,,20110207221911,2011-02-07T22:19:11,UTC,2011-02-07T22:19:11Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/nouvelles-technologies.org/nouvelles-technologies.org/20110901120933/nouvelles.jar,jar,zip_entry_timestamp,,,2007-02-21T14:40:16,2007-02-21T14:40:16,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/nouvelles-technologies.org/nouvelles-technologies.org/20110901120933/nouvelles.jar,jar,zip_entry_timestamp,,,2007-02-21T14:40:18,2007-02-21T14:40:18,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/nouvelles-technologies.org/nouvelles-technologies.org/20110901120933/nouvelles.jar,jar,wayback_capture,,,20110901120933,2011-09-01T12:09:33,UTC,2011-09-01T12:09:33Z
+nouvelles-technologies.org/20110901120933/nouvelles.jar,jar,zip_entry_timestamp,,,2007-02-21T14:40:16,2007-02-21T14:40:16,unspecified,
+nouvelles-technologies.org/20110901120933/nouvelles.jar,jar,zip_entry_timestamp,,,2007-02-21T14:40:18,2007-02-21T14:40:18,unspecified,
+nouvelles-technologies.org/20110901120933/nouvelles.jar,jar,wayback_capture,,,20110901120933,2011-09-01T12:09:33,UTC,2011-09-01T12:09:33Z
 segomonews.com/20110131054332/myjar.jar,jar,zip_entry_timestamp,,,2007-02-21T17:15:36,2007-02-21T17:15:36,unspecified,
 segomonews.com/20110131054332/myjar.jar,jar,zip_entry_timestamp,,,2007-02-21T17:15:38,2007-02-21T17:15:38,unspecified,
 segomonews.com/20110131054332/myjar.jar,jar,wayback_capture,,,20110131054332,2011-01-31T05:43:32,UTC,2011-01-31T05:43:32Z
 half-court.net/20101229100220/basket.jar,jar,zip_entry_timestamp,,,2007-04-04T12:01:26,2007-04-04T12:01:26,unspecified,
 half-court.net/20101229100220/basket.jar,jar,zip_entry_timestamp,,,2007-04-04T12:01:28,2007-04-04T12:01:28,unspecified,
 half-court.net/20101229100220/basket.jar,jar,wayback_capture,,,20101229100220,2010-12-29T10:02:20,UTC,2010-12-29T10:02:20Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20100516222214/change.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1270826553059,Fri Apr 20 19:36:51 EDT 2007,2007-04-20T19:36:51,EDT,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20110128231420/change.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1270826553059,Fri Apr 20 19:36:51 EDT 2007,2007-04-20T19:36:51,EDT,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20100516222214/change.jar,jar,zip_entry_timestamp,,,2010-04-09T10:23:26,2010-04-09T10:23:26,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20110128231420/change.jar,jar,zip_entry_timestamp,,,2010-04-09T10:23:26,2010-04-09T10:23:26,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20100516222214/change.jar,jar,zip_entry_timestamp,,,2010-04-09T10:23:34,2010-04-09T10:23:34,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20110128231420/change.jar,jar,zip_entry_timestamp,,,2010-04-09T10:23:34,2010-04-09T10:23:34,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20100516222214/change.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1270826553059,1270826553059,2010-04-09T15:22:33.059,UTC,2010-04-09T15:22:33.059Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20110128231420/change.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1270826553059,1270826553059,2010-04-09T15:22:33.059,UTC,2010-04-09T15:22:33.059Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20100516222214/change.jar,jar,certificate_notBefore,META-INF/WORLD.DSA,d453c9084304718b3f497066de96581c01852f374904637ce065cac252feca5a,Apr  9 15:23:33 2010 GMT,2010-04-09T15:23:33,UTC,2010-04-09T15:23:33Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20110128231420/change.jar,jar,certificate_notBefore,META-INF/WORLD.DSA,d453c9084304718b3f497066de96581c01852f374904637ce065cac252feca5a,Apr  9 15:23:33 2010 GMT,2010-04-09T15:23:33,UTC,2010-04-09T15:23:33Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20100516222214/change.jar,jar,wayback_capture,,,20100516222214,2010-05-16T22:22:14,UTC,2010-05-16T22:22:14Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20100516222214/change.jar,jar,certificate_notAfter,META-INF/WORLD.DSA,d453c9084304718b3f497066de96581c01852f374904637ce065cac252feca5a,Jul  8 15:23:33 2010 GMT,2010-07-08T15:23:33,UTC,2010-07-08T15:23:33Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20110128231420/change.jar,jar,certificate_notAfter,META-INF/WORLD.DSA,d453c9084304718b3f497066de96581c01852f374904637ce065cac252feca5a,Jul  8 15:23:33 2010 GMT,2010-07-08T15:23:33,UTC,2010-07-08T15:23:33Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/mer-weather.com/mer-weather.com/20110128231420/change.jar,jar,wayback_capture,,,20110128231420,2011-01-28T23:14:20,UTC,2011-01-28T23:14:20Z
+mer-weather.com/20100516222214/change.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1270826553059,Fri Apr 20 19:36:51 EDT 2007,2007-04-20T19:36:51,EDT,
+mer-weather.com/20110128231420/change.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1270826553059,Fri Apr 20 19:36:51 EDT 2007,2007-04-20T19:36:51,EDT,
+mer-weather.com/20100516222214/change.jar,jar,zip_entry_timestamp,,,2010-04-09T10:23:26,2010-04-09T10:23:26,unspecified,
+mer-weather.com/20110128231420/change.jar,jar,zip_entry_timestamp,,,2010-04-09T10:23:26,2010-04-09T10:23:26,unspecified,
+mer-weather.com/20100516222214/change.jar,jar,zip_entry_timestamp,,,2010-04-09T10:23:34,2010-04-09T10:23:34,unspecified,
+mer-weather.com/20110128231420/change.jar,jar,zip_entry_timestamp,,,2010-04-09T10:23:34,2010-04-09T10:23:34,unspecified,
+mer-weather.com/20100516222214/change.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1270826553059,1270826553059,2010-04-09T15:22:33.059,UTC,2010-04-09T15:22:33.059Z
+mer-weather.com/20110128231420/change.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1270826553059,1270826553059,2010-04-09T15:22:33.059,UTC,2010-04-09T15:22:33.059Z
+mer-weather.com/20100516222214/change.jar,jar,certificate_notBefore,META-INF/WORLD.DSA,d453c9084304718b3f497066de96581c01852f374904637ce065cac252feca5a,Apr  9 15:23:33 2010 GMT,2010-04-09T15:23:33,UTC,2010-04-09T15:23:33Z
+mer-weather.com/20110128231420/change.jar,jar,certificate_notBefore,META-INF/WORLD.DSA,d453c9084304718b3f497066de96581c01852f374904637ce065cac252feca5a,Apr  9 15:23:33 2010 GMT,2010-04-09T15:23:33,UTC,2010-04-09T15:23:33Z
+mer-weather.com/20100516222214/change.jar,jar,wayback_capture,,,20100516222214,2010-05-16T22:22:14,UTC,2010-05-16T22:22:14Z
+mer-weather.com/20100516222214/change.jar,jar,certificate_notAfter,META-INF/WORLD.DSA,d453c9084304718b3f497066de96581c01852f374904637ce065cac252feca5a,Jul  8 15:23:33 2010 GMT,2010-07-08T15:23:33,UTC,2010-07-08T15:23:33Z
+mer-weather.com/20110128231420/change.jar,jar,certificate_notAfter,META-INF/WORLD.DSA,d453c9084304718b3f497066de96581c01852f374904637ce065cac252feca5a,Jul  8 15:23:33 2010 GMT,2010-07-08T15:23:33,UTC,2010-07-08T15:23:33Z
+mer-weather.com/20110128231420/change.jar,jar,wayback_capture,,,20110128231420,2011-01-28T23:14:20,UTC,2011-01-28T23:14:20Z
 theglobalheadlines.com/20110202161018/anchorage.jar,jar,zip_entry_timestamp,,,2007-04-24T15:13:16,2007-04-24T15:13:16,unspecified,
 theglobalheadlines.com/20110202161018/anchorage.jar,jar,zip_entry_timestamp,,,2007-04-24T15:13:18,2007-04-24T15:13:18,unspecified,
 theglobalheadlines.com/20110202161018/anchorage.jar,jar,wayback_capture,,,20110202161018,2011-02-02T16:10:18,UTC,2011-02-02T16:10:18Z
+hienglish.net/20101230040325/banner.jar,jar,zip_entry_timestamp,,,2007-04-27T11:22:22,2007-04-27T11:22:22,unspecified,
+hienglish.net/20101230040325/banner.jar,jar,zip_entry_timestamp,,,2007-04-27T11:22:24,2007-04-27T11:22:24,unspecified,
+hienglish.net/20101230040325/banner.jar,jar,wayback_capture,,,20101230040325,2010-12-30T04:03:25,UTC,2010-12-30T04:03:25Z
+www.hienglish.net/20111007215150/banner.jar,jar,zip_entry_timestamp,,,2007-04-27T11:22:22,2007-04-27T11:22:22,unspecified,
+www.hienglish.net/20111007215150/banner.jar,jar,zip_entry_timestamp,,,2007-04-27T11:22:24,2007-04-27T11:22:24,unspecified,
+www.hienglish.net/20111007215150/banner.jar,jar,wayback_capture,,,20111007215150,2011-10-07T21:51:50,UTC,2011-10-07T21:51:50Z
 newdaynewsonline.com/20110208031828/latesttools.jar,jar,zip_entry_timestamp,,,2007-04-30T15:39:08,2007-04-30T15:39:08,unspecified,
 newdaynewsonline.com/20110208031828/latesttools.jar,jar,zip_entry_timestamp,,,2007-04-30T15:39:14,2007-04-30T15:39:14,unspecified,
 newdaynewsonline.com/20110208031828/latesttools.jar,jar,certificate_notBefore,META-INF/MINE.DSA,e755d65da8c502cabd9d5d3e5428ecec4c85f9ebd633cd802a20137724f798b6,Apr 30 19:39:14 2007 GMT,2007-04-30T19:39:14,UTC,2007-04-30T19:39:14Z
@@ -47,24 +114,47 @@ sportsnewsfinder.com/20110210133446/scores.jar,jar,certificate_notBefore,META-IN
 sportsnewsfinder.com/20110210133446/scores.jar,jar,certificate_notAfter,META-INF/BASEBALL.DSA,461f856832347c56d293ddf2b2229d3249f223eb5f387b2845aecfc542fb9787,Aug 13 13:45:22 2007 GMT,2007-08-13T13:45:22,UTC,2007-08-13T13:45:22Z
 sportsnewsfinder.com/20110210133446/scores.jar,jar,wayback_capture,,,20110210133446,2011-02-10T13:34:46,UTC,2011-02-10T13:34:46Z
 euronewsonline.net/20101229064913/papers.jar,jar,zip_entry_timestamp,,,2007-06-12T11:12:56,2007-06-12T11:12:56,unspecified,
+euronewsonline.net/20111018063238/papers.jar,jar,zip_entry_timestamp,,,2007-06-12T11:12:56,2007-06-12T11:12:56,unspecified,
+euronewsonline.net/20130828075205/papers.jar,jar,zip_entry_timestamp,,,2007-06-12T11:12:56,2007-06-12T11:12:56,unspecified,
 euronewsonline.net/20101229064913/papers.jar,jar,zip_entry_timestamp,,,2007-06-12T11:13:02,2007-06-12T11:13:02,unspecified,
+euronewsonline.net/20111018063238/papers.jar,jar,zip_entry_timestamp,,,2007-06-12T11:13:02,2007-06-12T11:13:02,unspecified,
+euronewsonline.net/20130828075205/papers.jar,jar,zip_entry_timestamp,,,2007-06-12T11:13:02,2007-06-12T11:13:02,unspecified,
 euronewsonline.net/20101229064913/papers.jar,jar,certificate_notBefore,META-INF/MYBULLET.DSA,7c15e341db8e075327d3726fd81ef58ace8ed0aaf76182b705b0bd3d4f4c7643,Jun 12 15:13:02 2007 GMT,2007-06-12T15:13:02,UTC,2007-06-12T15:13:02Z
+euronewsonline.net/20111018063238/papers.jar,jar,certificate_notBefore,META-INF/MYBULLET.DSA,7c15e341db8e075327d3726fd81ef58ace8ed0aaf76182b705b0bd3d4f4c7643,Jun 12 15:13:02 2007 GMT,2007-06-12T15:13:02,UTC,2007-06-12T15:13:02Z
+euronewsonline.net/20130828075205/papers.jar,jar,certificate_notBefore,META-INF/MYBULLET.DSA,7c15e341db8e075327d3726fd81ef58ace8ed0aaf76182b705b0bd3d4f4c7643,Jun 12 15:13:02 2007 GMT,2007-06-12T15:13:02,UTC,2007-06-12T15:13:02Z
 euronewsonline.net/20101229064913/papers.jar,jar,certificate_notAfter,META-INF/MYBULLET.DSA,7c15e341db8e075327d3726fd81ef58ace8ed0aaf76182b705b0bd3d4f4c7643,Sep 10 15:13:02 2007 GMT,2007-09-10T15:13:02,UTC,2007-09-10T15:13:02Z
+euronewsonline.net/20111018063238/papers.jar,jar,certificate_notAfter,META-INF/MYBULLET.DSA,7c15e341db8e075327d3726fd81ef58ace8ed0aaf76182b705b0bd3d4f4c7643,Sep 10 15:13:02 2007 GMT,2007-09-10T15:13:02,UTC,2007-09-10T15:13:02Z
+euronewsonline.net/20130828075205/papers.jar,jar,certificate_notAfter,META-INF/MYBULLET.DSA,7c15e341db8e075327d3726fd81ef58ace8ed0aaf76182b705b0bd3d4f4c7643,Sep 10 15:13:02 2007 GMT,2007-09-10T15:13:02,UTC,2007-09-10T15:13:02Z
 euronewsonline.net/20101229064913/papers.jar,jar,wayback_capture,,,20101229064913,2010-12-29T06:49:13,UTC,2010-12-29T06:49:13Z
+euronewsonline.net/20111018063238/papers.jar,jar,wayback_capture,,,20111018063238,2011-10-18T06:32:38,UTC,2011-10-18T06:32:38Z
+euronewsonline.net/20130828075205/papers.jar,jar,wayback_capture,,,20130828075205,2013-08-28T07:52:05,UTC,2013-08-28T07:52:05Z
 just-the-news.com/20100512093658/trade.jar,jar,zip_entry_timestamp,,,2007-06-12T14:48:16,2007-06-12T14:48:16,unspecified,
+just-the-news.com/20110207141951/trade.jar,jar,zip_entry_timestamp,,,2007-06-12T14:48:16,2007-06-12T14:48:16,unspecified,
 just-the-news.com/20100512093658/trade.jar,jar,zip_entry_timestamp,,,2007-06-12T14:48:22,2007-06-12T14:48:22,unspecified,
+just-the-news.com/20110207141951/trade.jar,jar,zip_entry_timestamp,,,2007-06-12T14:48:22,2007-06-12T14:48:22,unspecified,
 just-the-news.com/20100512093658/trade.jar,jar,certificate_notBefore,META-INF/MARKET.DSA,374d0955daa544435172cfc3b0f0775445d381bb660cb92709a3b2855ff31fae,Jun 12 18:48:22 2007 GMT,2007-06-12T18:48:22,UTC,2007-06-12T18:48:22Z
+just-the-news.com/20110207141951/trade.jar,jar,certificate_notBefore,META-INF/MARKET.DSA,374d0955daa544435172cfc3b0f0775445d381bb660cb92709a3b2855ff31fae,Jun 12 18:48:22 2007 GMT,2007-06-12T18:48:22,UTC,2007-06-12T18:48:22Z
 just-the-news.com/20100512093658/trade.jar,jar,certificate_notAfter,META-INF/MARKET.DSA,374d0955daa544435172cfc3b0f0775445d381bb660cb92709a3b2855ff31fae,Sep 10 18:48:22 2007 GMT,2007-09-10T18:48:22,UTC,2007-09-10T18:48:22Z
+just-the-news.com/20110207141951/trade.jar,jar,certificate_notAfter,META-INF/MARKET.DSA,374d0955daa544435172cfc3b0f0775445d381bb660cb92709a3b2855ff31fae,Sep 10 18:48:22 2007 GMT,2007-09-10T18:48:22,UTC,2007-09-10T18:48:22Z
 just-the-news.com/20100512093658/trade.jar,jar,wayback_capture,,,20100512093658,2010-05-12T09:36:58,UTC,2010-05-12T09:36:58Z
+just-the-news.com/20110207141951/trade.jar,jar,wayback_capture,,,20110207141951,2011-02-07T14:19:51,UTC,2011-02-07T14:19:51Z
 azerinews.org/20110624214047/cable.jar,jar,zip_entry_timestamp,,,2007-07-03T15:09:52,2007-07-03T15:09:52,unspecified,
 azerinews.org/20110624214047/cable.jar,jar,zip_entry_timestamp,,,2007-07-03T15:09:54,2007-07-03T15:09:54,unspecified,
 azerinews.org/20110624214047/cable.jar,jar,wayback_capture,,,20110624214047,2011-06-24T21:40:47,UTC,2011-06-24T21:40:47Z
+todaysnewsupdate.com/20110207094752/station.jar,jar,zip_entry_timestamp,,,2007-07-17T09:46:36,2007-07-17T09:46:36,unspecified,
+todaysnewsupdate.com/20110207094752/station.jar,jar,zip_entry_timestamp,,,2007-07-17T09:46:42,2007-07-17T09:46:42,unspecified,
+todaysnewsupdate.com/20110207094752/station.jar,jar,certificate_notBefore,META-INF/READER.DSA,b2817de5964465e951e26d3fd61d2dca8f1d222688214748d3249526fa610492,Jul 17 13:46:42 2007 GMT,2007-07-17T13:46:42,UTC,2007-07-17T13:46:42Z
+todaysnewsupdate.com/20110207094752/station.jar,jar,certificate_notAfter,META-INF/READER.DSA,b2817de5964465e951e26d3fd61d2dca8f1d222688214748d3249526fa610492,Oct 15 13:46:42 2007 GMT,2007-10-15T13:46:42,UTC,2007-10-15T13:46:42Z
+todaysnewsupdate.com/20110207094752/station.jar,jar,wayback_capture,,,20110207094752,2011-02-07T09:47:52,UTC,2011-02-07T09:47:52Z
 noticiasdelmundolatino.com/20110128170609/News.jar,jar,zip_entry_timestamp,,,2007-07-24T15:20:16,2007-07-24T15:20:16,unspecified,
 noticiasdelmundolatino.com/20110128170609/News.jar,jar,zip_entry_timestamp,,,2007-07-24T15:20:18,2007-07-24T15:20:18,unspecified,
 noticiasdelmundolatino.com/20110128170609/News.jar,jar,wayback_capture,,,20110128170609,2011-01-28T17:06:09,UTC,2011-01-28T17:06:09Z
 www.hydradraco.com/20110201232835/Acc.jar,jar,zip_entry_timestamp,,,2007-07-26T10:16:00,2007-07-26T10:16:00,unspecified,
+www.hydradraco.com/20110205175600/Acc.jar,jar,zip_entry_timestamp,,,2007-07-26T10:16:00,2007-07-26T10:16:00,unspecified,
 www.hydradraco.com/20110201232835/Acc.jar,jar,zip_entry_timestamp,,,2007-07-26T10:16:02,2007-07-26T10:16:02,unspecified,
+www.hydradraco.com/20110205175600/Acc.jar,jar,zip_entry_timestamp,,,2007-07-26T10:16:02,2007-07-26T10:16:02,unspecified,
 www.hydradraco.com/20110201232835/Acc.jar,jar,wayback_capture,,,20110201232835,2011-02-01T23:28:35,UTC,2011-02-01T23:28:35Z
+www.hydradraco.com/20110205175600/Acc.jar,jar,wayback_capture,,,20110205175600,2011-02-05T17:56:00,UTC,2011-02-05T17:56:00Z
 willtoworship.com/20110208022458/slideshow.jar,jar,zip_entry_timestamp,,,2007-07-27T11:23:14,2007-07-27T11:23:14,unspecified,
 willtoworship.com/20110208022458/slideshow.jar,jar,zip_entry_timestamp,,,2007-07-27T11:23:16,2007-07-27T11:23:16,unspecified,
 willtoworship.com/20110208022458/slideshow.jar,jar,wayback_capture,,,20110208022458,2011-02-08T02:24:58,UTC,2011-02-08T02:24:58Z
@@ -77,8 +167,11 @@ surya-brahma.com/20110128142511/surya.jar,jar,zip_entry_timestamp,,,2007-08-17T1
 surya-brahma.com/20110128142511/surya.jar,jar,zip_entry_timestamp,,,2007-08-17T12:07:20,2007-08-17T12:07:20,unspecified,
 surya-brahma.com/20110128142511/surya.jar,jar,wayback_capture,,,20110128142511,2011-01-28T14:25:11,UTC,2011-01-28T14:25:11Z
 thecricketfan.com/20110202124437/Sports.jar,jar,zip_entry_timestamp,,,2007-08-21T14:44:20,2007-08-21T14:44:20,unspecified,
+thecricketfan.com/20110223090108/Sports.jar,jar,zip_entry_timestamp,,,2007-08-21T14:44:20,2007-08-21T14:44:20,unspecified,
 thecricketfan.com/20110202124437/Sports.jar,jar,zip_entry_timestamp,,,2007-08-21T14:44:22,2007-08-21T14:44:22,unspecified,
+thecricketfan.com/20110223090108/Sports.jar,jar,zip_entry_timestamp,,,2007-08-21T14:44:22,2007-08-21T14:44:22,unspecified,
 thecricketfan.com/20110202124437/Sports.jar,jar,wayback_capture,,,20110202124437,2011-02-02T12:44:37,UTC,2011-02-02T12:44:37Z
+thecricketfan.com/20110223090108/Sports.jar,jar,wayback_capture,,,20110223090108,2011-02-23T09:01:08,UTC,2011-02-23T09:01:08Z
 outlooknewscast.com/20110202115733/members.jar,jar,zip_entry_timestamp,,,2007-08-23T12:00:28,2007-08-23T12:00:28,unspecified,
 outlooknewscast.com/20110202115733/members.jar,jar,zip_entry_timestamp,,,2007-08-23T12:00:34,2007-08-23T12:00:34,unspecified,
 outlooknewscast.com/20110202115733/members.jar,jar,certificate_notBefore,META-INF/NEWSKEY.DSA,a0b51a173e56bdfbd628a59a456afe8a2482e6d9a4c7610bf88692f0774aeae2,Aug 23 16:00:35 2007 GMT,2007-08-23T16:00:35,UTC,2007-08-23T16:00:35Z
@@ -96,6 +189,34 @@ thenewseditor.com/20110202221435/jobs.jar,jar,zip_entry_timestamp,,,2007-09-27T1
 thenewseditor.com/20110202221435/jobs.jar,jar,wayback_capture,,,20110202221435,2011-02-02T22:14:35,UTC,2011-02-02T22:14:35Z
 wildbirds-seasia.com/20110207183425/diverse.jar,jar,zip_entry_timestamp,,,2007-10-03T13:24:36,2007-10-03T13:24:36,unspecified,
 wildbirds-seasia.com/20110207183425/diverse.jar,jar,wayback_capture,,,20110207183425,2011-02-07T18:34:25,UTC,2011-02-07T18:34:25Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/navaldefense.com/navaldefense.com/20110207160506/covers.jar,jar,zip_entry_timestamp,,,2007-10-09T13:30:18,2007-10-09T13:30:18,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/navaldefense.com/navaldefense.com/20110207160506/covers.jar,jar,wayback_capture,,,20110207160506,2011-02-07T16:05:06,UTC,2011-02-07T16:05:06Z
+navaldefense.com/20110207160506/covers.jar,jar,zip_entry_timestamp,,,2007-10-09T13:30:18,2007-10-09T13:30:18,unspecified,
+navaldefense.com/20110207160506/covers.jar,jar,wayback_capture,,,20110207160506,2011-02-07T16:05:06,UTC,2011-02-07T16:05:06Z
+newsdelivered.net/20101226034720/tours.jar,jar,zip_entry_timestamp,,,2007-10-24T12:43:02,2007-10-24T12:43:02,unspecified,
+newsdelivered.net/20110109075113/tours.jar,jar,zip_entry_timestamp,,,2007-10-24T12:43:02,2007-10-24T12:43:02,unspecified,
+newsdelivered.net/20101226034720/tours.jar,jar,zip_entry_timestamp,,,2007-10-24T12:43:08,2007-10-24T12:43:08,unspecified,
+newsdelivered.net/20110109075113/tours.jar,jar,zip_entry_timestamp,,,2007-10-24T12:43:08,2007-10-24T12:43:08,unspecified,
+newsdelivered.net/20101226034720/tours.jar,jar,certificate_notBefore,META-INF/ADVERTIS.DSA,703d7960547ccc1fc27fae7ec15abf3370c8272131d86d81ddf500e7323b5d79,Oct 24 16:43:09 2007 GMT,2007-10-24T16:43:09,UTC,2007-10-24T16:43:09Z
+newsdelivered.net/20110109075113/tours.jar,jar,certificate_notBefore,META-INF/ADVERTIS.DSA,703d7960547ccc1fc27fae7ec15abf3370c8272131d86d81ddf500e7323b5d79,Oct 24 16:43:09 2007 GMT,2007-10-24T16:43:09,UTC,2007-10-24T16:43:09Z
+newsdelivered.net/20101226034720/tours.jar,jar,certificate_notAfter,META-INF/ADVERTIS.DSA,703d7960547ccc1fc27fae7ec15abf3370c8272131d86d81ddf500e7323b5d79,Jan 22 16:43:09 2008 GMT,2008-01-22T16:43:09,UTC,2008-01-22T16:43:09Z
+newsdelivered.net/20110109075113/tours.jar,jar,certificate_notAfter,META-INF/ADVERTIS.DSA,703d7960547ccc1fc27fae7ec15abf3370c8272131d86d81ddf500e7323b5d79,Jan 22 16:43:09 2008 GMT,2008-01-22T16:43:09,UTC,2008-01-22T16:43:09Z
+newsdelivered.net/20101226034720/tours.jar,jar,wayback_capture,,,20101226034720,2010-12-26T03:47:20,UTC,2010-12-26T03:47:20Z
+newsdelivered.net/20110109075113/tours.jar,jar,wayback_capture,,,20110109075113,2011-01-09T07:51:13,UTC,2011-01-09T07:51:13Z
+www.newsdelivered.net/20111004230919/tours.jar,jar,zip_entry_timestamp,,,2007-10-24T12:43:02,2007-10-24T12:43:02,unspecified,
+www.newsdelivered.net/20111004230919/tours.jar,jar,zip_entry_timestamp,,,2007-10-24T12:43:08,2007-10-24T12:43:08,unspecified,
+www.newsdelivered.net/20111004230919/tours.jar,jar,certificate_notBefore,META-INF/ADVERTIS.DSA,703d7960547ccc1fc27fae7ec15abf3370c8272131d86d81ddf500e7323b5d79,Oct 24 16:43:09 2007 GMT,2007-10-24T16:43:09,UTC,2007-10-24T16:43:09Z
+www.newsdelivered.net/20111004230919/tours.jar,jar,certificate_notAfter,META-INF/ADVERTIS.DSA,703d7960547ccc1fc27fae7ec15abf3370c8272131d86d81ddf500e7323b5d79,Jan 22 16:43:09 2008 GMT,2008-01-22T16:43:09,UTC,2008-01-22T16:43:09Z
+www.newsdelivered.net/20111004230919/tours.jar,jar,wayback_capture,,,20111004230919,2011-10-04T23:09:19,UTC,2011-10-04T23:09:19Z
+www.globalemergenceadvisorsbkserver.com/20110129010625/advisors.jar,jar,zip_entry_timestamp,,,2007-10-26T12:05:42,2007-10-26T12:05:42,unspecified,
+www.globalemergenceadvisorsbkserver.com/20110405144250/advisors.jar,jar,zip_entry_timestamp,,,2007-10-26T12:05:42,2007-10-26T12:05:42,unspecified,
+www.globalemergenceadvisorsbkserver.com/20110411122606/advisors.jar,jar,zip_entry_timestamp,,,2007-10-26T12:05:42,2007-10-26T12:05:42,unspecified,
+www.globalemergenceadvisorsbkserver.com/20110129010625/advisors.jar,jar,zip_entry_timestamp,,,2007-10-26T12:05:44,2007-10-26T12:05:44,unspecified,
+www.globalemergenceadvisorsbkserver.com/20110405144250/advisors.jar,jar,zip_entry_timestamp,,,2007-10-26T12:05:44,2007-10-26T12:05:44,unspecified,
+www.globalemergenceadvisorsbkserver.com/20110411122606/advisors.jar,jar,zip_entry_timestamp,,,2007-10-26T12:05:44,2007-10-26T12:05:44,unspecified,
+www.globalemergenceadvisorsbkserver.com/20110129010625/advisors.jar,jar,wayback_capture,,,20110129010625,2011-01-29T01:06:25,UTC,2011-01-29T01:06:25Z
+www.globalemergenceadvisorsbkserver.com/20110405144250/advisors.jar,jar,wayback_capture,,,20110405144250,2011-04-05T14:42:50,UTC,2011-04-05T14:42:50Z
+www.globalemergenceadvisorsbkserver.com/20110411122606/advisors.jar,jar,wayback_capture,,,20110411122606,2011-04-11T12:26:06,UTC,2011-04-11T12:26:06Z
 lightandshadowonline.com/20110202131218/quotes.jar,jar,zip_entry_timestamp,,,2007-11-28T10:24:30,2007-11-28T10:24:30,unspecified,
 lightandshadowonline.com/20110202131218/quotes.jar,jar,wayback_capture,,,20110202131218,2011-02-02T13:12:18,UTC,2011-02-02T13:12:18Z
 news-latina.com/20110208065133/news.jar,jar,zip_entry_timestamp,,,2007-12-18T16:50:14,2007-12-18T16:50:14,unspecified,
@@ -104,6 +225,12 @@ news-latina.com/20110208065133/news.jar,jar,zip_entry_timestamp,,,2007-12-18T16:
 news-latina.com/20110208065133/news.jar,jar,certificate_notBefore,META-INF/LATINA.DSA,92b3c3eafabc0dcef07f794b09e3db26a078e58e256ec2ed145900c1a4bd274c,Dec 18 21:50:21 2007 GMT,2007-12-18T21:50:21,UTC,2007-12-18T21:50:21Z
 news-latina.com/20110208065133/news.jar,jar,certificate_notAfter,META-INF/LATINA.DSA,92b3c3eafabc0dcef07f794b09e3db26a078e58e256ec2ed145900c1a4bd274c,Mar 17 21:50:21 2008 GMT,2008-03-17T21:50:21,UTC,2008-03-17T21:50:21Z
 news-latina.com/20110208065133/news.jar,jar,wayback_capture,,,20110208065133,2011-02-08T06:51:33,UTC,2011-02-08T06:51:33Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/elproveedornoticias.com/elproveedornoticias.com/20110128123155/iraq.jar,jar,zip_entry_timestamp,,,2008-01-11T09:16:42,2008-01-11T09:16:42,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/elproveedornoticias.com/elproveedornoticias.com/20110128123155/iraq.jar,jar,zip_entry_timestamp,,,2008-01-11T09:16:44,2008-01-11T09:16:44,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/elproveedornoticias.com/elproveedornoticias.com/20110128123155/iraq.jar,jar,wayback_capture,,,20110128123155,2011-01-28T12:31:55,UTC,2011-01-28T12:31:55Z
+elproveedornoticias.com/20110128123155/iraq.jar,jar,zip_entry_timestamp,,,2008-01-11T09:16:42,2008-01-11T09:16:42,unspecified,
+elproveedornoticias.com/20110128123155/iraq.jar,jar,zip_entry_timestamp,,,2008-01-11T09:16:44,2008-01-11T09:16:44,unspecified,
+elproveedornoticias.com/20110128123155/iraq.jar,jar,wayback_capture,,,20110128123155,2011-01-28T12:31:55,UTC,2011-01-28T12:31:55Z
 europeannewsflash.com/20110201192135/users.jar,jar,zip_entry_timestamp,,,2008-03-05T11:43:18,2008-03-05T11:43:18,unspecified,
 europeannewsflash.com/20110201192135/users.jar,jar,zip_entry_timestamp,,,2008-03-05T11:43:24,2008-03-05T11:43:24,unspecified,
 europeannewsflash.com/20110201192135/users.jar,jar,certificate_notBefore,META-INF/EUROPEAN.DSA,56082775e0c6433080e8962ad0fb67a675b9afee9948fb045df7ecc52d1c9a3e,Mar  5 16:43:24 2008 GMT,2008-03-05T16:43:24,UTC,2008-03-05T16:43:24Z
@@ -121,12 +248,18 @@ health-men-today.com/20110207232346/cardio.jar,jar,zip_entry_timestamp,,,2008-04
 health-men-today.com/20110207232346/cardio.jar,jar,certificate_notBefore,META-INF/PARTNER.DSA,0f9078422bd08c09aff5ca86f214f928075b2e9dd1ab21566fbfd57aeca4e303,Apr 28 19:55:54 2008 GMT,2008-04-28T19:55:54,UTC,2008-04-28T19:55:54Z
 health-men-today.com/20110207232346/cardio.jar,jar,certificate_notAfter,META-INF/PARTNER.DSA,0f9078422bd08c09aff5ca86f214f928075b2e9dd1ab21566fbfd57aeca4e303,Jul 27 19:55:54 2008 GMT,2008-07-27T19:55:54,UTC,2008-07-27T19:55:54Z
 health-men-today.com/20110207232346/cardio.jar,jar,wayback_capture,,,20110207232346,2011-02-07T23:23:46,UTC,2011-02-07T23:23:46Z
+first-solo-aviation.com/20110203073222/abb.jar,jar,zip_entry_timestamp,,,2008-04-29T10:25:12,2008-04-29T10:25:12,unspecified,
+first-solo-aviation.com/20110203073222/abb.jar,jar,zip_entry_timestamp,,,2008-04-29T10:25:14,2008-04-29T10:25:14,unspecified,
+first-solo-aviation.com/20110203073222/abb.jar,jar,wayback_capture,,,20110203073222,2011-02-03T07:32:22,UTC,2011-02-03T07:32:22Z
 www.first-solo-aviation.com/20110203073222/abb.jar,jar,zip_entry_timestamp,,,2008-04-29T10:25:12,2008-04-29T10:25:12,unspecified,
 www.first-solo-aviation.com/20110203073222/abb.jar,jar,zip_entry_timestamp,,,2008-04-29T10:25:14,2008-04-29T10:25:14,unspecified,
 www.first-solo-aviation.com/20110203073222/abb.jar,jar,wayback_capture,,,20110203073222,2011-02-03T07:32:22,UTC,2011-02-03T07:32:22Z
 mynepalnews.com/20110204143500/nepali.jar,jar,zip_entry_timestamp,,,2008-04-30T07:17:32,2008-04-30T07:17:32,unspecified,
+mynepalnews.com/20110208203054/nepali.jar,jar,zip_entry_timestamp,,,2008-04-30T07:17:32,2008-04-30T07:17:32,unspecified,
 mynepalnews.com/20110204143500/nepali.jar,jar,zip_entry_timestamp,,,2008-04-30T07:17:34,2008-04-30T07:17:34,unspecified,
+mynepalnews.com/20110208203054/nepali.jar,jar,zip_entry_timestamp,,,2008-04-30T07:17:34,2008-04-30T07:17:34,unspecified,
 mynepalnews.com/20110204143500/nepali.jar,jar,wayback_capture,,,20110204143500,2011-02-04T14:35:00,UTC,2011-02-04T14:35:00Z
+mynepalnews.com/20110208203054/nepali.jar,jar,wayback_capture,,,20110208203054,2011-02-08T20:30:54,UTC,2011-02-08T20:30:54Z
 farsi-newsandweather.com/20110202122354/steps.jar,jar,zip_entry_timestamp,,,2008-04-30T13:22:00,2008-04-30T13:22:00,unspecified,
 farsi-newsandweather.com/20110202122354/steps.jar,jar,zip_entry_timestamp,,,2008-04-30T13:22:12,2008-04-30T13:22:12,unspecified,
 farsi-newsandweather.com/20110202122354/steps.jar,jar,certificate_notBefore,META-INF/MYDOOR.DSA,cad489f221751f81bff903f38f680b55fd03659fdda30a2cf3b5864c1b870c79,Apr 30 17:22:13 2008 GMT,2008-04-30T17:22:13,UTC,2008-04-30T17:22:13Z
@@ -134,6 +267,10 @@ farsi-newsandweather.com/20110202122354/steps.jar,jar,certificate_notAfter,META-
 farsi-newsandweather.com/20110202122354/steps.jar,jar,wayback_capture,,,20110202122354,2011-02-02T12:23:54,UTC,2011-02-02T12:23:54Z
 inews-today.com/20110201140115/headlines.jar,jar,zip_entry_timestamp,,,2008-05-06T10:44:08,2008-05-06T10:44:08,unspecified,
 inews-today.com/20110201140115/headlines.jar,jar,wayback_capture,,,20110201140115,2011-02-01T14:01:15,UTC,2011-02-01T14:01:15Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/yourtechnologyguide.com/yourtechnologyguide.com/20110208175320/technologies.jar,jar,zip_entry_timestamp,,,2008-05-13T15:33:06,2008-05-13T15:33:06,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/yourtechnologyguide.com/yourtechnologyguide.com/20110208175320/technologies.jar,jar,wayback_capture,,,20110208175320,2011-02-08T17:53:20,UTC,2011-02-08T17:53:20Z
+yourtechnologyguide.com/20110208175320/technologies.jar,jar,zip_entry_timestamp,,,2008-05-13T15:33:06,2008-05-13T15:33:06,unspecified,
+yourtechnologyguide.com/20110208175320/technologies.jar,jar,wayback_capture,,,20110208175320,2011-02-08T17:53:20,UTC,2011-02-08T17:53:20Z
 purlicue-news.com/20110201122820/netspeed.jar,jar,zip_entry_timestamp,,,2008-05-27T09:24:10,2008-05-27T09:24:10,unspecified,
 purlicue-news.com/20110201122820/netspeed.jar,jar,zip_entry_timestamp,,,2008-05-27T09:24:12,2008-05-27T09:24:12,unspecified,
 purlicue-news.com/20110201122820/netspeed.jar,jar,wayback_capture,,,20110201122820,2011-02-01T12:28:20,UTC,2011-02-01T12:28:20Z
@@ -149,32 +286,69 @@ networkofnews.com/20110208005302/nework.jar,jar,zip_entry_timestamp,,,2008-07-14
 networkofnews.com/20110208005302/nework.jar,jar,zip_entry_timestamp,,,2008-07-14T10:38:24,2008-07-14T10:38:24,unspecified,
 networkofnews.com/20110208005302/nework.jar,jar,wayback_capture,,,20110208005302,2011-02-08T00:53:02,UTC,2011-02-08T00:53:02Z
 just-kidding-news.com/20110207134616/jokes.jar,jar,zip_entry_timestamp,,,2008-07-17T11:13:44,2008-07-17T11:13:44,unspecified,
+just-kidding-news.com/20120121185453/jokes.jar,jar,zip_entry_timestamp,,,2008-07-17T11:13:44,2008-07-17T11:13:44,unspecified,
+just-kidding-news.com/20120124163300/jokes.jar,jar,zip_entry_timestamp,,,2008-07-17T11:13:44,2008-07-17T11:13:44,unspecified,
+just-kidding-news.com/20120126091116/jokes.jar,jar,zip_entry_timestamp,,,2008-07-17T11:13:44,2008-07-17T11:13:44,unspecified,
 just-kidding-news.com/20110207134616/jokes.jar,jar,zip_entry_timestamp,,,2008-07-17T11:13:46,2008-07-17T11:13:46,unspecified,
+just-kidding-news.com/20120121185453/jokes.jar,jar,zip_entry_timestamp,,,2008-07-17T11:13:46,2008-07-17T11:13:46,unspecified,
+just-kidding-news.com/20120124163300/jokes.jar,jar,zip_entry_timestamp,,,2008-07-17T11:13:46,2008-07-17T11:13:46,unspecified,
+just-kidding-news.com/20120126091116/jokes.jar,jar,zip_entry_timestamp,,,2008-07-17T11:13:46,2008-07-17T11:13:46,unspecified,
 just-kidding-news.com/20110207134616/jokes.jar,jar,wayback_capture,,,20110207134616,2011-02-07T13:46:16,UTC,2011-02-07T13:46:16Z
+just-kidding-news.com/20120121185453/jokes.jar,jar,wayback_capture,,,20120121185453,2012-01-21T18:54:53,UTC,2012-01-21T18:54:53Z
+just-kidding-news.com/20120124163300/jokes.jar,jar,wayback_capture,,,20120124163300,2012-01-24T16:33:00,UTC,2012-01-24T16:33:00Z
+just-kidding-news.com/20120126091116/jokes.jar,jar,wayback_capture,,,20120126091116,2012-01-26T09:11:16,UTC,2012-01-26T09:11:16Z
 themvconnection.com/20110202215408/Music.jar,jar,zip_entry_timestamp,,,2008-08-13T14:49:36,2008-08-13T14:49:36,unspecified,
+themvconnection.com/20110223163251/Music.jar,jar,zip_entry_timestamp,,,2008-08-13T14:49:36,2008-08-13T14:49:36,unspecified,
 themvconnection.com/20110202215408/Music.jar,jar,zip_entry_timestamp,,,2008-08-13T14:49:38,2008-08-13T14:49:38,unspecified,
+themvconnection.com/20110223163251/Music.jar,jar,zip_entry_timestamp,,,2008-08-13T14:49:38,2008-08-13T14:49:38,unspecified,
 themvconnection.com/20110202215408/Music.jar,jar,wayback_capture,,,20110202215408,2011-02-02T21:54:08,UTC,2011-02-02T21:54:08Z
+themvconnection.com/20110223163251/Music.jar,jar,wayback_capture,,,20110223163251,2011-02-23T16:32:51,UTC,2011-02-23T16:32:51Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/360slamdunk.com/360slamdunk.com/20110128230022/bball.jar,jar,zip_entry_timestamp,,,2008-08-15T09:14:30,2008-08-15T09:14:30,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/360slamdunk.com/360slamdunk.com/20110128230022/bball.jar,jar,wayback_capture,,,20110128230022,2011-01-28T23:00:22,UTC,2011-01-28T23:00:22Z
+360slamdunk.com/20110128230022/bball.jar,jar,zip_entry_timestamp,,,2008-08-15T09:14:30,2008-08-15T09:14:30,unspecified,
+360slamdunk.com/20110128230022/bball.jar,jar,wayback_capture,,,20110128230022,2011-01-28T23:00:22,UTC,2011-01-28T23:00:22Z
 helpinghandssite.com/20110208042200/globalization.jar,jar,zip_entry_timestamp,,,2008-08-19T07:37:48,2008-08-19T07:37:48,unspecified,
 helpinghandssite.com/20110208042200/globalization.jar,jar,wayback_capture,,,20110208042200,2011-02-08T04:22:00,UTC,2011-02-08T04:22:00Z
 dk-dcinvestment.com/20110207113033/gears.jar,jar,zip_entry_timestamp,,,2008-09-18T09:31:36,2008-09-18T09:31:36,unspecified,
 dk-dcinvestment.com/20110207113033/gears.jar,jar,zip_entry_timestamp,,,2008-09-18T09:31:38,2008-09-18T09:31:38,unspecified,
 dk-dcinvestment.com/20110207113033/gears.jar,jar,wayback_capture,,,20110207113033,2011-02-07T11:30:33,UTC,2011-02-07T11:30:33Z
 webscooper.com/20110207153301/World.jar,jar,zip_entry_timestamp,,,2008-09-18T17:26:14,2008-09-18T17:26:14,unspecified,
+webscooper.com/20110306225148/World.jar,jar,zip_entry_timestamp,,,2008-09-18T17:26:14,2008-09-18T17:26:14,unspecified,
 webscooper.com/20110207153301/World.jar,jar,zip_entry_timestamp,,,2008-09-18T17:26:16,2008-09-18T17:26:16,unspecified,
+webscooper.com/20110306225148/World.jar,jar,zip_entry_timestamp,,,2008-09-18T17:26:16,2008-09-18T17:26:16,unspecified,
 webscooper.com/20110207153301/World.jar,jar,wayback_capture,,,20110207153301,2011-02-07T15:33:01,UTC,2011-02-07T15:33:01Z
+webscooper.com/20110306225148/World.jar,jar,wayback_capture,,,20110306225148,2011-03-06T22:51:48,UTC,2011-03-06T22:51:48Z
 pondernews.net/20110106212956/reports.jar,jar,zip_entry_timestamp,,,2008-09-23T14:37:48,2008-09-23T14:37:48,unspecified,
+pondernews.net/20111021233539/reports.jar,jar,zip_entry_timestamp,,,2008-09-23T14:37:48,2008-09-23T14:37:48,unspecified,
 pondernews.net/20110106212956/reports.jar,jar,zip_entry_timestamp,,,2008-09-23T14:37:58,2008-09-23T14:37:58,unspecified,
+pondernews.net/20111021233539/reports.jar,jar,zip_entry_timestamp,,,2008-09-23T14:37:58,2008-09-23T14:37:58,unspecified,
 pondernews.net/20110106212956/reports.jar,jar,certificate_notBefore,META-INF/TOPICS.DSA,16799f47272999e85736c3044fe1083e02cd679c522a2379f1a3de7d5ffe41e6,Sep 23 18:37:58 2008 GMT,2008-09-23T18:37:58,UTC,2008-09-23T18:37:58Z
+pondernews.net/20111021233539/reports.jar,jar,certificate_notBefore,META-INF/TOPICS.DSA,16799f47272999e85736c3044fe1083e02cd679c522a2379f1a3de7d5ffe41e6,Sep 23 18:37:58 2008 GMT,2008-09-23T18:37:58,UTC,2008-09-23T18:37:58Z
 pondernews.net/20110106212956/reports.jar,jar,certificate_notAfter,META-INF/TOPICS.DSA,16799f47272999e85736c3044fe1083e02cd679c522a2379f1a3de7d5ffe41e6,Dec 22 18:37:58 2008 GMT,2008-12-22T18:37:58,UTC,2008-12-22T18:37:58Z
+pondernews.net/20111021233539/reports.jar,jar,certificate_notAfter,META-INF/TOPICS.DSA,16799f47272999e85736c3044fe1083e02cd679c522a2379f1a3de7d5ffe41e6,Dec 22 18:37:58 2008 GMT,2008-12-22T18:37:58,UTC,2008-12-22T18:37:58Z
 pondernews.net/20110106212956/reports.jar,jar,wayback_capture,,,20110106212956,2011-01-06T21:29:56,UTC,2011-01-06T21:29:56Z
+pondernews.net/20111021233539/reports.jar,jar,wayback_capture,,,20111021233539,2011-10-21T23:35:39,UTC,2011-10-21T23:35:39Z
 first-tee-golf.com/20110203073503/golf.jar,jar,zip_entry_timestamp,,,2008-09-30T08:21:16,2008-09-30T08:21:16,unspecified,
 first-tee-golf.com/20110203073503/golf.jar,jar,zip_entry_timestamp,,,2008-09-30T08:21:18,2008-09-30T08:21:18,unspecified,
 first-tee-golf.com/20110203073503/golf.jar,jar,wayback_capture,,,20110203073503,2011-02-03T07:35:03,UTC,2011-02-03T07:35:03Z
+noticiasconoce.com/20110128170149/voting.jar,jar,zip_entry_timestamp,,,2008-10-16T13:34:34,2008-10-16T13:34:34,unspecified,
+noticiasconoce.com/20110128170149/voting.jar,jar,zip_entry_timestamp,,,2008-10-16T13:35:16,2008-10-16T13:35:16,unspecified,
+noticiasconoce.com/20110128170149/voting.jar,jar,certificate_notBefore,META-INF/DIVISION.DSA,3fe461005ccfe310a277dbadc6f5c70bd2d1a33e22ea7267da7868503390b4e9,Oct 16 17:35:15 2008 GMT,2008-10-16T17:35:15,UTC,2008-10-16T17:35:15Z
+noticiasconoce.com/20110128170149/voting.jar,jar,certificate_notAfter,META-INF/DIVISION.DSA,3fe461005ccfe310a277dbadc6f5c70bd2d1a33e22ea7267da7868503390b4e9,Jan 14 17:35:15 2009 GMT,2009-01-14T17:35:15,UTC,2009-01-14T17:35:15Z
+noticiasconoce.com/20110128170149/voting.jar,jar,wayback_capture,,,20110128170149,2011-01-28T17:01:49,UTC,2011-01-28T17:01:49Z
 ingenuitytrendz.com/20110201170409/chemistry.jar,jar,zip_entry_timestamp,,,2008-10-16T15:24:30,2008-10-16T15:24:30,unspecified,
 ingenuitytrendz.com/20110201170409/chemistry.jar,jar,zip_entry_timestamp,,,2008-10-16T15:24:32,2008-10-16T15:24:32,unspecified,
 ingenuitytrendz.com/20110201170409/chemistry.jar,jar,wayback_capture,,,20110201170409,2011-02-01T17:04:09,UTC,2011-02-01T17:04:09Z
+baocontact.com/20110202095555/business.jar,jar,zip_entry_timestamp,,,2008-10-22T12:40:34,2008-10-22T12:40:34,unspecified,
+baocontact.com/20110202095555/business.jar,jar,wayback_capture,,,20110202095555,2011-02-02T09:55:55,UTC,2011-02-02T09:55:55Z
 myworldlymusic.com/20110210153224/WorldMusic.jar,jar,zip_entry_timestamp,,,2008-10-27T14:28:02,2008-10-27T14:28:02,unspecified,
+myworldlymusic.com/20110303062003/WorldMusic.jar,jar,zip_entry_timestamp,,,2008-10-27T14:28:02,2008-10-27T14:28:02,unspecified,
+myworldlymusic.com/20131022125243/WorldMusic.jar,jar,zip_entry_timestamp,,,2008-10-27T14:28:02,2008-10-27T14:28:02,unspecified,
 myworldlymusic.com/20110210153224/WorldMusic.jar,jar,wayback_capture,,,20110210153224,2011-02-10T15:32:24,UTC,2011-02-10T15:32:24Z
+myworldlymusic.com/20110303062003/WorldMusic.jar,jar,wayback_capture,,,20110303062003,2011-03-03T06:20:03,UTC,2011-03-03T06:20:03Z
+myworldlymusic.com/20131022125243/WorldMusic.jar,jar,wayback_capture,,,20131022125243,2013-10-22T12:52:43,UTC,2013-10-22T12:52:43Z
+around-the-horn.net/20101229002244/rotate.jar,jar,zip_entry_timestamp,,,2008-11-03T11:28:36,2008-11-03T11:28:36,unspecified,
+around-the-horn.net/20101229002244/rotate.jar,jar,wayback_capture,,,20101229002244,2010-12-29T00:22:44,UTC,2010-12-29T00:22:44Z
 doctorsoncallsite.com/20110207142832/nutrition.jar,jar,zip_entry_timestamp,,,2008-11-03T14:21:20,2008-11-03T14:21:20,unspecified,
 doctorsoncallsite.com/20110207142832/nutrition.jar,jar,zip_entry_timestamp,,,2008-11-03T14:21:22,2008-11-03T14:21:22,unspecified,
 doctorsoncallsite.com/20110207142832/nutrition.jar,jar,wayback_capture,,,20110207142832,2011-02-07T14:28:32,UTC,2011-02-07T14:28:32Z
@@ -187,11 +361,41 @@ mideasttoday.net/20100923092301/mideast.jar,jar,certificate_notBefore,META-INF/A
 mideasttoday.net/20100923092301/mideast.jar,jar,certificate_notAfter,META-INF/ANALIAS.DSA,4e4b2fc629bbf3c254dfd44cf95fa7c584fb60b742ec762db479feec26b963d5,Feb  9 14:22:33 2009 GMT,2009-02-09T14:22:33,UTC,2009-02-09T14:22:33Z
 mideasttoday.net/20100923092301/mideast.jar,jar,wayback_capture,,,20100923092301,2010-09-23T09:23:01,UTC,2010-09-23T09:23:01Z
 mideasttoday.net/20101226010124/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:02:54,2010-12-07T19:02:54,unspecified,
+mideasttoday.net/20110109051910/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:02:54,2010-12-07T19:02:54,unspecified,
+mideasttoday.net/20110225123118/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:02:54,2010-12-07T19:02:54,unspecified,
+mideasttoday.net/20111005224401/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:02:54,2010-12-07T19:02:54,unspecified,
+mideasttoday.net/20111017203914/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:02:54,2010-12-07T19:02:54,unspecified,
+mideasttoday.net/20131016102434/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:02:54,2010-12-07T19:02:54,unspecified,
 mideasttoday.net/20101226010124/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:02:56,2010-12-07T19:02:56,unspecified,
+mideasttoday.net/20110109051910/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:02:56,2010-12-07T19:02:56,unspecified,
+mideasttoday.net/20110225123118/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:02:56,2010-12-07T19:02:56,unspecified,
+mideasttoday.net/20111005224401/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:02:56,2010-12-07T19:02:56,unspecified,
+mideasttoday.net/20111017203914/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:02:56,2010-12-07T19:02:56,unspecified,
+mideasttoday.net/20131016102434/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:02:56,2010-12-07T19:02:56,unspecified,
 mideasttoday.net/20101226010124/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:03:02,2010-12-07T19:03:02,unspecified,
+mideasttoday.net/20110109051910/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:03:02,2010-12-07T19:03:02,unspecified,
+mideasttoday.net/20110225123118/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:03:02,2010-12-07T19:03:02,unspecified,
+mideasttoday.net/20111005224401/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:03:02,2010-12-07T19:03:02,unspecified,
+mideasttoday.net/20111017203914/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:03:02,2010-12-07T19:03:02,unspecified,
+mideasttoday.net/20131016102434/mideast.jar,jar,zip_entry_timestamp,,,2010-12-07T19:03:02,2010-12-07T19:03:02,unspecified,
 mideasttoday.net/20101226010124/mideast.jar,jar,certificate_notBefore,META-INF/ANALIAS.DSA,4f1e43fa22fd69731505acc31479fc0f28b7ab1e1853036a72cf3b070c0cb241,Dec  8 00:03:02 2010 GMT,2010-12-08T00:03:02,UTC,2010-12-08T00:03:02Z
+mideasttoday.net/20110109051910/mideast.jar,jar,certificate_notBefore,META-INF/ANALIAS.DSA,4f1e43fa22fd69731505acc31479fc0f28b7ab1e1853036a72cf3b070c0cb241,Dec  8 00:03:02 2010 GMT,2010-12-08T00:03:02,UTC,2010-12-08T00:03:02Z
+mideasttoday.net/20110225123118/mideast.jar,jar,certificate_notBefore,META-INF/ANALIAS.DSA,4f1e43fa22fd69731505acc31479fc0f28b7ab1e1853036a72cf3b070c0cb241,Dec  8 00:03:02 2010 GMT,2010-12-08T00:03:02,UTC,2010-12-08T00:03:02Z
+mideasttoday.net/20111005224401/mideast.jar,jar,certificate_notBefore,META-INF/ANALIAS.DSA,4f1e43fa22fd69731505acc31479fc0f28b7ab1e1853036a72cf3b070c0cb241,Dec  8 00:03:02 2010 GMT,2010-12-08T00:03:02,UTC,2010-12-08T00:03:02Z
+mideasttoday.net/20111017203914/mideast.jar,jar,certificate_notBefore,META-INF/ANALIAS.DSA,4f1e43fa22fd69731505acc31479fc0f28b7ab1e1853036a72cf3b070c0cb241,Dec  8 00:03:02 2010 GMT,2010-12-08T00:03:02,UTC,2010-12-08T00:03:02Z
+mideasttoday.net/20131016102434/mideast.jar,jar,certificate_notBefore,META-INF/ANALIAS.DSA,4f1e43fa22fd69731505acc31479fc0f28b7ab1e1853036a72cf3b070c0cb241,Dec  8 00:03:02 2010 GMT,2010-12-08T00:03:02,UTC,2010-12-08T00:03:02Z
 mideasttoday.net/20101226010124/mideast.jar,jar,wayback_capture,,,20101226010124,2010-12-26T01:01:24,UTC,2010-12-26T01:01:24Z
+mideasttoday.net/20110109051910/mideast.jar,jar,wayback_capture,,,20110109051910,2011-01-09T05:19:10,UTC,2011-01-09T05:19:10Z
+mideasttoday.net/20110225123118/mideast.jar,jar,wayback_capture,,,20110225123118,2011-02-25T12:31:18,UTC,2011-02-25T12:31:18Z
 mideasttoday.net/20101226010124/mideast.jar,jar,certificate_notAfter,META-INF/ANALIAS.DSA,4f1e43fa22fd69731505acc31479fc0f28b7ab1e1853036a72cf3b070c0cb241,Mar  8 00:03:02 2011 GMT,2011-03-08T00:03:02,UTC,2011-03-08T00:03:02Z
+mideasttoday.net/20110109051910/mideast.jar,jar,certificate_notAfter,META-INF/ANALIAS.DSA,4f1e43fa22fd69731505acc31479fc0f28b7ab1e1853036a72cf3b070c0cb241,Mar  8 00:03:02 2011 GMT,2011-03-08T00:03:02,UTC,2011-03-08T00:03:02Z
+mideasttoday.net/20110225123118/mideast.jar,jar,certificate_notAfter,META-INF/ANALIAS.DSA,4f1e43fa22fd69731505acc31479fc0f28b7ab1e1853036a72cf3b070c0cb241,Mar  8 00:03:02 2011 GMT,2011-03-08T00:03:02,UTC,2011-03-08T00:03:02Z
+mideasttoday.net/20111005224401/mideast.jar,jar,certificate_notAfter,META-INF/ANALIAS.DSA,4f1e43fa22fd69731505acc31479fc0f28b7ab1e1853036a72cf3b070c0cb241,Mar  8 00:03:02 2011 GMT,2011-03-08T00:03:02,UTC,2011-03-08T00:03:02Z
+mideasttoday.net/20111017203914/mideast.jar,jar,certificate_notAfter,META-INF/ANALIAS.DSA,4f1e43fa22fd69731505acc31479fc0f28b7ab1e1853036a72cf3b070c0cb241,Mar  8 00:03:02 2011 GMT,2011-03-08T00:03:02,UTC,2011-03-08T00:03:02Z
+mideasttoday.net/20131016102434/mideast.jar,jar,certificate_notAfter,META-INF/ANALIAS.DSA,4f1e43fa22fd69731505acc31479fc0f28b7ab1e1853036a72cf3b070c0cb241,Mar  8 00:03:02 2011 GMT,2011-03-08T00:03:02,UTC,2011-03-08T00:03:02Z
+mideasttoday.net/20111005224401/mideast.jar,jar,wayback_capture,,,20111005224401,2011-10-05T22:44:01,UTC,2011-10-05T22:44:01Z
+mideasttoday.net/20111017203914/mideast.jar,jar,wayback_capture,,,20111017203914,2011-10-17T20:39:14,UTC,2011-10-17T20:39:14Z
+mideasttoday.net/20131016102434/mideast.jar,jar,wayback_capture,,,20131016102434,2013-10-16T10:24:34,UTC,2013-10-16T10:24:34Z
 terrain-news.com/20110202060511/internetspeed.jar,jar,zip_entry_timestamp,,,2008-11-11T16:37:10,2008-11-11T16:37:10,unspecified,
 terrain-news.com/20110202060511/internetspeed.jar,jar,wayback_capture,,,20110202060511,2011-02-02T06:05:11,UTC,2011-02-02T06:05:11Z
 pars-technews.com/20110204140146/cellphones.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1229457768184,Fri Nov 14 13:07:23 EST 2008,2008-11-14T13:07:23,EST,
@@ -206,6 +410,9 @@ pars-technews.com/20110204140146/cellphones.jar,jar,backup_filename_epoch_ms,res
 pars-technews.com/20110204140146/cellphones.jar,jar,certificate_notBefore,META-INF/CALL.DSA,12172bcaffeb29a5386acefae862c236568a804b73fca7d5a248ab38066c737e,Dec 17 14:39:43 2008 GMT,2008-12-17T14:39:43,UTC,2008-12-17T14:39:43Z
 pars-technews.com/20110204140146/cellphones.jar,jar,certificate_notAfter,META-INF/CALL.DSA,12172bcaffeb29a5386acefae862c236568a804b73fca7d5a248ab38066c737e,Mar 17 14:39:43 2009 GMT,2009-03-17T14:39:43,UTC,2009-03-17T14:39:43Z
 pars-technews.com/20110204140146/cellphones.jar,jar,wayback_capture,,,20110204140146,2011-02-04T14:01:46,UTC,2011-02-04T14:01:46Z
+thecarversangle.com/20110202114217/hardwood.jar,jar,zip_entry_timestamp,,,2008-11-18T09:31:42,2008-11-18T09:31:42,unspecified,
+thecarversangle.com/20110202114217/hardwood.jar,jar,zip_entry_timestamp,,,2008-11-18T09:31:44,2008-11-18T09:31:44,unspecified,
+thecarversangle.com/20110202114217/hardwood.jar,jar,wayback_capture,,,20110202114217,2011-02-02T11:42:17,UTC,2011-02-02T11:42:17Z
 rastadirect.net/20110106225504/africa.jar,jar,zip_entry_timestamp,,,2008-12-29T14:41:46,2008-12-29T14:41:46,unspecified,
 rastadirect.net/20110106225504/africa.jar,jar,wayback_capture,,,20110106225504,2011-01-06T22:55:04,UTC,2011-01-06T22:55:04Z
 globalsentinelsite.com/20110201094846/steps.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1230649528381,Tue Dec 30 10:04:37 EST 2008,2008-12-30T10:04:37,EST,
@@ -216,19 +423,30 @@ globalsentinelsite.com/20110201094846/steps.jar,jar,certificate_notBefore,META-I
 globalsentinelsite.com/20110201094846/steps.jar,jar,certificate_notAfter,META-INF/WORLD.DSA,d0dce961fb0ca9cd04eee486f0ae7c9749fc82eb2351d6102b9ef8da822bd6fb,Mar 30 15:07:54 2009 GMT,2009-03-30T15:07:54,UTC,2009-03-30T15:07:54Z
 globalsentinelsite.com/20110201094846/steps.jar,jar,wayback_capture,,,20110201094846,2011-02-01T09:48:46,UTC,2011-02-01T09:48:46Z
 e-commodities.net/20110106021407/Trading.jar,jar,zip_entry_timestamp,,,2009-01-02T13:19:20,2009-01-02T13:19:20,unspecified,
+e-commodities.net/20110112015846/Trading.jar,jar,zip_entry_timestamp,,,2009-01-02T13:19:20,2009-01-02T13:19:20,unspecified,
 e-commodities.net/20110106021407/Trading.jar,jar,zip_entry_timestamp,,,2009-01-02T13:19:22,2009-01-02T13:19:22,unspecified,
+e-commodities.net/20110112015846/Trading.jar,jar,zip_entry_timestamp,,,2009-01-02T13:19:22,2009-01-02T13:19:22,unspecified,
 e-commodities.net/20110106021407/Trading.jar,jar,wayback_capture,,,20110106021407,2011-01-06T02:14:07,UTC,2011-01-06T02:14:07Z
+e-commodities.net/20110112015846/Trading.jar,jar,wayback_capture,,,20110112015846,2011-01-12T01:58:46,UTC,2011-01-12T01:58:46Z
+awfaoi.org/20110624203548/hand.jar,jar,zip_entry_timestamp,,,2009-01-05T15:43:32,2009-01-05T15:43:32,unspecified,
+awfaoi.org/20110624203548/hand.jar,jar,wayback_capture,,,20110624203548,2011-06-24T20:35:48,UTC,2011-06-24T20:35:48Z
 www.awfaoi.org/20110624203548/hand.jar,jar,zip_entry_timestamp,,,2009-01-05T15:43:32,2009-01-05T15:43:32,unspecified,
 www.awfaoi.org/20110624203548/hand.jar,jar,wayback_capture,,,20110624203548,2011-06-24T20:35:48,UTC,2011-06-24T20:35:48Z
 financecentraltoday.com/20110203041347/report.jar,jar,zip_entry_timestamp,,,2009-01-06T17:51:14,2009-01-06T17:51:14,unspecified,
+financecentraltoday.com/20130902222444/report.jar,jar,zip_entry_timestamp,,,2009-01-06T17:51:14,2009-01-06T17:51:14,unspecified,
 financecentraltoday.com/20110203041347/report.jar,jar,zip_entry_timestamp,,,2009-01-06T17:51:16,2009-01-06T17:51:16,unspecified,
+financecentraltoday.com/20130902222444/report.jar,jar,zip_entry_timestamp,,,2009-01-06T17:51:16,2009-01-06T17:51:16,unspecified,
 financecentraltoday.com/20110203041347/report.jar,jar,wayback_capture,,,20110203041347,2011-02-03T04:13:47,UTC,2011-02-03T04:13:47Z
+financecentraltoday.com/20130902222444/report.jar,jar,wayback_capture,,,20130902222444,2013-09-02T22:24:44,UTC,2013-09-02T22:24:44Z
 rc5sports.com/20110202093627/slides.jar,jar,zip_entry_timestamp,,,2009-01-08T17:52:38,2009-01-08T17:52:38,unspecified,
 rc5sports.com/20110202093627/slides.jar,jar,zip_entry_timestamp,,,2009-01-08T17:52:40,2009-01-08T17:52:40,unspecified,
 rc5sports.com/20110202093627/slides.jar,jar,wayback_capture,,,20110202093627,2011-02-02T09:36:27,UTC,2011-02-02T09:36:27Z
 trekkingtoday.com/20110208080839/compass.jar,jar,zip_entry_timestamp,,,2009-01-14T15:54:00,2009-01-14T15:54:00,unspecified,
 trekkingtoday.com/20110208080839/compass.jar,jar,zip_entry_timestamp,,,2009-01-14T15:54:02,2009-01-14T15:54:02,unspecified,
 trekkingtoday.com/20110208080839/compass.jar,jar,wayback_capture,,,20110208080839,2011-02-08T08:08:39,UTC,2011-02-08T08:08:39Z
+planetagrande.com/20110207211422/yorba.jar,jar,zip_entry_timestamp,,,2009-01-16T15:03:46,2009-01-16T15:03:46,unspecified,
+planetagrande.com/20110207211422/yorba.jar,jar,zip_entry_timestamp,,,2009-01-16T15:03:48,2009-01-16T15:03:48,unspecified,
+planetagrande.com/20110207211422/yorba.jar,jar,wayback_capture,,,20110207211422,2011-02-07T21:14:22,UTC,2011-02-07T21:14:22Z
 technologypresstoday.com/20110201212907/online.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1232549396541,Mon Jan 19 12:15:41 ACT 2009,2009-01-19T12:15:41,ACT,
 technologypresstoday.com/20110201212907/online.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1232551667243,Wed Jan 21 09:49:53 ACT 2009,2009-01-21T09:49:53,ACT,
 technologypresstoday.com/20110201212907/online.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1232551893883,Wed Jan 21 10:27:41 ACT 2009,2009-01-21T10:27:41,ACT,
@@ -242,6 +460,35 @@ technologypresstoday.com/20110201212907/online.jar,jar,backup_filename_epoch_ms,
 technologypresstoday.com/20110201212907/online.jar,jar,certificate_notBefore,META-INF/NEWS.DSA,ce08b0a0717cf4fca4eb2189735af3387d77cd6655659580ee7fb77af033a60b,May 29 13:01:57 2009 GMT,2009-05-29T13:01:57,UTC,2009-05-29T13:01:57Z
 technologypresstoday.com/20110201212907/online.jar,jar,certificate_notAfter,META-INF/NEWS.DSA,ce08b0a0717cf4fca4eb2189735af3387d77cd6655659580ee7fb77af033a60b,Aug 27 13:01:57 2009 GMT,2009-08-27T13:01:57,UTC,2009-08-27T13:01:57Z
 technologypresstoday.com/20110201212907/online.jar,jar,wayback_capture,,,20110201212907,2011-02-01T21:29:07,UTC,2011-02-01T21:29:07Z
+www.technologypresstoday.com/20110201212907/online.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1232549396541,Mon Jan 19 12:15:41 ACT 2009,2009-01-19T12:15:41,ACT,
+www.technologypresstoday.com/20110203061435/online.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1232549396541,Mon Jan 19 12:15:41 ACT 2009,2009-01-19T12:15:41,ACT,
+www.technologypresstoday.com/20110201212907/online.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1232551667243,Wed Jan 21 09:49:53 ACT 2009,2009-01-21T09:49:53,ACT,
+www.technologypresstoday.com/20110203061435/online.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1232551667243,Wed Jan 21 09:49:53 ACT 2009,2009-01-21T09:49:53,ACT,
+www.technologypresstoday.com/20110201212907/online.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1232551893883,Wed Jan 21 10:27:41 ACT 2009,2009-01-21T10:27:41,ACT,
+www.technologypresstoday.com/20110203061435/online.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1232551893883,Wed Jan 21 10:27:41 ACT 2009,2009-01-21T10:27:41,ACT,
+www.technologypresstoday.com/20110201212907/online.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1243601858095,Wed Jan 21 10:31:31 ACT 2009,2009-01-21T10:31:31,ACT,
+www.technologypresstoday.com/20110203061435/online.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1243601858095,Wed Jan 21 10:31:31 ACT 2009,2009-01-21T10:31:31,ACT,
+www.technologypresstoday.com/20110201212907/online.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1232549396541,1232549396541,2009-01-21T14:49:56.541,UTC,2009-01-21T14:49:56.541Z
+www.technologypresstoday.com/20110203061435/online.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1232549396541,1232549396541,2009-01-21T14:49:56.541,UTC,2009-01-21T14:49:56.541Z
+www.technologypresstoday.com/20110201212907/online.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1232551667243,1232551667243,2009-01-21T15:27:47.243,UTC,2009-01-21T15:27:47.243Z
+www.technologypresstoday.com/20110203061435/online.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1232551667243,1232551667243,2009-01-21T15:27:47.243,UTC,2009-01-21T15:27:47.243Z
+www.technologypresstoday.com/20110201212907/online.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1232551893883,1232551893883,2009-01-21T15:31:33.883,UTC,2009-01-21T15:31:33.883Z
+www.technologypresstoday.com/20110203061435/online.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1232551893883,1232551893883,2009-01-21T15:31:33.883,UTC,2009-01-21T15:31:33.883Z
+www.technologypresstoday.com/20110201212907/online.jar,jar,zip_entry_timestamp,,,2009-05-29T08:59:48,2009-05-29T08:59:48,unspecified,
+www.technologypresstoday.com/20110203061435/online.jar,jar,zip_entry_timestamp,,,2009-05-29T08:59:48,2009-05-29T08:59:48,unspecified,
+www.technologypresstoday.com/20110201212907/online.jar,jar,zip_entry_timestamp,,,2009-05-29T09:01:58,2009-05-29T09:01:58,unspecified,
+www.technologypresstoday.com/20110203061435/online.jar,jar,zip_entry_timestamp,,,2009-05-29T09:01:58,2009-05-29T09:01:58,unspecified,
+www.technologypresstoday.com/20110201212907/online.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1243601858095,1243601858095,2009-05-29T12:57:38.095,UTC,2009-05-29T12:57:38.095Z
+www.technologypresstoday.com/20110203061435/online.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1243601858095,1243601858095,2009-05-29T12:57:38.095,UTC,2009-05-29T12:57:38.095Z
+www.technologypresstoday.com/20110201212907/online.jar,jar,certificate_notBefore,META-INF/NEWS.DSA,ce08b0a0717cf4fca4eb2189735af3387d77cd6655659580ee7fb77af033a60b,May 29 13:01:57 2009 GMT,2009-05-29T13:01:57,UTC,2009-05-29T13:01:57Z
+www.technologypresstoday.com/20110203061435/online.jar,jar,certificate_notBefore,META-INF/NEWS.DSA,ce08b0a0717cf4fca4eb2189735af3387d77cd6655659580ee7fb77af033a60b,May 29 13:01:57 2009 GMT,2009-05-29T13:01:57,UTC,2009-05-29T13:01:57Z
+www.technologypresstoday.com/20110201212907/online.jar,jar,certificate_notAfter,META-INF/NEWS.DSA,ce08b0a0717cf4fca4eb2189735af3387d77cd6655659580ee7fb77af033a60b,Aug 27 13:01:57 2009 GMT,2009-08-27T13:01:57,UTC,2009-08-27T13:01:57Z
+www.technologypresstoday.com/20110203061435/online.jar,jar,certificate_notAfter,META-INF/NEWS.DSA,ce08b0a0717cf4fca4eb2189735af3387d77cd6655659580ee7fb77af033a60b,Aug 27 13:01:57 2009 GMT,2009-08-27T13:01:57,UTC,2009-08-27T13:01:57Z
+www.technologypresstoday.com/20110201212907/online.jar,jar,wayback_capture,,,20110201212907,2011-02-01T21:29:07,UTC,2011-02-01T21:29:07Z
+www.technologypresstoday.com/20110203061435/online.jar,jar,wayback_capture,,,20110203061435,2011-02-03T06:14:35,UTC,2011-02-03T06:14:35Z
+multinews-33.com/20110203051151/MultiNews.jar,jar,zip_entry_timestamp,,,2009-02-05T10:55:16,2009-02-05T10:55:16,unspecified,
+multinews-33.com/20110203051151/MultiNews.jar,jar,zip_entry_timestamp,,,2009-02-05T10:55:18,2009-02-05T10:55:18,unspecified,
+multinews-33.com/20110203051151/MultiNews.jar,jar,wayback_capture,,,20110203051151,2011-02-03T05:11:51,UTC,2011-02-03T05:11:51Z
 newsintheworld-ru.com/20110208065108/elections.jar,jar,zip_entry_timestamp,,,2009-02-12T11:38:34,2009-02-12T11:38:34,unspecified,
 newsintheworld-ru.com/20110208065108/elections.jar,jar,wayback_capture,,,20110208065108,2011-02-08T06:51:08,UTC,2011-02-08T06:51:08Z
 www.kings-game.net/20111014203242/internet.jar,jar,zip_entry_timestamp,,,2009-02-18T09:59:08,2009-02-18T09:59:08,unspecified,
@@ -254,15 +501,24 @@ recipe-dujour.com/20110202122522/recipes.jar,jar,wayback_capture,,,2011020212252
 worldnewsnetworking.com/20110210043750/wnn.jar,jar,zip_entry_timestamp,,,2009-02-26T12:44:24,2009-02-26T12:44:24,unspecified,
 worldnewsnetworking.com/20110210043750/wnn.jar,jar,zip_entry_timestamp,,,2009-02-26T12:44:26,2009-02-26T12:44:26,unspecified,
 worldnewsnetworking.com/20110210043750/wnn.jar,jar,wayback_capture,,,20110210043750,2011-02-10T04:37:50,UTC,2011-02-10T04:37:50Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/realestateinsideronline.com/realestateinsideronline.com/20110202104335/Housing.jar,jar,zip_entry_timestamp,,,2009-02-26T15:20:58,2009-02-26T15:20:58,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/realestateinsideronline.com/realestateinsideronline.com/20110202104335/Housing.jar,jar,zip_entry_timestamp,,,2009-02-26T15:21:00,2009-02-26T15:21:00,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/realestateinsideronline.com/realestateinsideronline.com/20110202104335/Housing.jar,jar,wayback_capture,,,20110202104335,2011-02-02T10:43:35,UTC,2011-02-02T10:43:35Z
+realestateinsideronline.com/20110202104335/Housing.jar,jar,zip_entry_timestamp,,,2009-02-26T15:20:58,2009-02-26T15:20:58,unspecified,
+realestateinsideronline.com/20110202104335/Housing.jar,jar,zip_entry_timestamp,,,2009-02-26T15:21:00,2009-02-26T15:21:00,unspecified,
+realestateinsideronline.com/20110202104335/Housing.jar,jar,wayback_capture,,,20110202104335,2011-02-02T10:43:35,UTC,2011-02-02T10:43:35Z
 philippinenewsonline.net/20101230191531/middleweight.jar,jar,zip_entry_timestamp,,,2009-03-05T13:11:50,2009-03-05T13:11:50,unspecified,
 philippinenewsonline.net/20101230191531/middleweight.jar,jar,wayback_capture,,,20101230191531,2010-12-30T19:15:31,UTC,2010-12-30T19:15:31Z
-philippinenewsonline.net/20131126032754/middleweight.jar,non-archive,wayback_capture,,,20131126032754,2013-11-26T03:27:54,UTC,2013-11-26T03:27:54Z
 the-cricketer-online.com/20110202124706/cricketer.jar,jar,zip_entry_timestamp,,,2009-03-23T10:01:40,2009-03-23T10:01:40,unspecified,
 the-cricketer-online.com/20110202124706/cricketer.jar,jar,wayback_capture,,,20110202124706,2011-02-02T12:47:06,UTC,2011-02-02T12:47:06Z
 court-masters.com/20110128080828/rumors.jar,jar,zip_entry_timestamp,,,2009-03-27T12:23:26,2009-03-27T12:23:26,unspecified,
+court-masters.com/20110129003221/rumors.jar,jar,zip_entry_timestamp,,,2009-03-27T12:23:26,2009-03-27T12:23:26,unspecified,
 court-masters.com/20110128080828/rumors.jar,jar,wayback_capture,,,20110128080828,2011-01-28T08:08:28,UTC,2011-01-28T08:08:28Z
+court-masters.com/20110129003221/rumors.jar,jar,wayback_capture,,,20110129003221,2011-01-29T00:32:21,UTC,2011-01-29T00:32:21Z
 mediocampodefutbol.com/20100516145029/futbol.jar,jar,zip_entry_timestamp,,,2009-04-08T08:10:42,2009-04-08T08:10:42,unspecified,
+mediocampodefutbol.com/20110128163307/futbol.jar,jar,zip_entry_timestamp,,,2009-04-08T08:10:42,2009-04-08T08:10:42,unspecified,
 mediocampodefutbol.com/20100516145029/futbol.jar,jar,wayback_capture,,,20100516145029,2010-05-16T14:50:29,UTC,2010-05-16T14:50:29Z
+mediocampodefutbol.com/20110128163307/futbol.jar,jar,wayback_capture,,,20110128163307,2011-01-28T16:33:07,UTC,2011-01-28T16:33:07Z
 nuestrasfinanzas.com/20110128201702/ads.jar,jar,zip_entry_timestamp,,,2009-04-21T17:33:20,2009-04-21T17:33:20,unspecified,
 nuestrasfinanzas.com/20110128201702/ads.jar,jar,wayback_capture,,,20110128201702,2011-01-28T20:17:02,UTC,2011-01-28T20:17:02Z
 football-de-luxe.com/20110208004858/soccer.jar,jar,zip_entry_timestamp,,,2009-04-27T16:58:02,2009-04-27T16:58:02,unspecified,
@@ -270,6 +526,15 @@ football-de-luxe.com/20110208004858/soccer.jar,jar,zip_entry_timestamp,,,2009-04
 football-de-luxe.com/20110208004858/soccer.jar,jar,wayback_capture,,,20110208004858,2011-02-08T00:48:58,UTC,2011-02-08T00:48:58Z
 golf-on-holiday.com/20110201200242/golf.jar,jar,zip_entry_timestamp,,,2009-04-30T10:23:54,2009-04-30T10:23:54,unspecified,
 golf-on-holiday.com/20110201200242/golf.jar,jar,wayback_capture,,,20110201200242,2011-02-01T20:02:42,UTC,2011-02-01T20:02:42Z
+24hoursprimenews.com/20110128180323/stories.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1241543651303,Tue May 05 12:50:38 EDT 2009,2009-05-05T12:50:38,EDT,
+24hoursprimenews.com/20110128180323/stories.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1285084160776,Tue May 05 13:14:08 EDT 2009,2009-05-05T13:14:08,EDT,
+24hoursprimenews.com/20110128180323/stories.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1241543651303,1241543651303,2009-05-05T17:14:11.303,UTC,2009-05-05T17:14:11.303Z
+24hoursprimenews.com/20110128180323/stories.jar,jar,zip_entry_timestamp,,,2010-09-21T11:54:20,2010-09-21T11:54:20,unspecified,
+24hoursprimenews.com/20110128180323/stories.jar,jar,zip_entry_timestamp,,,2010-09-21T11:55:32,2010-09-21T11:55:32,unspecified,
+24hoursprimenews.com/20110128180323/stories.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1285084160776,1285084160776,2010-09-21T15:49:20.776,UTC,2010-09-21T15:49:20.776Z
+24hoursprimenews.com/20110128180323/stories.jar,jar,certificate_notBefore,META-INF/POLITICS.DSA,06800096dff9181bbded48f857ac10d0c725af08a8fb08f7617327173f1f9e18,Sep 21 15:55:30 2010 GMT,2010-09-21T15:55:30,UTC,2010-09-21T15:55:30Z
+24hoursprimenews.com/20110128180323/stories.jar,jar,certificate_notAfter,META-INF/POLITICS.DSA,06800096dff9181bbded48f857ac10d0c725af08a8fb08f7617327173f1f9e18,Dec 20 15:55:30 2010 GMT,2010-12-20T15:55:30,UTC,2010-12-20T15:55:30Z
+24hoursprimenews.com/20110128180323/stories.jar,jar,wayback_capture,,,20110128180323,2011-01-28T18:03:23,UTC,2011-01-28T18:03:23Z
 www.24hoursprimenews.com/20110128180323/stories.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1241543651303,Tue May 05 12:50:38 EDT 2009,2009-05-05T12:50:38,EDT,
 www.24hoursprimenews.com/20110128180323/stories.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1285084160776,Tue May 05 13:14:08 EDT 2009,2009-05-05T13:14:08,EDT,
 www.24hoursprimenews.com/20110128180323/stories.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1241543651303,1241543651303,2009-05-05T17:14:11.303,UTC,2009-05-05T17:14:11.303Z
@@ -282,11 +547,29 @@ www.24hoursprimenews.com/20110128180323/stories.jar,jar,wayback_capture,,,201101
 myengineeringaffinity.com/20110207184905/affinity.jar,jar,zip_entry_timestamp,,,2009-05-08T15:40:32,2009-05-08T15:40:32,unspecified,
 myengineeringaffinity.com/20110207184905/affinity.jar,jar,zip_entry_timestamp,,,2009-05-08T15:40:34,2009-05-08T15:40:34,unspecified,
 myengineeringaffinity.com/20110207184905/affinity.jar,jar,wayback_capture,,,20110207184905,2011-02-07T18:49:05,UTC,2011-02-07T18:49:05Z
+newsstone.com/20110208071040/world.jar,jar,zip_entry_timestamp,,,2009-05-12T16:15:28,2009-05-12T16:15:28,unspecified,
+newsstone.com/20110208071040/world.jar,jar,wayback_capture,,,20110208071040,2011-02-08T07:10:40,UTC,2011-02-08T07:10:40Z
 suparakuvi.com/20110128111829/bandwidth.jar,jar,zip_entry_timestamp,,,2009-05-13T11:19:30,2009-05-13T11:19:30,unspecified,
 suparakuvi.com/20110128111829/bandwidth.jar,jar,wayback_capture,,,20110128111829,2011-01-28T11:18:29,UTC,2011-01-28T11:18:29Z
 www.headlines2day.com/20110201165347/today.jar,jar,zip_entry_timestamp,,,2009-05-28T08:51:34,2009-05-28T08:51:34,unspecified,
+www.headlines2day.com/20110205113709/today.jar,jar,zip_entry_timestamp,,,2009-05-28T08:51:34,2009-05-28T08:51:34,unspecified,
 www.headlines2day.com/20110201165347/today.jar,jar,zip_entry_timestamp,,,2009-05-28T08:51:36,2009-05-28T08:51:36,unspecified,
+www.headlines2day.com/20110205113709/today.jar,jar,zip_entry_timestamp,,,2009-05-28T08:51:36,2009-05-28T08:51:36,unspecified,
 www.headlines2day.com/20110201165347/today.jar,jar,wayback_capture,,,20110201165347,2011-02-01T16:53:47,UTC,2011-02-01T16:53:47Z
+www.headlines2day.com/20110205113709/today.jar,jar,wayback_capture,,,20110205113709,2011-02-05T11:37:09,UTC,2011-02-05T11:37:09Z
+todaysnewsreports.net/20101230050102/communicate.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1269876402090,Thu May 28 17:09:11 EDT 2009,2009-05-28T17:09:11,EDT,
+todaysnewsreports.net/20101230050102/communicate.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1269876863636,Mon Mar 29 10:26:36 ACT 2010,2010-03-29T10:26:36,ACT,
+todaysnewsreports.net/20101230050102/communicate.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1269882525340,Mon Mar 29 10:34:19 ACT 2010,2010-03-29T10:34:19,ACT,
+todaysnewsreports.net/20101230050102/communicate.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1269901307598,Mon Mar 29 12:08:39 ACT 2010,2010-03-29T12:08:39,ACT,
+todaysnewsreports.net/20101230050102/communicate.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1269876402090,1269876402090,2010-03-29T15:26:42.090,UTC,2010-03-29T15:26:42.090Z
+todaysnewsreports.net/20101230050102/communicate.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1269876863636,1269876863636,2010-03-29T15:34:23.636,UTC,2010-03-29T15:34:23.636Z
+todaysnewsreports.net/20101230050102/communicate.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1269882525340,1269882525340,2010-03-29T17:08:45.340,UTC,2010-03-29T17:08:45.340Z
+todaysnewsreports.net/20101230050102/communicate.jar,jar,zip_entry_timestamp,,,2010-03-29T17:22:38,2010-03-29T17:22:38,unspecified,
+todaysnewsreports.net/20101230050102/communicate.jar,jar,zip_entry_timestamp,,,2010-03-29T17:22:44,2010-03-29T17:22:44,unspecified,
+todaysnewsreports.net/20101230050102/communicate.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1269901307598,1269901307598,2010-03-29T22:21:47.598,UTC,2010-03-29T22:21:47.598Z
+todaysnewsreports.net/20101230050102/communicate.jar,jar,certificate_notBefore,META-INF/ACTIVITI.DSA,4b17cad7f3b2bcaf8a3885ad9fec9df5da8b077cc8e70c09c9a5db284c793741,Mar 29 22:22:45 2010 GMT,2010-03-29T22:22:45,UTC,2010-03-29T22:22:45Z
+todaysnewsreports.net/20101230050102/communicate.jar,jar,certificate_notAfter,META-INF/ACTIVITI.DSA,4b17cad7f3b2bcaf8a3885ad9fec9df5da8b077cc8e70c09c9a5db284c793741,Jun 27 22:22:45 2010 GMT,2010-06-27T22:22:45,UTC,2010-06-27T22:22:45Z
+todaysnewsreports.net/20101230050102/communicate.jar,jar,wayback_capture,,,20101230050102,2010-12-30T05:01:02,UTC,2010-12-30T05:01:02Z
 www.todaysnewsreports.net/20101230050102/communicate.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1269876402090,Thu May 28 17:09:11 EDT 2009,2009-05-28T17:09:11,EDT,
 www.todaysnewsreports.net/20101230050102/communicate.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1269876863636,Mon Mar 29 10:26:36 ACT 2010,2010-03-29T10:26:36,ACT,
 www.todaysnewsreports.net/20101230050102/communicate.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1269882525340,Mon Mar 29 10:34:19 ACT 2010,2010-03-29T10:34:19,ACT,
@@ -306,9 +589,13 @@ global-view-news.com/20110201100059/ticker.jar,jar,certificate_notBefore,META-IN
 global-view-news.com/20110201100059/ticker.jar,jar,certificate_notAfter,META-INF/MYWORLD.DSA,7c9dd27cdedfd0dc2e9d9a21e4be19328f31c3f85eb63399ae71d38bbbe51856,Aug 27 18:26:50 2009 GMT,2009-08-27T18:26:50,UTC,2009-08-27T18:26:50Z
 global-view-news.com/20110201100059/ticker.jar,jar,wayback_capture,,,20110201100059,2011-02-01T10:00:59,UTC,2011-02-01T10:00:59Z
 avoilurefixe.com/20110129003903/aircraft.jar,jar,zip_entry_timestamp,,,2009-06-01T16:40:14,2009-06-01T16:40:14,unspecified,
+avoilurefixe.com/20130820134721/aircraft.jar,jar,zip_entry_timestamp,,,2009-06-01T16:40:14,2009-06-01T16:40:14,unspecified,
 avoilurefixe.com/20110129003903/aircraft.jar,jar,wayback_capture,,,20110129003903,2011-01-29T00:39:03,UTC,2011-01-29T00:39:03Z
+avoilurefixe.com/20130820134721/aircraft.jar,jar,wayback_capture,,,20130820134721,2013-08-20T13:47:21,UTC,2013-08-20T13:47:21Z
 aquaswimming.com/20110210065153/workout.jar,jar,zip_entry_timestamp,,,2009-06-10T15:20:48,2009-06-10T15:20:48,unspecified,
+aquaswimming.com/20130725233957/workout.jar,jar,zip_entry_timestamp,,,2009-06-10T15:20:48,2009-06-10T15:20:48,unspecified,
 aquaswimming.com/20110210065153/workout.jar,jar,wayback_capture,,,20110210065153,2011-02-10T06:51:53,UTC,2011-02-10T06:51:53Z
+aquaswimming.com/20130725233957/workout.jar,jar,wayback_capture,,,20130725233957,2013-07-25T23:39:57,UTC,2013-07-25T23:39:57Z
 intlnewsdaily.com/20110202053458/region.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1245692439702,Mon Jun 22 09:15:35 EDT 2009,2009-06-22T09:15:35,EDT,
 intlnewsdaily.com/20110202053458/region.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1294065279247,Mon Jun 22 13:35:46 EDT 2009,2009-06-22T13:35:46,EDT,
 intlnewsdaily.com/20110202053458/region.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1245692439702,1245692439702,2009-06-22T17:40:39.702,UTC,2009-06-22T17:40:39.702Z
@@ -320,17 +607,53 @@ intlnewsdaily.com/20110202053458/region.jar,jar,backup_filename_epoch_ms,resourc
 intlnewsdaily.com/20110202053458/region.jar,jar,certificate_notBefore,META-INF/SOURCES.DSA,60a09c1f4c647031cf518748fff72a8f118e3471599adab92524cdacdf354e43,Jan  3 14:46:24 2011 GMT,2011-01-03T14:46:24,UTC,2011-01-03T14:46:24Z
 intlnewsdaily.com/20110202053458/region.jar,jar,wayback_capture,,,20110202053458,2011-02-02T05:34:58,UTC,2011-02-02T05:34:58Z
 intlnewsdaily.com/20110202053458/region.jar,jar,certificate_notAfter,META-INF/SOURCES.DSA,60a09c1f4c647031cf518748fff72a8f118e3471599adab92524cdacdf354e43,Apr  3 14:46:24 2011 GMT,2011-04-03T14:46:24,UTC,2011-04-03T14:46:24Z
+batandbowls.com/20110202161723/PaddleTime.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1245757957798,Tue Jun 23 07:46:54 EDT 2009,2009-06-23T07:46:54,EDT,
+batandbowls.com/20110224205414/PaddleTime.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1245757957798,Tue Jun 23 07:46:54 EDT 2009,2009-06-23T07:46:54,EDT,
+batandbowls.com/20110226110727/PaddleTime.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1245757957798,Tue Jun 23 07:46:54 EDT 2009,2009-06-23T07:46:54,EDT,
+batandbowls.com/20110202161723/PaddleTime.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1245767935626,Tue Jun 23 07:52:33 EDT 2009,2009-06-23T07:52:33,EDT,
+batandbowls.com/20110224205414/PaddleTime.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1245767935626,Tue Jun 23 07:52:33 EDT 2009,2009-06-23T07:52:33,EDT,
+batandbowls.com/20110226110727/PaddleTime.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1245767935626,Tue Jun 23 07:52:33 EDT 2009,2009-06-23T07:52:33,EDT,
+batandbowls.com/20110202161723/PaddleTime.jar,jar,zip_entry_timestamp,,,2009-06-23T10:40:02,2009-06-23T10:40:02,unspecified,
+batandbowls.com/20110224205414/PaddleTime.jar,jar,zip_entry_timestamp,,,2009-06-23T10:40:02,2009-06-23T10:40:02,unspecified,
+batandbowls.com/20110226110727/PaddleTime.jar,jar,zip_entry_timestamp,,,2009-06-23T10:40:02,2009-06-23T10:40:02,unspecified,
+batandbowls.com/20110202161723/PaddleTime.jar,jar,zip_entry_timestamp,,,2009-06-23T10:40:10,2009-06-23T10:40:10,unspecified,
+batandbowls.com/20110224205414/PaddleTime.jar,jar,zip_entry_timestamp,,,2009-06-23T10:40:10,2009-06-23T10:40:10,unspecified,
+batandbowls.com/20110226110727/PaddleTime.jar,jar,zip_entry_timestamp,,,2009-06-23T10:40:10,2009-06-23T10:40:10,unspecified,
+batandbowls.com/20110202161723/PaddleTime.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1245757957798,1245757957798,2009-06-23T11:52:37.798,UTC,2009-06-23T11:52:37.798Z
+batandbowls.com/20110224205414/PaddleTime.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1245757957798,1245757957798,2009-06-23T11:52:37.798,UTC,2009-06-23T11:52:37.798Z
+batandbowls.com/20110226110727/PaddleTime.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1245757957798,1245757957798,2009-06-23T11:52:37.798,UTC,2009-06-23T11:52:37.798Z
+batandbowls.com/20110202161723/PaddleTime.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1245767935626,1245767935626,2009-06-23T14:38:55.626,UTC,2009-06-23T14:38:55.626Z
+batandbowls.com/20110224205414/PaddleTime.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1245767935626,1245767935626,2009-06-23T14:38:55.626,UTC,2009-06-23T14:38:55.626Z
+batandbowls.com/20110226110727/PaddleTime.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1245767935626,1245767935626,2009-06-23T14:38:55.626,UTC,2009-06-23T14:38:55.626Z
+batandbowls.com/20110202161723/PaddleTime.jar,jar,certificate_notBefore,META-INF/RIVALRY.DSA,e6cf93a3f1931eb1005ec3e2debdda4a21b7fe6e1df1077d68a29e7f48a0ed92,Jun 23 14:40:11 2009 GMT,2009-06-23T14:40:11,UTC,2009-06-23T14:40:11Z
+batandbowls.com/20110224205414/PaddleTime.jar,jar,certificate_notBefore,META-INF/RIVALRY.DSA,e6cf93a3f1931eb1005ec3e2debdda4a21b7fe6e1df1077d68a29e7f48a0ed92,Jun 23 14:40:11 2009 GMT,2009-06-23T14:40:11,UTC,2009-06-23T14:40:11Z
+batandbowls.com/20110226110727/PaddleTime.jar,jar,certificate_notBefore,META-INF/RIVALRY.DSA,e6cf93a3f1931eb1005ec3e2debdda4a21b7fe6e1df1077d68a29e7f48a0ed92,Jun 23 14:40:11 2009 GMT,2009-06-23T14:40:11,UTC,2009-06-23T14:40:11Z
+batandbowls.com/20110202161723/PaddleTime.jar,jar,certificate_notAfter,META-INF/RIVALRY.DSA,e6cf93a3f1931eb1005ec3e2debdda4a21b7fe6e1df1077d68a29e7f48a0ed92,Sep 21 14:40:11 2009 GMT,2009-09-21T14:40:11,UTC,2009-09-21T14:40:11Z
+batandbowls.com/20110224205414/PaddleTime.jar,jar,certificate_notAfter,META-INF/RIVALRY.DSA,e6cf93a3f1931eb1005ec3e2debdda4a21b7fe6e1df1077d68a29e7f48a0ed92,Sep 21 14:40:11 2009 GMT,2009-09-21T14:40:11,UTC,2009-09-21T14:40:11Z
+batandbowls.com/20110226110727/PaddleTime.jar,jar,certificate_notAfter,META-INF/RIVALRY.DSA,e6cf93a3f1931eb1005ec3e2debdda4a21b7fe6e1df1077d68a29e7f48a0ed92,Sep 21 14:40:11 2009 GMT,2009-09-21T14:40:11,UTC,2009-09-21T14:40:11Z
+batandbowls.com/20110202161723/PaddleTime.jar,jar,wayback_capture,,,20110202161723,2011-02-02T16:17:23,UTC,2011-02-02T16:17:23Z
+batandbowls.com/20110224205414/PaddleTime.jar,jar,wayback_capture,,,20110224205414,2011-02-24T20:54:14,UTC,2011-02-24T20:54:14Z
+batandbowls.com/20110226110727/PaddleTime.jar,jar,wayback_capture,,,20110226110727,2011-02-26T11:07:27,UTC,2011-02-26T11:07:27Z
 firstnewssource.com/20110203072529/btools.jar,jar,zip_entry_timestamp,,,2009-06-24T11:27:34,2009-06-24T11:27:34,unspecified,
 firstnewssource.com/20110203072529/btools.jar,jar,zip_entry_timestamp,,,2009-06-24T11:27:40,2009-06-24T11:27:40,unspecified,
 firstnewssource.com/20110203072529/btools.jar,jar,certificate_notBefore,META-INF/DIVISION.DSA,1916f5e3f4f772b5d31c8ae2f5a9add588f30cc954430473eb852f53722440bb,Jun 24 15:27:40 2009 GMT,2009-06-24T15:27:40,UTC,2009-06-24T15:27:40Z
 firstnewssource.com/20110203072529/btools.jar,jar,certificate_notAfter,META-INF/DIVISION.DSA,1916f5e3f4f772b5d31c8ae2f5a9add588f30cc954430473eb852f53722440bb,Sep 22 15:27:40 2009 GMT,2009-09-22T15:27:40,UTC,2009-09-22T15:27:40Z
 firstnewssource.com/20110203072529/btools.jar,jar,wayback_capture,,,20110203072529,2011-02-03T07:25:29,UTC,2011-02-03T07:25:29Z
+neighbour-news.com/20110207204827/bwmeter.jar,jar,zip_entry_timestamp,,,2009-07-06T10:14:30,2009-07-06T10:14:30,unspecified,
+neighbour-news.com/20110207204827/bwmeter.jar,jar,wayback_capture,,,20110207204827,2011-02-07T20:48:27,UTC,2011-02-07T20:48:27Z
 www.neighbour-news.com/20110207204827/bwmeter.jar,jar,zip_entry_timestamp,,,2009-07-06T10:14:30,2009-07-06T10:14:30,unspecified,
 www.neighbour-news.com/20110207204827/bwmeter.jar,jar,wayback_capture,,,20110207204827,2011-02-07T20:48:27,UTC,2011-02-07T20:48:27Z
 theentertainbiz.com/20110202141603/entertain.jar,jar,zip_entry_timestamp,,,2009-07-08T10:57:58,2009-07-08T10:57:58,unspecified,
 theentertainbiz.com/20110202141603/entertain.jar,jar,wayback_capture,,,20110202141603,2011-02-02T14:16:03,UTC,2011-02-02T14:16:03Z
 eurosportssummary.com/20110201194913/sports.jar,jar,zip_entry_timestamp,,,2009-07-15T13:13:52,2009-07-15T13:13:52,unspecified,
 eurosportssummary.com/20110201194913/sports.jar,jar,wayback_capture,,,20110201194913,2011-02-01T19:49:13,UTC,2011-02-01T19:49:13Z
+newsandweathersource.com/20110208063333/news.jar,jar,zip_entry_timestamp,,,2009-07-15T15:47:46,2009-07-15T15:47:46,unspecified,
+newsandweathersource.com/20110208063333/news.jar,jar,wayback_capture,,,20110208063333,2011-02-08T06:33:33,UTC,2011-02-08T06:33:33Z
+newsandweathersource.com/20131025142916/news.jar,jar,zip_entry_timestamp,,,2012-08-23T18:10:58,2012-08-23T18:10:58,unspecified,
+newsandweathersource.com/20131025142916/news.jar,jar,zip_entry_timestamp,,,2012-08-23T18:11:00,2012-08-23T18:11:00,unspecified,
+newsandweathersource.com/20131025142916/news.jar,jar,zip_entry_timestamp,,,2012-08-23T18:11:02,2012-08-23T18:11:02,unspecified,
+newsandweathersource.com/20131025142916/news.jar,jar,zip_entry_timestamp,,,2012-08-23T18:11:04,2012-08-23T18:11:04,unspecified,
+newsandweathersource.com/20131025142916/news.jar,jar,wayback_capture,,,20131025142916,2013-10-25T14:29:16,UTC,2013-10-25T14:29:16Z
 www.newsandweathersource.com/20110208063333/news.jar,jar,zip_entry_timestamp,,,2009-07-15T15:47:46,2009-07-15T15:47:46,unspecified,
 www.newsandweathersource.com/20110208063333/news.jar,jar,wayback_capture,,,20110208063333,2011-02-08T06:33:33,UTC,2011-02-08T06:33:33Z
 www.newsandweathersource.com/20131025142916/news.jar,jar,zip_entry_timestamp,,,2012-08-23T18:10:58,2012-08-23T18:10:58,unspecified,
@@ -338,16 +661,33 @@ www.newsandweathersource.com/20131025142916/news.jar,jar,zip_entry_timestamp,,,2
 www.newsandweathersource.com/20131025142916/news.jar,jar,zip_entry_timestamp,,,2012-08-23T18:11:02,2012-08-23T18:11:02,unspecified,
 www.newsandweathersource.com/20131025142916/news.jar,jar,zip_entry_timestamp,,,2012-08-23T18:11:04,2012-08-23T18:11:04,unspecified,
 www.newsandweathersource.com/20131025142916/news.jar,jar,wayback_capture,,,20131025142916,2013-10-25T14:29:16,UTC,2013-10-25T14:29:16Z
+sportingchatter.com/20110210104313/tools.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1247776989048,Thu Jul 16 15:46:20 EDT 2009,2009-07-16T15:46:20,EDT,
+sportingchatter.com/20110210104313/tools.jar,jar,zip_entry_timestamp,,,2009-07-16T16:44:02,2009-07-16T16:44:02,unspecified,
+sportingchatter.com/20110210104313/tools.jar,jar,zip_entry_timestamp,,,2009-07-16T16:44:12,2009-07-16T16:44:12,unspecified,
+sportingchatter.com/20110210104313/tools.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1247776989048,1247776989048,2009-07-16T20:43:09.048,UTC,2009-07-16T20:43:09.048Z
+sportingchatter.com/20110210104313/tools.jar,jar,certificate_notBefore,META-INF/GOAL.DSA,cde28307f7606ce7b72d0b4bb6012bdb43933fb6e18ca00f99672e883c801a58,Jul 16 20:44:11 2009 GMT,2009-07-16T20:44:11,UTC,2009-07-16T20:44:11Z
+sportingchatter.com/20110210104313/tools.jar,jar,certificate_notAfter,META-INF/GOAL.DSA,cde28307f7606ce7b72d0b4bb6012bdb43933fb6e18ca00f99672e883c801a58,Oct 14 20:44:11 2009 GMT,2009-10-14T20:44:11,UTC,2009-10-14T20:44:11Z
+sportingchatter.com/20110210104313/tools.jar,jar,wayback_capture,,,20110210104313,2011-02-10T10:43:13,UTC,2011-02-10T10:43:13Z
 esmundonoticias.com/20110201124235/anuncios.jar,jar,zip_entry_timestamp,,,2009-07-20T09:39:48,2009-07-20T09:39:48,unspecified,
 esmundonoticias.com/20110201124235/anuncios.jar,jar,zip_entry_timestamp,,,2009-07-20T09:39:50,2009-07-20T09:39:50,unspecified,
 esmundonoticias.com/20110201124235/anuncios.jar,jar,zip_entry_timestamp,,,2009-07-20T09:39:58,2009-07-20T09:39:58,unspecified,
 esmundonoticias.com/20110201124235/anuncios.jar,jar,certificate_notBefore,META-INF/PRENSA.DSA,f60421d45b4f26c7150e7a33da563826794d530e0747ecf9ff4f0ed3754b8f14,Jul 20 13:39:59 2009 GMT,2009-07-20T13:39:59,UTC,2009-07-20T13:39:59Z
 esmundonoticias.com/20110201124235/anuncios.jar,jar,certificate_notAfter,META-INF/PRENSA.DSA,f60421d45b4f26c7150e7a33da563826794d530e0747ecf9ff4f0ed3754b8f14,Oct 18 13:39:59 2009 GMT,2009-10-18T13:39:59,UTC,2009-10-18T13:39:59Z
 esmundonoticias.com/20110201124235/anuncios.jar,jar,wayback_capture,,,20110201124235,2011-02-01T12:42:35,UTC,2011-02-01T12:42:35Z
+adventure-concierge.net/20101229104011/bandwidth.jar,jar,zip_entry_timestamp,,,2009-07-23T11:04:30,2009-07-23T11:04:30,unspecified,
+adventure-concierge.net/20101229104011/bandwidth.jar,jar,zip_entry_timestamp,,,2009-07-23T11:04:32,2009-07-23T11:04:32,unspecified,
+adventure-concierge.net/20101229104011/bandwidth.jar,jar,wayback_capture,,,20101229104011,2010-12-29T10:40:11,UTC,2010-12-29T10:40:11Z
+sportseurostyle.com/20110210121404/sports.jar,jar,zip_entry_timestamp,,,2009-07-28T11:43:44,2009-07-28T11:43:44,unspecified,
+sportseurostyle.com/20110210121404/sports.jar,jar,zip_entry_timestamp,,,2009-07-28T11:43:46,2009-07-28T11:43:46,unspecified,
+sportseurostyle.com/20110210121404/sports.jar,jar,wayback_capture,,,20110210121404,2011-02-10T12:14:04,UTC,2011-02-10T12:14:04Z
 bcenews.com/20110202210331/plan.jar,jar,zip_entry_timestamp,,,2009-08-18T15:49:42,2009-08-18T15:49:42,unspecified,
 bcenews.com/20110202210331/plan.jar,jar,wayback_capture,,,20110202210331,2011-02-02T21:03:31,UTC,2011-02-02T21:03:31Z
 comunidaddenoticias.com/20110207183421/quito.jar,jar,zip_entry_timestamp,,,2009-08-20T13:27:50,2009-08-20T13:27:50,unspecified,
 comunidaddenoticias.com/20110207183421/quito.jar,jar,wayback_capture,,,20110207183421,2011-02-07T18:34:21,UTC,2011-02-07T18:34:21Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/auto-focusstudios.com/auto-focusstudios.com/20110128204857/tone.jar,jar,zip_entry_timestamp,,,2009-08-28T16:30:04,2009-08-28T16:30:04,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/auto-focusstudios.com/auto-focusstudios.com/20110128204857/tone.jar,jar,wayback_capture,,,20110128204857,2011-01-28T20:48:57,UTC,2011-01-28T20:48:57Z
+auto-focusstudios.com/20110128204857/tone.jar,jar,zip_entry_timestamp,,,2009-08-28T16:30:04,2009-08-28T16:30:04,unspecified,
+auto-focusstudios.com/20110128204857/tone.jar,jar,wayback_capture,,,20110128204857,2011-01-28T20:48:57,UTC,2011-01-28T20:48:57Z
 weblognewsinfo.com/20110207145431/global.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1251898298565,Tue Sep 01 15:23:23 EDT 2009,2009-09-01T15:23:23,EDT,
 weblognewsinfo.com/20110207145431/global.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1256920313046,Wed Sep 02 09:31:29 EDT 2009,2009-09-02T09:31:29,EDT,
 weblognewsinfo.com/20110207145431/global.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1251898298565,1251898298565,2009-09-02T13:31:38.565,UTC,2009-09-02T13:31:38.565Z
@@ -358,6 +698,13 @@ mynewscheck.com/20110208211158/world.jar,jar,zip_entry_timestamp,,,2009-09-04T14
 mynewscheck.com/20110208211158/world.jar,jar,wayback_capture,,,20110208211158,2011-02-08T21:11:58,UTC,2011-02-08T21:11:58Z
 profile-news.com/20110128181907/speedtest.jar,jar,zip_entry_timestamp,,,2009-09-04T16:15:36,2009-09-04T16:15:36,unspecified,
 profile-news.com/20110128181907/speedtest.jar,jar,wayback_capture,,,20110128181907,2011-01-28T18:19:07,UTC,2011-01-28T18:19:07Z
+touringbosnia.com/20110207213544/neum.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1253034622720,Tue Sep 15 12:37:51 EDT 2009,2009-09-15T12:37:51,EDT,
+touringbosnia.com/20110207213544/neum.jar,jar,zip_entry_timestamp,,,2009-09-15T13:11:18,2009-09-15T13:11:18,unspecified,
+touringbosnia.com/20110207213544/neum.jar,jar,zip_entry_timestamp,,,2009-09-15T13:11:26,2009-09-15T13:11:26,unspecified,
+touringbosnia.com/20110207213544/neum.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1253034622720,1253034622720,2009-09-15T17:10:22.720,UTC,2009-09-15T17:10:22.720Z
+touringbosnia.com/20110207213544/neum.jar,jar,certificate_notBefore,META-INF/HOTELS.DSA,a5d4543f6281f3cc20416084b20a0e7159c0482496f7fa0760f549beaffa2cd9,Sep 15 17:11:26 2009 GMT,2009-09-15T17:11:26,UTC,2009-09-15T17:11:26Z
+touringbosnia.com/20110207213544/neum.jar,jar,certificate_notAfter,META-INF/HOTELS.DSA,a5d4543f6281f3cc20416084b20a0e7159c0482496f7fa0760f549beaffa2cd9,Dec 14 17:11:26 2009 GMT,2009-12-14T17:11:26,UTC,2009-12-14T17:11:26Z
+touringbosnia.com/20110207213544/neum.jar,jar,wayback_capture,,,20110207213544,2011-02-07T21:35:44,UTC,2011-02-07T21:35:44Z
 lasthournews.com/20100513182724/recent.jar,jar,zip_entry_timestamp,,,2009-09-15T15:45:54,2009-09-15T15:45:54,unspecified,
 lasthournews.com/20100513182724/recent.jar,jar,wayback_capture,,,20100513182724,2010-05-13T18:27:24,UTC,2010-05-13T18:27:24Z
 thenewsofpakistan.com/20110202221353/television.jar,jar,zip_entry_timestamp,,,2009-09-17T17:54:36,2009-09-17T17:54:36,unspecified,
@@ -366,7 +713,11 @@ thenewsofpakistan.com/20110202221353/television.jar,jar,zip_entry_timestamp,,,20
 thenewsofpakistan.com/20110202221353/television.jar,jar,certificate_notBefore,META-INF/BRIEFING.DSA,19b0200af77074eaf9beaf69470379238fdd3b46352c83e18b95ead9b5cfc955,Sep 17 21:54:44 2009 GMT,2009-09-17T21:54:44,UTC,2009-09-17T21:54:44Z
 thenewsofpakistan.com/20110202221353/television.jar,jar,certificate_notAfter,META-INF/BRIEFING.DSA,19b0200af77074eaf9beaf69470379238fdd3b46352c83e18b95ead9b5cfc955,Dec 16 21:54:44 2009 GMT,2009-12-16T21:54:44,UTC,2009-12-16T21:54:44Z
 thenewsofpakistan.com/20110202221353/television.jar,jar,wayback_capture,,,20110202221353,2011-02-02T22:13:53,UTC,2011-02-02T22:13:53Z
-thenewsofpakistan.com/20131206194122/television.jar,non-archive,wayback_capture,,,20131206194122,2013-12-06T19:41:22,UTC,2013-12-06T19:41:22Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/soccerguidesite.com/soccerguidesite.com/20110207103045/tools.jar,jar,zip_entry_timestamp,,,2009-09-18T11:22:54,2009-09-18T11:22:54,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/soccerguidesite.com/soccerguidesite.com/20110207103045/tools.jar,jar,zip_entry_timestamp,,,2009-09-18T11:23:02,2009-09-18T11:23:02,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/soccerguidesite.com/soccerguidesite.com/20110207103045/tools.jar,jar,certificate_notBefore,META-INF/SGINFO.DSA,4c13446ff5a5534d50997fd87da74dc9bfc9ade45c5f2617c50229ac9dadf499,Sep 18 15:23:03 2009 GMT,2009-09-18T15:23:03,UTC,2009-09-18T15:23:03Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/soccerguidesite.com/soccerguidesite.com/20110207103045/tools.jar,jar,certificate_notAfter,META-INF/SGINFO.DSA,4c13446ff5a5534d50997fd87da74dc9bfc9ade45c5f2617c50229ac9dadf499,Dec 17 15:23:03 2009 GMT,2009-12-17T15:23:03,UTC,2009-12-17T15:23:03Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/soccerguidesite.com/soccerguidesite.com/20110207103045/tools.jar,jar,wayback_capture,,,20110207103045,2011-02-07T10:30:45,UTC,2011-02-07T10:30:45Z
 soccerguidesite.com/20110207103045/tools.jar,jar,zip_entry_timestamp,,,2009-09-18T11:22:54,2009-09-18T11:22:54,unspecified,
 soccerguidesite.com/20110207103045/tools.jar,jar,zip_entry_timestamp,,,2009-09-18T11:23:02,2009-09-18T11:23:02,unspecified,
 soccerguidesite.com/20110207103045/tools.jar,jar,certificate_notBefore,META-INF/SGINFO.DSA,4c13446ff5a5534d50997fd87da74dc9bfc9ade45c5f2617c50229ac9dadf499,Sep 18 15:23:03 2009 GMT,2009-09-18T15:23:03,UTC,2009-09-18T15:23:03Z
@@ -375,9 +726,13 @@ soccerguidesite.com/20110207103045/tools.jar,jar,wayback_capture,,,2011020710304
 casanewsnow.com/20110201184918/casanews.jar,jar,zip_entry_timestamp,,,2009-09-21T17:37:40,2009-09-21T17:37:40,unspecified,
 casanewsnow.com/20110201184918/casanews.jar,jar,wayback_capture,,,20110201184918,2011-02-01T18:49:18,UTC,2011-02-01T18:49:18Z
 localtoglobalnews.com/20100514160102/news.jar,jar,zip_entry_timestamp,,,2009-09-22T10:07:56,2009-09-22T10:07:56,unspecified,
+localtoglobalnews.com/20110203005520/news.jar,jar,zip_entry_timestamp,,,2009-09-22T10:07:56,2009-09-22T10:07:56,unspecified,
 localtoglobalnews.com/20100514160102/news.jar,jar,zip_entry_timestamp,,,2009-09-22T10:07:58,2009-09-22T10:07:58,unspecified,
+localtoglobalnews.com/20110203005520/news.jar,jar,zip_entry_timestamp,,,2009-09-22T10:07:58,2009-09-22T10:07:58,unspecified,
 localtoglobalnews.com/20100514160102/news.jar,jar,zip_entry_timestamp,,,2009-09-22T10:08:00,2009-09-22T10:08:00,unspecified,
+localtoglobalnews.com/20110203005520/news.jar,jar,zip_entry_timestamp,,,2009-09-22T10:08:00,2009-09-22T10:08:00,unspecified,
 localtoglobalnews.com/20100514160102/news.jar,jar,wayback_capture,,,20100514160102,2010-05-14T16:01:02,UTC,2010-05-14T16:01:02Z
+localtoglobalnews.com/20110203005520/news.jar,jar,wayback_capture,,,20110203005520,2011-02-03T00:55:20,UTC,2011-02-03T00:55:20Z
 shadesofnews.com/20110201184827/sports.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1253650542232,Tue Sep 22 16:12:25 EDT 2009,2009-09-22T16:12:25,EDT,
 shadesofnews.com/20110201184827/sports.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1253650542232,1253650542232,2009-09-22T20:15:42.232,UTC,2009-09-22T20:15:42.232Z
 shadesofnews.com/20110201184827/sports.jar,jar,zip_entry_timestamp,,,2009-09-23T10:29:06,2009-09-23T10:29:06,unspecified,
@@ -386,12 +741,17 @@ shadesofnews.com/20110201184827/sports.jar,jar,zip_entry_timestamp,,,2009-09-23T
 shadesofnews.com/20110201184827/sports.jar,jar,certificate_notBefore,META-INF/WEATHER.DSA,6d68663413bbaa7251627d5401b9dffdc571611eaf291543df5cce9880fe3788,Sep 23 14:29:18 2009 GMT,2009-09-23T14:29:18,UTC,2009-09-23T14:29:18Z
 shadesofnews.com/20110201184827/sports.jar,jar,certificate_notAfter,META-INF/WEATHER.DSA,6d68663413bbaa7251627d5401b9dffdc571611eaf291543df5cce9880fe3788,Dec 22 14:29:18 2009 GMT,2009-12-22T14:29:18,UTC,2009-12-22T14:29:18Z
 shadesofnews.com/20110201184827/sports.jar,jar,wayback_capture,,,20110201184827,2011-02-01T18:48:27,UTC,2011-02-01T18:48:27Z
-shadesofnews.com/20131229092754/sptgms213.jar,non-archive,wayback_capture,,,20131229092754,2013-12-29T09:27:54,UTC,2013-12-29T09:27:54Z
+easytraveleurope.com/20110207173731/TravelApp.jar,jar,zip_entry_timestamp,,,2009-09-30T16:09:56,2009-09-30T16:09:56,unspecified,
+easytraveleurope.com/20110207173731/TravelApp.jar,jar,wayback_capture,,,20110207173731,2011-02-07T17:37:31,UTC,2011-02-07T17:37:31Z
 www.easytraveleurope.com/20110207173731/TravelApp.jar,jar,zip_entry_timestamp,,,2009-09-30T16:09:56,2009-09-30T16:09:56,unspecified,
 www.easytraveleurope.com/20110207173731/TravelApp.jar,jar,wayback_capture,,,20110207173731,2011-02-07T17:37:31,UTC,2011-02-07T17:37:31Z
 newsincirculation.com/20110208064944/affairs.jar,jar,zip_entry_timestamp,,,2009-10-05T16:09:04,2009-10-05T16:09:04,unspecified,
 newsincirculation.com/20110208064944/affairs.jar,jar,zip_entry_timestamp,,,2009-10-05T16:09:06,2009-10-05T16:09:06,unspecified,
 newsincirculation.com/20110208064944/affairs.jar,jar,wayback_capture,,,20110208064944,2011-02-08T06:49:44,UTC,2011-02-08T06:49:44Z
+sightseeingnews.com/20110202094530/testbandwidth.jar,jar,zip_entry_timestamp,,,2009-10-06T15:41:44,2009-10-06T15:41:44,unspecified,
+sightseeingnews.com/20131029165533/testbandwidth.jar,jar,zip_entry_timestamp,,,2009-10-06T15:41:44,2009-10-06T15:41:44,unspecified,
+sightseeingnews.com/20110202094530/testbandwidth.jar,jar,wayback_capture,,,20110202094530,2011-02-02T09:45:30,UTC,2011-02-02T09:45:30Z
+sightseeingnews.com/20131029165533/testbandwidth.jar,jar,wayback_capture,,,20131029165533,2013-10-29T16:55:33,UTC,2013-10-29T16:55:33Z
 www.sightseeingnews.com/20110202094530/testbandwidth.jar,jar,zip_entry_timestamp,,,2009-10-06T15:41:44,2009-10-06T15:41:44,unspecified,
 www.sightseeingnews.com/20110202094530/testbandwidth.jar,jar,wayback_capture,,,20110202094530,2011-02-02T09:45:30,UTC,2011-02-02T09:45:30Z
 sportsreelhighlights.com/20110210141405/fanmeter.jar,jar,zip_entry_timestamp,,,2009-10-07T15:08:38,2009-10-07T15:08:38,unspecified,
@@ -406,8 +766,12 @@ newsresolution.net/20101229194102/bulletin.jar,jar,zip_entry_timestamp,,,2009-10
 newsresolution.net/20101229194102/bulletin.jar,jar,wayback_capture,,,20101229194102,2010-12-29T19:41:02,UTC,2010-12-29T19:41:02Z
 webworldsports.com/20110207164115/espeed.jar,jar,zip_entry_timestamp,,,2009-10-23T17:21:26,2009-10-23T17:21:26,unspecified,
 webworldsports.com/20110207164115/espeed.jar,jar,wayback_capture,,,20110207164115,2011-02-07T16:41:15,UTC,2011-02-07T16:41:15Z
+www.cricket-cafe.com/20110129041722/news.jar,jar,zip_entry_timestamp,,,2009-10-26T17:25:48,2009-10-26T17:25:48,unspecified,
+www.cricket-cafe.com/20110129041722/news.jar,jar,wayback_capture,,,20110129041722,2011-01-29T04:17:22,UTC,2011-01-29T04:17:22Z
 fly-bybirdies.com/20110207201833/bwMeter.jar,jar,zip_entry_timestamp,,,2009-11-04T16:26:30,2009-11-04T16:26:30,unspecified,
+fly-bybirdies.com/20130905185957/bwMeter.jar,jar,zip_entry_timestamp,,,2009-11-04T16:26:30,2009-11-04T16:26:30,unspecified,
 fly-bybirdies.com/20110207201833/bwMeter.jar,jar,wayback_capture,,,20110207201833,2011-02-07T20:18:33,UTC,2011-02-07T20:18:33Z
+fly-bybirdies.com/20130905185957/bwMeter.jar,jar,wayback_capture,,,20130905185957,2013-09-05T18:59:57,UTC,2013-09-05T18:59:57Z
 news-and-sports.com/20110208063259/science.jar,jar,zip_entry_timestamp,,,2009-11-12T10:22:30,2009-11-12T10:22:30,unspecified,
 news-and-sports.com/20110208063259/science.jar,jar,zip_entry_timestamp,,,2009-11-12T10:22:32,2009-11-12T10:22:32,unspecified,
 news-and-sports.com/20110208063259/science.jar,jar,wayback_capture,,,20110208063259,2011-02-08T06:32:59,UTC,2011-02-08T06:32:59Z
@@ -425,11 +789,21 @@ infosharenews.com/20110201161313/livenews.jar,jar,zip_entry_timestamp,,,2009-11-
 infosharenews.com/20110201161313/livenews.jar,jar,wayback_capture,,,20110201161313,2011-02-01T16:13:13,UTC,2011-02-01T16:13:13Z
 elcorreodenoticias.com/20110128085530/notices.jar,jar,zip_entry_timestamp,,,2009-12-01T12:14:22,2009-12-01T12:14:22,unspecified,
 elcorreodenoticias.com/20110128085530/notices.jar,jar,wayback_capture,,,20110128085530,2011-01-28T08:55:30,UTC,2011-01-28T08:55:30Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/theblueskyforecast.com/theblueskyforecast.com/20110202110124/wind.jar,jar,zip_entry_timestamp,,,2009-12-01T18:14:00,2009-12-01T18:14:00,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/theblueskyforecast.com/theblueskyforecast.com/20110202110124/wind.jar,jar,wayback_capture,,,20110202110124,2011-02-02T11:01:24,UTC,2011-02-02T11:01:24Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/theblueskyforecast.com/theblueskyforecast.com/20131210042011/wind.jar,non-archive,wayback_capture,,,20131210042011,2013-12-10T04:20:11,UTC,2013-12-10T04:20:11Z
+theblueskyforecast.com/20110202110124/wind.jar,jar,zip_entry_timestamp,,,2009-12-01T18:14:00,2009-12-01T18:14:00,unspecified,
+theblueskyforecast.com/20110202110124/wind.jar,jar,wayback_capture,,,20110202110124,2011-02-02T11:01:24,UTC,2011-02-02T11:01:24Z
 kickitnews.com/20100512232633/team.jar,jar,zip_entry_timestamp,,,2009-12-07T14:37:52,2009-12-07T14:37:52,unspecified,
+kickitnews.com/20110208145345/team.jar,jar,zip_entry_timestamp,,,2009-12-07T14:37:52,2009-12-07T14:37:52,unspecified,
 kickitnews.com/20100512232633/team.jar,jar,zip_entry_timestamp,,,2009-12-07T14:37:58,2009-12-07T14:37:58,unspecified,
+kickitnews.com/20110208145345/team.jar,jar,zip_entry_timestamp,,,2009-12-07T14:37:58,2009-12-07T14:37:58,unspecified,
 kickitnews.com/20100512232633/team.jar,jar,certificate_notBefore,META-INF/GOAL.DSA,3cbb2dbed3e56361daaa091e6ad84ea6117ab2659d0e7ede2cf95f06a3c4702a,Dec  7 19:37:59 2009 GMT,2009-12-07T19:37:59,UTC,2009-12-07T19:37:59Z
+kickitnews.com/20110208145345/team.jar,jar,certificate_notBefore,META-INF/GOAL.DSA,3cbb2dbed3e56361daaa091e6ad84ea6117ab2659d0e7ede2cf95f06a3c4702a,Dec  7 19:37:59 2009 GMT,2009-12-07T19:37:59,UTC,2009-12-07T19:37:59Z
 kickitnews.com/20100512232633/team.jar,jar,certificate_notAfter,META-INF/GOAL.DSA,3cbb2dbed3e56361daaa091e6ad84ea6117ab2659d0e7ede2cf95f06a3c4702a,Mar  7 19:37:59 2010 GMT,2010-03-07T19:37:59,UTC,2010-03-07T19:37:59Z
+kickitnews.com/20110208145345/team.jar,jar,certificate_notAfter,META-INF/GOAL.DSA,3cbb2dbed3e56361daaa091e6ad84ea6117ab2659d0e7ede2cf95f06a3c4702a,Mar  7 19:37:59 2010 GMT,2010-03-07T19:37:59,UTC,2010-03-07T19:37:59Z
 kickitnews.com/20100512232633/team.jar,jar,wayback_capture,,,20100512232633,2010-05-12T23:26:33,UTC,2010-05-12T23:26:33Z
+kickitnews.com/20110208145345/team.jar,jar,wayback_capture,,,20110208145345,2011-02-08T14:53:45,UTC,2011-02-08T14:53:45Z
 raulsonsglobalnews.com/20110202135451/Current.jar,jar,zip_entry_timestamp,,,2009-12-07T18:03:50,2009-12-07T18:03:50,unspecified,
 raulsonsglobalnews.com/20110202135451/Current.jar,jar,wayback_capture,,,20110202135451,2011-02-02T13:54:51,UTC,2011-02-02T13:54:51Z
 ride-captain.com/20110208140405/model.jar,jar,zip_entry_timestamp,,,2009-12-08T15:36:12,2009-12-08T15:36:12,unspecified,
@@ -440,10 +814,23 @@ fitness-dawg.com/20110207104457/Routines.jar,jar,zip_entry_timestamp,,,2009-12-0
 fitness-dawg.com/20110207104457/Routines.jar,jar,wayback_capture,,,20110207104457,2011-02-07T10:44:57,UTC,2011-02-07T10:44:57Z
 nejadnews.com/20110207210107/bwmeasure.jar,jar,zip_entry_timestamp,,,2009-12-11T16:20:40,2009-12-11T16:20:40,unspecified,
 nejadnews.com/20110207210107/bwmeasure.jar,jar,wayback_capture,,,20110207210107,2011-02-07T21:01:07,UTC,2011-02-07T21:01:07Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/exer-fitness.com/exer-fitness.com/20110202021329/workout.jar,jar,zip_entry_timestamp,,,2009-12-14T10:54:22,2009-12-14T10:54:22,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/exer-fitness.com/exer-fitness.com/20110202021329/workout.jar,jar,zip_entry_timestamp,,,2009-12-14T10:54:24,2009-12-14T10:54:24,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/exer-fitness.com/exer-fitness.com/20110202021329/workout.jar,jar,wayback_capture,,,20110202021329,2011-02-02T02:13:29,UTC,2011-02-02T02:13:29Z
+exer-fitness.com/20110202021329/workout.jar,jar,zip_entry_timestamp,,,2009-12-14T10:54:22,2009-12-14T10:54:22,unspecified,
+exer-fitness.com/20110202021329/workout.jar,jar,zip_entry_timestamp,,,2009-12-14T10:54:24,2009-12-14T10:54:24,unspecified,
+exer-fitness.com/20110202021329/workout.jar,jar,wayback_capture,,,20110202021329,2011-02-02T02:13:29,UTC,2011-02-02T02:13:29Z
 soldiersofsouthasia.com/20110207203807/war.jar,jar,zip_entry_timestamp,,,2009-12-15T15:26:34,2009-12-15T15:26:34,unspecified,
 soldiersofsouthasia.com/20110207203807/war.jar,jar,wayback_capture,,,20110207203807,2011-02-07T20:38:07,UTC,2011-02-07T20:38:07Z
+onlineupdatednews.com/20110202014617/soccer.jar,jar,zip_entry_timestamp,,,2009-12-22T14:54:48,2009-12-22T14:54:48,unspecified,
+onlineupdatednews.com/20110202014617/soccer.jar,jar,zip_entry_timestamp,,,2009-12-22T14:54:50,2009-12-22T14:54:50,unspecified,
+onlineupdatednews.com/20110202014617/soccer.jar,jar,wayback_capture,,,20110202014617,2011-02-02T01:46:17,UTC,2011-02-02T01:46:17Z
 circulatingnews.net/20101222125858/weather.jar,jar,zip_entry_timestamp,,,2009-12-23T07:35:08,2009-12-23T07:35:08,unspecified,
+circulatingnews.net/20101225071750/weather.jar,jar,zip_entry_timestamp,,,2009-12-23T07:35:08,2009-12-23T07:35:08,unspecified,
+circulatingnews.net/20110108103025/weather.jar,jar,zip_entry_timestamp,,,2009-12-23T07:35:08,2009-12-23T07:35:08,unspecified,
 circulatingnews.net/20101222125858/weather.jar,jar,wayback_capture,,,20101222125858,2010-12-22T12:58:58,UTC,2010-12-22T12:58:58Z
+circulatingnews.net/20101225071750/weather.jar,jar,wayback_capture,,,20101225071750,2010-12-25T07:17:50,UTC,2010-12-25T07:17:50Z
+circulatingnews.net/20110108103025/weather.jar,jar,wayback_capture,,,20110108103025,2011-01-08T10:30:25,UTC,2011-01-08T10:30:25Z
 cellar-notes.com/20110202111120/winecaddy.jar,jar,zip_entry_timestamp,,,2009-12-23T15:23:24,2009-12-23T15:23:24,unspecified,
 cellar-notes.com/20110202111120/winecaddy.jar,jar,zip_entry_timestamp,,,2009-12-23T15:23:26,2009-12-23T15:23:26,unspecified,
 cellar-notes.com/20110202111120/winecaddy.jar,jar,wayback_capture,,,20110202111120,2011-02-02T11:11:20,UTC,2011-02-02T11:11:20Z
@@ -451,13 +838,24 @@ the-news-scene.com/20110202221510/world.jar,jar,zip_entry_timestamp,,,2009-12-23
 the-news-scene.com/20110202221510/world.jar,jar,zip_entry_timestamp,,,2009-12-23T18:01:04,2009-12-23T18:01:04,unspecified,
 the-news-scene.com/20110202221510/world.jar,jar,wayback_capture,,,20110202221510,2011-02-02T22:15:10,UTC,2011-02-02T22:15:10Z
 newspoliticssource.com/20110208070613/stories.jar,jar,zip_entry_timestamp,,,2009-12-28T15:52:02,2009-12-28T15:52:02,unspecified,
+newspoliticssource.com/20131024054739/stories.jar,jar,zip_entry_timestamp,,,2009-12-28T15:52:02,2009-12-28T15:52:02,unspecified,
 newspoliticssource.com/20110208070613/stories.jar,jar,wayback_capture,,,20110208070613,2011-02-08T07:06:13,UTC,2011-02-08T07:06:13Z
+newspoliticssource.com/20131024054739/stories.jar,jar,wayback_capture,,,20131024054739,2013-10-24T05:47:39,UTC,2013-10-24T05:47:39Z
 mardelsurnoticias.com/20100515194953/imgrotate.jar,jar,config_date_comment,a/a/b/applet.configs,,Tue Dec 29 13:30:58 EST 2009,2009-12-29T13:30:58,EST,
+mardelsurnoticias.com/20110207223406/imgrotate.jar,jar,config_date_comment,a/a/b/applet.configs,,Tue Dec 29 13:30:58 EST 2009,2009-12-29T13:30:58,EST,
 mardelsurnoticias.com/20100515194953/imgrotate.jar,jar,zip_entry_timestamp,,,2009-12-29T13:45:14,2009-12-29T13:45:14,unspecified,
+mardelsurnoticias.com/20110207223406/imgrotate.jar,jar,zip_entry_timestamp,,,2009-12-29T13:45:14,2009-12-29T13:45:14,unspecified,
 mardelsurnoticias.com/20100515194953/imgrotate.jar,jar,wayback_capture,,,20100515194953,2010-05-15T19:49:53,UTC,2010-05-15T19:49:53Z
+mardelsurnoticias.com/20110207223406/imgrotate.jar,jar,wayback_capture,,,20110207223406,2011-02-07T22:34:06,UTC,2011-02-07T22:34:06Z
 info-ology.net/20101225180654/dynamic.jar,jar,config_date_comment,c/a/a/applet.configs,,Wed Dec 30 08:59:05 EST 2009,2009-12-30T08:59:05,EST,
+info-ology.net/20110108222137/dynamic.jar,jar,config_date_comment,c/a/a/applet.configs,,Wed Dec 30 08:59:05 EST 2009,2009-12-30T08:59:05,EST,
+info-ology.net/20131005044333/dynamic.jar,jar,config_date_comment,c/a/a/applet.configs,,Wed Dec 30 08:59:05 EST 2009,2009-12-30T08:59:05,EST,
 info-ology.net/20101225180654/dynamic.jar,jar,zip_entry_timestamp,,,2009-12-30T09:03:08,2009-12-30T09:03:08,unspecified,
+info-ology.net/20110108222137/dynamic.jar,jar,zip_entry_timestamp,,,2009-12-30T09:03:08,2009-12-30T09:03:08,unspecified,
+info-ology.net/20131005044333/dynamic.jar,jar,zip_entry_timestamp,,,2009-12-30T09:03:08,2009-12-30T09:03:08,unspecified,
 info-ology.net/20101225180654/dynamic.jar,jar,wayback_capture,,,20101225180654,2010-12-25T18:06:54,UTC,2010-12-25T18:06:54Z
+info-ology.net/20110108222137/dynamic.jar,jar,wayback_capture,,,20110108222137,2011-01-08T22:21:37,UTC,2011-01-08T22:21:37Z
+info-ology.net/20131005044333/dynamic.jar,jar,wayback_capture,,,20131005044333,2013-10-05T04:43:33,UTC,2013-10-05T04:43:33Z
 aryannews.net/20101229122727/headlines.jar,jar,zip_entry_timestamp,,,2009-12-30T20:07:44,2009-12-30T20:07:44,unspecified,
 aryannews.net/20101229122727/headlines.jar,jar,wayback_capture,,,20101229122727,2010-12-29T12:27:27,UTC,2010-12-29T12:27:27Z
 sixty2media.com/20110202142719/media.jar,jar,zip_entry_timestamp,,,2010-01-04T09:46:16,2010-01-04T09:46:16,unspecified,
@@ -473,14 +871,21 @@ shoppingadventure.net/20101230020912/shopping.jar,jar,wayback_capture,,,20101230
 ashoka-gemstones.com/20110128094545/gemstones.jar,jar,config_date_comment,c/a/a/applet.configs,,Thu Jan 07 10:41:41 AMT 2010,2010-01-07T10:41:41,AMT,
 ashoka-gemstones.com/20110128094545/gemstones.jar,jar,zip_entry_timestamp,,,2010-01-07T10:43:24,2010-01-07T10:43:24,unspecified,
 ashoka-gemstones.com/20110128094545/gemstones.jar,jar,wayback_capture,,,20110128094545,2011-01-28T09:45:45,UTC,2011-01-28T09:45:45Z
+militaryhistoryhq.com/20110201174605/history.jar,jar,zip_entry_timestamp,,,2010-01-07T18:06:52,2010-01-07T18:06:52,unspecified,
+militaryhistoryhq.com/20110201174605/history.jar,jar,wayback_capture,,,20110201174605,2011-02-01T17:46:05,UTC,2011-02-01T17:46:05Z
 nouvellesetdesrapports.com/20110128173448/nouvelles.jar,jar,zip_entry_timestamp,,,2010-01-08T07:43:58,2010-01-08T07:43:58,unspecified,
 nouvellesetdesrapports.com/20110128173448/nouvelles.jar,jar,zip_entry_timestamp,,,2010-01-08T07:44:00,2010-01-08T07:44:00,unspecified,
 nouvellesetdesrapports.com/20110128173448/nouvelles.jar,jar,wayback_capture,,,20110128173448,2011-01-28T17:34:48,UTC,2011-01-28T17:34:48Z
 lanoticiasdehoyelinforme.com/20100513163055/mynews.jar,jar,zip_entry_timestamp,,,2010-01-08T11:27:38,2010-01-08T11:27:38,unspecified,
+lanoticiasdehoyelinforme.com/20110201144756/mynews.jar,jar,zip_entry_timestamp,,,2010-01-08T11:27:38,2010-01-08T11:27:38,unspecified,
 lanoticiasdehoyelinforme.com/20100513163055/mynews.jar,jar,zip_entry_timestamp,,,2010-01-08T11:27:40,2010-01-08T11:27:40,unspecified,
+lanoticiasdehoyelinforme.com/20110201144756/mynews.jar,jar,zip_entry_timestamp,,,2010-01-08T11:27:40,2010-01-08T11:27:40,unspecified,
 lanoticiasdehoyelinforme.com/20100513163055/mynews.jar,jar,zip_entry_timestamp,,,2010-01-08T11:27:42,2010-01-08T11:27:42,unspecified,
+lanoticiasdehoyelinforme.com/20110201144756/mynews.jar,jar,zip_entry_timestamp,,,2010-01-08T11:27:42,2010-01-08T11:27:42,unspecified,
 lanoticiasdehoyelinforme.com/20100513163055/mynews.jar,jar,zip_entry_timestamp,,,2010-01-08T11:27:44,2010-01-08T11:27:44,unspecified,
+lanoticiasdehoyelinforme.com/20110201144756/mynews.jar,jar,zip_entry_timestamp,,,2010-01-08T11:27:44,2010-01-08T11:27:44,unspecified,
 lanoticiasdehoyelinforme.com/20100513163055/mynews.jar,jar,wayback_capture,,,20100513163055,2010-05-13T16:30:55,UTC,2010-05-13T16:30:55Z
+lanoticiasdehoyelinforme.com/20110201144756/mynews.jar,jar,wayback_capture,,,20110201144756,2011-02-01T14:47:56,UTC,2011-02-01T14:47:56Z
 westingtonpassnews.com/20110207225119/meter.jar,jar,zip_entry_timestamp,,,2010-01-12T16:49:12,2010-01-12T16:49:12,unspecified,
 westingtonpassnews.com/20110207225119/meter.jar,jar,wayback_capture,,,20110207225119,2011-02-07T22:51:19,UTC,2011-02-07T22:51:19Z
 entertaining-ly.com/20110128211117/bmeter.jar,jar,zip_entry_timestamp,,,2010-01-14T20:08:56,2010-01-14T20:08:56,unspecified,
@@ -490,7 +895,9 @@ boxingstop.net/20101229154458/championship.jar,jar,wayback_capture,,,20101229154
 noticiasporjanua.com/20110128170510/noticias.jar,jar,zip_entry_timestamp,,,2010-01-25T13:14:54,2010-01-25T13:14:54,unspecified,
 noticiasporjanua.com/20110128170510/noticias.jar,jar,wayback_capture,,,20110128170510,2011-01-28T17:05:10,UTC,2011-01-28T17:05:10Z
 lesummumdelafinance.com/20100514033238/finance.jar,jar,zip_entry_timestamp,,,2010-01-25T16:23:16,2010-01-25T16:23:16,unspecified,
+lesummumdelafinance.com/20110202095138/finance.jar,jar,zip_entry_timestamp,,,2010-01-25T16:23:16,2010-01-25T16:23:16,unspecified,
 lesummumdelafinance.com/20100514033238/finance.jar,jar,wayback_capture,,,20100514033238,2010-05-14T03:32:38,UTC,2010-05-14T03:32:38Z
+lesummumdelafinance.com/20110202095138/finance.jar,jar,wayback_capture,,,20110202095138,2011-02-02T09:51:38,UTC,2011-02-02T09:51:38Z
 paddlescoop.com/20110203030313/scoopmeter.jar,jar,zip_entry_timestamp,,,2010-01-26T15:39:54,2010-01-26T15:39:54,unspecified,
 paddlescoop.com/20110203030313/scoopmeter.jar,jar,wayback_capture,,,20110203030313,2011-02-03T03:03:13,UTC,2011-02-03T03:03:13Z
 fightwithoutrules.com/20110203021403/boxing.jar,jar,zip_entry_timestamp,,,2010-01-27T09:58:32,2010-01-27T09:58:32,unspecified,
@@ -511,22 +918,53 @@ differentviewtoday.com/20110202185659/bwm.jar,jar,wayback_capture,,,201102021856
 newsupdatesite.com/20110208072027/update.jar,jar,config_date_comment,a/a/a/applet.configs,,Fri Feb 05 12:04:29 EST 2010,2010-02-05T12:04:29,EST,
 newsupdatesite.com/20110208072027/update.jar,jar,zip_entry_timestamp,,,2010-02-05T12:04:54,2010-02-05T12:04:54,unspecified,
 newsupdatesite.com/20110208072027/update.jar,jar,wayback_capture,,,20110208072027,2011-02-08T07:20:27,UTC,2011-02-08T07:20:27Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/datacut.net/datacut.net/20101222134513/technews.jar,jar,zip_entry_timestamp,,,2010-02-08T16:43:34,2010-02-08T16:43:34,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/datacut.net/datacut.net/20101225083350/technews.jar,jar,zip_entry_timestamp,,,2010-02-08T16:43:34,2010-02-08T16:43:34,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/datacut.net/datacut.net/20110108120915/technews.jar,jar,zip_entry_timestamp,,,2010-02-08T16:43:34,2010-02-08T16:43:34,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/datacut.net/datacut.net/20101222134513/technews.jar,jar,wayback_capture,,,20101222134513,2010-12-22T13:45:13,UTC,2010-12-22T13:45:13Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/datacut.net/datacut.net/20101225083350/technews.jar,jar,wayback_capture,,,20101225083350,2010-12-25T08:33:50,UTC,2010-12-25T08:33:50Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/datacut.net/datacut.net/20110108120915/technews.jar,jar,wayback_capture,,,20110108120915,2011-01-08T12:09:15,UTC,2011-01-08T12:09:15Z
+datacut.net/20101222134513/technews.jar,jar,zip_entry_timestamp,,,2010-02-08T16:43:34,2010-02-08T16:43:34,unspecified,
+datacut.net/20101225083350/technews.jar,jar,zip_entry_timestamp,,,2010-02-08T16:43:34,2010-02-08T16:43:34,unspecified,
+datacut.net/20110108120915/technews.jar,jar,zip_entry_timestamp,,,2010-02-08T16:43:34,2010-02-08T16:43:34,unspecified,
+datacut.net/20101222134513/technews.jar,jar,wayback_capture,,,20101222134513,2010-12-22T13:45:13,UTC,2010-12-22T13:45:13Z
+datacut.net/20101225083350/technews.jar,jar,wayback_capture,,,20101225083350,2010-12-25T08:33:50,UTC,2010-12-25T08:33:50Z
+datacut.net/20110108120915/technews.jar,jar,wayback_capture,,,20110108120915,2011-01-08T12:09:15,UTC,2011-01-08T12:09:15Z
 reflectordenoticias.com/20110202151532/globe.jar,jar,config_date_comment,a/a/a/applet.configs,,Thu Feb 11 15:51:44 EST 2010,2010-02-11T15:51:44,EST,
 reflectordenoticias.com/20110202151532/globe.jar,jar,zip_entry_timestamp,,,2010-02-11T15:51:52,2010-02-11T15:51:52,unspecified,
 reflectordenoticias.com/20110202151532/globe.jar,jar,wayback_capture,,,20110202151532,2011-02-02T15:15:32,UTC,2011-02-02T15:15:32Z
 magneticfieldnews.com/20100515103300/science.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1265922910550,Thu Feb 11 16:13:19 EST 2010,2010-02-11T16:13:19,EST,
+magneticfieldnews.com/20110208063246/science.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1265922910550,Thu Feb 11 16:13:19 EST 2010,2010-02-11T16:13:19,EST,
 magneticfieldnews.com/20100515103300/science.jar,jar,zip_entry_timestamp,,,2010-02-11T16:16:08,2010-02-11T16:16:08,unspecified,
+magneticfieldnews.com/20110208063246/science.jar,jar,zip_entry_timestamp,,,2010-02-11T16:16:08,2010-02-11T16:16:08,unspecified,
 magneticfieldnews.com/20100515103300/science.jar,jar,zip_entry_timestamp,,,2010-02-11T16:16:16,2010-02-11T16:16:16,unspecified,
+magneticfieldnews.com/20110208063246/science.jar,jar,zip_entry_timestamp,,,2010-02-11T16:16:16,2010-02-11T16:16:16,unspecified,
 magneticfieldnews.com/20100515103300/science.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1265922910550,1265922910550,2010-02-11T21:15:10.550,UTC,2010-02-11T21:15:10.550Z
+magneticfieldnews.com/20110208063246/science.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1265922910550,1265922910550,2010-02-11T21:15:10.550,UTC,2010-02-11T21:15:10.550Z
 magneticfieldnews.com/20100515103300/science.jar,jar,certificate_notBefore,META-INF/ENTERTAI.DSA,db8ed89aee38f400269a2851b402e16e3307c6133d26e446c0620b8297f329e4,Feb 11 21:16:15 2010 GMT,2010-02-11T21:16:15,UTC,2010-02-11T21:16:15Z
+magneticfieldnews.com/20110208063246/science.jar,jar,certificate_notBefore,META-INF/ENTERTAI.DSA,db8ed89aee38f400269a2851b402e16e3307c6133d26e446c0620b8297f329e4,Feb 11 21:16:15 2010 GMT,2010-02-11T21:16:15,UTC,2010-02-11T21:16:15Z
 magneticfieldnews.com/20100515103300/science.jar,jar,certificate_notAfter,META-INF/ENTERTAI.DSA,db8ed89aee38f400269a2851b402e16e3307c6133d26e446c0620b8297f329e4,May 12 21:16:15 2010 GMT,2010-05-12T21:16:15,UTC,2010-05-12T21:16:15Z
+magneticfieldnews.com/20110208063246/science.jar,jar,certificate_notAfter,META-INF/ENTERTAI.DSA,db8ed89aee38f400269a2851b402e16e3307c6133d26e446c0620b8297f329e4,May 12 21:16:15 2010 GMT,2010-05-12T21:16:15,UTC,2010-05-12T21:16:15Z
 magneticfieldnews.com/20100515103300/science.jar,jar,wayback_capture,,,20100515103300,2010-05-15T10:33:00,UTC,2010-05-15T10:33:00Z
+magneticfieldnews.com/20110208063246/science.jar,jar,wayback_capture,,,20110208063246,2011-02-08T06:32:46,UTC,2011-02-08T06:32:46Z
+doorwaytoislam.com/20110207200033/blue.jar,jar,zip_entry_timestamp,,,2010-02-16T15:47:30,2010-02-16T15:47:30,unspecified,
+doorwaytoislam.com/20110207200033/blue.jar,jar,wayback_capture,,,20110207200033,2011-02-07T20:00:33,UTC,2011-02-07T20:00:33Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/sportikasports.com/sportikasports.com/20110210103707/terps.jar,jar,zip_entry_timestamp,,,2010-02-17T11:23:12,2010-02-17T11:23:12,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/sportikasports.com/sportikasports.com/20110210103707/terps.jar,jar,zip_entry_timestamp,,,2010-02-17T11:23:14,2010-02-17T11:23:14,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/sportikasports.com/sportikasports.com/20110210103707/terps.jar,jar,wayback_capture,,,20110210103707,2011-02-10T10:37:07,UTC,2011-02-10T10:37:07Z
+sportikasports.com/20110210103707/terps.jar,jar,zip_entry_timestamp,,,2010-02-17T11:23:12,2010-02-17T11:23:12,unspecified,
+sportikasports.com/20110210103707/terps.jar,jar,zip_entry_timestamp,,,2010-02-17T11:23:14,2010-02-17T11:23:14,unspecified,
+sportikasports.com/20110210103707/terps.jar,jar,wayback_capture,,,20110210103707,2011-02-10T10:37:07,UTC,2011-02-10T10:37:07Z
+newimages.org/20110831204559/bmeter.jar,jar,zip_entry_timestamp,,,2010-02-17T13:58:38,2010-02-17T13:58:38,unspecified,
+newimages.org/20110831204559/bmeter.jar,jar,wayback_capture,,,20110831204559,2011-08-31T20:45:59,UTC,2011-08-31T20:45:59Z
 www.newimages.org/20110831204559/bmeter.jar,jar,zip_entry_timestamp,,,2010-02-17T13:58:38,2010-02-17T13:58:38,unspecified,
 www.newimages.org/20110831204559/bmeter.jar,jar,wayback_capture,,,20110831204559,2011-08-31T20:45:59,UTC,2011-08-31T20:45:59Z
 globaltourist.net/20101229090929/speed.jar,jar,zip_entry_timestamp,,,2010-02-19T18:23:02,2010-02-19T18:23:02,unspecified,
 globaltourist.net/20101229090929/speed.jar,jar,wayback_capture,,,20101229090929,2010-12-29T09:09:29,UTC,2010-12-29T09:09:29Z
 holein1news.com/20110207142541/standings.jar,jar,zip_entry_timestamp,,,2010-02-19T19:44:42,2010-02-19T19:44:42,unspecified,
+holein1news.com/20130914081212/standings.jar,jar,zip_entry_timestamp,,,2010-02-19T19:44:42,2010-02-19T19:44:42,unspecified,
 holein1news.com/20110207142541/standings.jar,jar,wayback_capture,,,20110207142541,2011-02-07T14:25:41,UTC,2011-02-07T14:25:41Z
+holein1news.com/20130914081212/standings.jar,jar,wayback_capture,,,20130914081212,2013-09-14T08:12:12,UTC,2013-09-14T08:12:12Z
 cyberreportagenews.com/20110131005209/newsline.jar,jar,config_date_comment,b/a/a/applet.configs,,Wed Feb 24 11:25:40 EST 2010,2010-02-24T11:25:40,EST,
 cyberreportagenews.com/20110131005209/newsline.jar,jar,zip_entry_timestamp,,,2010-02-24T11:28:00,2010-02-24T11:28:00,unspecified,
 cyberreportagenews.com/20110131005209/newsline.jar,jar,wayback_capture,,,20110131005209,2011-01-31T00:52:09,UTC,2011-01-31T00:52:09Z
@@ -542,18 +980,34 @@ newsworldsite.com/20110208071946/steps.jar,jar,certificate_notAfter,META-INF/HAB
 newsworldsite.com/20110208071946/steps.jar,jar,wayback_capture,,,20110208071946,2011-02-08T07:19:46,UTC,2011-02-08T07:19:46Z
 noticiasmusica.net/20101230165004/musica.jar,jar,zip_entry_timestamp,,,2010-02-26T13:44:38,2010-02-26T13:44:38,unspecified,
 noticiasmusica.net/20101230165004/musica.jar,jar,wayback_capture,,,20101230165004,2010-12-30T16:50:04,UTC,2010-12-30T16:50:04Z
+www.noticiasmusica.net/20111018002706/musica.jar,jar,zip_entry_timestamp,,,2010-02-26T13:44:38,2010-02-26T13:44:38,unspecified,
+www.noticiasmusica.net/20111018002706/musica.jar,jar,wayback_capture,,,20111018002706,2011-10-18T00:27:06,UTC,2011-10-18T00:27:06Z
+sayaara-auto.com/20110128163016/ferrari.jar,jar,zip_entry_timestamp,,,2010-02-26T18:02:58,2010-02-26T18:02:58,unspecified,
+sayaara-auto.com/20110128163016/ferrari.jar,jar,zip_entry_timestamp,,,2010-02-26T18:03:00,2010-02-26T18:03:00,unspecified,
+sayaara-auto.com/20110128163016/ferrari.jar,jar,wayback_capture,,,20110128163016,2011-01-28T16:30:16,UTC,2011-01-28T16:30:16Z
 www.sayaara-auto.com/20110128163016/ferrari.jar,jar,zip_entry_timestamp,,,2010-02-26T18:02:58,2010-02-26T18:02:58,unspecified,
 www.sayaara-auto.com/20110128163016/ferrari.jar,jar,zip_entry_timestamp,,,2010-02-26T18:03:00,2010-02-26T18:03:00,unspecified,
 www.sayaara-auto.com/20110128163016/ferrari.jar,jar,wayback_capture,,,20110128163016,2011-01-28T16:30:16,UTC,2011-01-28T16:30:16Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/striking-fist.com/striking-fist.com/20110208063602/striking-fist.jar,jar,config_date_comment,b/a/b/applet.configs,,Wed Mar 03 12:36:45 EST 2010,2010-03-03T12:36:45,EST,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/striking-fist.com/striking-fist.com/20110208063602/striking-fist.jar,jar,zip_entry_timestamp,,,2010-03-03T12:37:12,2010-03-03T12:37:12,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/striking-fist.com/striking-fist.com/20110208063602/striking-fist.jar,jar,wayback_capture,,,20110208063602,2011-02-08T06:36:02,UTC,2011-02-08T06:36:02Z
+striking-fist.com/20110208063602/striking-fist.jar,jar,config_date_comment,b/a/b/applet.configs,,Wed Mar 03 12:36:45 EST 2010,2010-03-03T12:36:45,EST,
+striking-fist.com/20110208063602/striking-fist.jar,jar,zip_entry_timestamp,,,2010-03-03T12:37:12,2010-03-03T12:37:12,unspecified,
+striking-fist.com/20110208063602/striking-fist.jar,jar,wayback_capture,,,20110208063602,2011-02-08T06:36:02,UTC,2011-02-08T06:36:02Z
 athletepro.net/20101229003434/athletes.jar,jar,config_date_comment,a/a/b/applet.configs,,Wed Mar 03 18:00:23 EST 2010,2010-03-03T18:00:23,EST,
 athletepro.net/20101229003434/athletes.jar,jar,zip_entry_timestamp,,,2010-03-03T18:00:50,2010-03-03T18:00:50,unspecified,
 athletepro.net/20101229003434/athletes.jar,jar,wayback_capture,,,20101229003434,2010-12-29T00:34:34,UTC,2010-12-29T00:34:34Z
 hai-pow.com/20110204050101/haipow.jar,jar,zip_entry_timestamp,,,2010-03-08T20:58:28,2010-03-08T20:58:28,unspecified,
 hai-pow.com/20110204050101/haipow.jar,jar,zip_entry_timestamp,,,2010-03-08T20:58:30,2010-03-08T20:58:30,unspecified,
 hai-pow.com/20110204050101/haipow.jar,jar,wayback_capture,,,20110204050101,2011-02-04T05:01:01,UTC,2011-02-04T05:01:01Z
+100yardas.com/20110128095952/superbowl.jar,jar,zip_entry_timestamp,,,2010-03-15T00:34:04,2010-03-15T00:34:04,unspecified,
+100yardas.com/20110128095952/superbowl.jar,jar,wayback_capture,,,20110128095952,2011-01-28T09:59:52,UTC,2011-01-28T09:59:52Z
 lajornadanow.com/20100513135549/noticias.jar,jar,zip_entry_timestamp,,,2010-03-15T08:48:28,2010-03-15T08:48:28,unspecified,
+lajornadanow.com/20110201105746/noticias.jar,jar,zip_entry_timestamp,,,2010-03-15T08:48:28,2010-03-15T08:48:28,unspecified,
 lajornadanow.com/20100513135549/noticias.jar,jar,zip_entry_timestamp,,,2010-03-15T08:48:30,2010-03-15T08:48:30,unspecified,
+lajornadanow.com/20110201105746/noticias.jar,jar,zip_entry_timestamp,,,2010-03-15T08:48:30,2010-03-15T08:48:30,unspecified,
 lajornadanow.com/20100513135549/noticias.jar,jar,wayback_capture,,,20100513135549,2010-05-13T13:55:49,UTC,2010-05-13T13:55:49Z
+lajornadanow.com/20110201105746/noticias.jar,jar,wayback_capture,,,20110201105746,2011-02-01T10:57:46,UTC,2011-02-01T10:57:46Z
 internationalnewsworthiness.com/20110202031111/world.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1268838024760,Wed Mar 17 10:25:37 EDT 2010,2010-03-17T10:25:37,EDT,
 internationalnewsworthiness.com/20110202031111/world.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1268839154579,Wed Mar 17 11:08:24 EDT 2010,2010-03-17T11:08:24,EDT,
 internationalnewsworthiness.com/20110202031111/world.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1268838024760,1268838024760,2010-03-17T15:00:24.760,UTC,2010-03-17T15:00:24.760Z
@@ -580,9 +1034,17 @@ worldofonlinenews.com/20110210051552/world.jar,jar,wayback_capture,,,20110210051
 nsmovies.net/20101229192155/reel.jar,jar,zip_entry_timestamp,,,2010-03-26T14:53:32,2010-03-26T14:53:32,unspecified,
 nsmovies.net/20101229192155/reel.jar,jar,wayback_capture,,,20101229192155,2010-12-29T19:21:55,UTC,2010-12-29T19:21:55Z
 non-stop-news.net/20101229191117/world.jar,jar,config_date_comment,a/a/a/applet.configs,,Tue Apr 06 13:39:53 EDT 2010,2010-04-06T13:39:53,EDT,
+non-stop-news.net/20111024200944/world.jar,jar,config_date_comment,a/a/a/applet.configs,,Tue Apr 06 13:39:53 EDT 2010,2010-04-06T13:39:53,EDT,
 non-stop-news.net/20101229191117/world.jar,jar,zip_entry_timestamp,,,2010-04-06T13:42:02,2010-04-06T13:42:02,unspecified,
+non-stop-news.net/20111024200944/world.jar,jar,zip_entry_timestamp,,,2010-04-06T13:42:02,2010-04-06T13:42:02,unspecified,
 non-stop-news.net/20101229191117/world.jar,jar,zip_entry_timestamp,,,2010-04-06T13:42:04,2010-04-06T13:42:04,unspecified,
+non-stop-news.net/20111024200944/world.jar,jar,zip_entry_timestamp,,,2010-04-06T13:42:04,2010-04-06T13:42:04,unspecified,
 non-stop-news.net/20101229191117/world.jar,jar,wayback_capture,,,20101229191117,2010-12-29T19:11:17,UTC,2010-12-29T19:11:17Z
+non-stop-news.net/20111024200944/world.jar,jar,wayback_capture,,,20111024200944,2011-10-24T20:09:44,UTC,2011-10-24T20:09:44Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/xintravel.net/xintravel.net/20110107093050/speed.jar,jar,zip_entry_timestamp,,,2010-04-07T12:06:58,2010-04-07T12:06:58,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/xintravel.net/xintravel.net/20110107093050/speed.jar,jar,wayback_capture,,,20110107093050,2011-01-07T09:30:50,UTC,2011-01-07T09:30:50Z
+xintravel.net/20110107093050/speed.jar,jar,zip_entry_timestamp,,,2010-04-07T12:06:58,2010-04-07T12:06:58,unspecified,
+xintravel.net/20110107093050/speed.jar,jar,wayback_capture,,,20110107093050,2011-01-07T09:30:50,UTC,2011-01-07T09:30:50Z
 intoworldnews.com/20110202055300/news.jar,jar,config_date_comment,b/a/b/applet.configs,,Thu Apr 15 09:48:51 AMT 2010,2010-04-15T09:48:51,AMT,
 intoworldnews.com/20110202055300/news.jar,jar,zip_entry_timestamp,,,2010-04-15T09:49:30,2010-04-15T09:49:30,unspecified,
 intoworldnews.com/20110202055300/news.jar,jar,zip_entry_timestamp,,,2010-04-15T09:49:32,2010-04-15T09:49:32,unspecified,
@@ -590,6 +1052,27 @@ intoworldnews.com/20110202055300/news.jar,jar,wayback_capture,,,20110202055300,2
 smart-financeology.com/20110202205132/clrbar.jar,jar,zip_entry_timestamp,,,2010-04-16T16:22:00,2010-04-16T16:22:00,unspecified,
 smart-financeology.com/20110202205132/clrbar.jar,jar,zip_entry_timestamp,,,2010-04-16T16:22:02,2010-04-16T16:22:02,unspecified,
 smart-financeology.com/20110202205132/clrbar.jar,jar,wayback_capture,,,20110202205132,2011-02-02T20:51:32,UTC,2011-02-02T20:51:32Z
+techandgadgetguide.com/20110201203157/travel.jar,jar,zip_entry_timestamp,,,2010-04-19T14:31:46,2010-04-19T14:31:46,unspecified,
+techandgadgetguide.com/20110201203157/travel.jar,jar,zip_entry_timestamp,,,2010-04-19T14:31:48,2010-04-19T14:31:48,unspecified,
+techandgadgetguide.com/20110201203157/travel.jar,jar,wayback_capture,,,20110201203157,2011-02-01T20:31:57,UTC,2011-02-01T20:31:57Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/politicalscope.net/politicalscope.net/20110106212800/international.jar,jar,config_date_comment,a/a/b/applet.configs,,Wed Apr 21 10:50:30 EDT 2010,2010-04-21T10:50:30,EDT,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/politicalscope.net/politicalscope.net/20110106212800/international.jar,jar,zip_entry_timestamp,,,2010-04-21T10:51:42,2010-04-21T10:51:42,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/politicalscope.net/politicalscope.net/20110106212800/international.jar,jar,wayback_capture,,,20110106212800,2011-01-06T21:28:00,UTC,2011-01-06T21:28:00Z
+politicalscope.net/20110106212800/international.jar,jar,config_date_comment,a/a/b/applet.configs,,Wed Apr 21 10:50:30 EDT 2010,2010-04-21T10:50:30,EDT,
+politicalscope.net/20110106212800/international.jar,jar,zip_entry_timestamp,,,2010-04-21T10:51:42,2010-04-21T10:51:42,unspecified,
+politicalscope.net/20110106212800/international.jar,jar,wayback_capture,,,20110106212800,2011-01-06T21:28:00,UTC,2011-01-06T21:28:00Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/airparade.org/www.airparade.org/20110623064842/baudmeter.jar,jar,zip_entry_timestamp,,,2010-04-22T15:09:52,2010-04-22T15:09:52,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/airparade.org/www.airparade.org/20110907184503/baudmeter.jar,jar,zip_entry_timestamp,,,2010-04-22T15:09:52,2010-04-22T15:09:52,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/airparade.org/www.airparade.org/20110623064842/baudmeter.jar,jar,zip_entry_timestamp,,,2010-04-22T16:10:48,2010-04-22T16:10:48,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/airparade.org/www.airparade.org/20110907184503/baudmeter.jar,jar,zip_entry_timestamp,,,2010-04-22T16:10:48,2010-04-22T16:10:48,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/airparade.org/www.airparade.org/20110623064842/baudmeter.jar,jar,wayback_capture,,,20110623064842,2011-06-23T06:48:42,UTC,2011-06-23T06:48:42Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/airparade.org/www.airparade.org/20110907184503/baudmeter.jar,jar,wayback_capture,,,20110907184503,2011-09-07T18:45:03,UTC,2011-09-07T18:45:03Z
+www.airparade.org/20110623064842/baudmeter.jar,jar,zip_entry_timestamp,,,2010-04-22T15:09:52,2010-04-22T15:09:52,unspecified,
+www.airparade.org/20110907184503/baudmeter.jar,jar,zip_entry_timestamp,,,2010-04-22T15:09:52,2010-04-22T15:09:52,unspecified,
+www.airparade.org/20110623064842/baudmeter.jar,jar,zip_entry_timestamp,,,2010-04-22T16:10:48,2010-04-22T16:10:48,unspecified,
+www.airparade.org/20110907184503/baudmeter.jar,jar,zip_entry_timestamp,,,2010-04-22T16:10:48,2010-04-22T16:10:48,unspecified,
+www.airparade.org/20110623064842/baudmeter.jar,jar,wayback_capture,,,20110623064842,2011-06-23T06:48:42,UTC,2011-06-23T06:48:42Z
+www.airparade.org/20110907184503/baudmeter.jar,jar,wayback_capture,,,20110907184503,2011-09-07T18:45:03,UTC,2011-09-07T18:45:03Z
 beamingnews.com/20110202092214/beamingnews.jar,jar,config_date_comment,c/a/b/applet.configs,,Wed Apr 28 10:19:22 AMT 2010,2010-04-28T10:19:22,AMT,
 beamingnews.com/20110202092214/beamingnews.jar,jar,zip_entry_timestamp,,,2010-04-28T10:19:28,2010-04-28T10:19:28,unspecified,
 beamingnews.com/20110202092214/beamingnews.jar,jar,wayback_capture,,,20110202092214,2011-02-02T09:22:14,UTC,2011-02-02T09:22:14Z
@@ -598,18 +1081,43 @@ technologytodayandtomorrow.com/20110201213207/bluray.jar,jar,zip_entry_timestamp
 technologytodayandtomorrow.com/20110201213207/bluray.jar,jar,certificate_notBefore,META-INF/DIGITAL.DSA,780f981567e24439ff30d79cd78c76e3ee9afbe94f097bb4b55b0358a8ac2ed1,Apr 29 12:57:55 2010 GMT,2010-04-29T12:57:55,UTC,2010-04-29T12:57:55Z
 technologytodayandtomorrow.com/20110201213207/bluray.jar,jar,certificate_notAfter,META-INF/DIGITAL.DSA,780f981567e24439ff30d79cd78c76e3ee9afbe94f097bb4b55b0358a8ac2ed1,Jul 28 12:57:55 2010 GMT,2010-07-28T12:57:55,UTC,2010-07-28T12:57:55Z
 technologytodayandtomorrow.com/20110201213207/bluray.jar,jar,wayback_capture,,,20110201213207,2011-02-01T21:32:07,UTC,2011-02-01T21:32:07Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/balkanbulletin.com/balkanbulletin.com/20110202031727/bulletin.jar,jar,config_date_comment,a/a/b/applet.configs,,Wed May 05 07:58:47 AMT 2010,2010-05-05T07:58:47,AMT,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/balkanbulletin.com/balkanbulletin.com/20110202031727/bulletin.jar,jar,zip_entry_timestamp,,,2010-05-05T07:59:12,2010-05-05T07:59:12,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/balkanbulletin.com/balkanbulletin.com/20110202031727/bulletin.jar,jar,wayback_capture,,,20110202031727,2011-02-02T03:17:27,UTC,2011-02-02T03:17:27Z
+balkanbulletin.com/20110202031727/bulletin.jar,jar,config_date_comment,a/a/b/applet.configs,,Wed May 05 07:58:47 AMT 2010,2010-05-05T07:58:47,AMT,
+balkanbulletin.com/20110202031727/bulletin.jar,jar,zip_entry_timestamp,,,2010-05-05T07:59:12,2010-05-05T07:59:12,unspecified,
+balkanbulletin.com/20110202031727/bulletin.jar,jar,wayback_capture,,,20110202031727,2011-02-02T03:17:27,UTC,2011-02-02T03:17:27Z
+opensourcenewstoday.com/20110202050322/breaking.jar,jar,zip_entry_timestamp,,,2010-05-06T15:40:28,2010-05-06T15:40:28,unspecified,
+opensourcenewstoday.com/20110202050322/breaking.jar,jar,zip_entry_timestamp,,,2010-05-06T15:40:34,2010-05-06T15:40:34,unspecified,
+opensourcenewstoday.com/20110202050322/breaking.jar,jar,certificate_notBefore,META-INF/INTERNET.DSA,ecf049f39a3bf94c6e6e4d1f342cbc40da9b298699ac6564423e4e4fd0c3c980,May  6 19:40:35 2010 GMT,2010-05-06T19:40:35,UTC,2010-05-06T19:40:35Z
+opensourcenewstoday.com/20110202050322/breaking.jar,jar,certificate_notAfter,META-INF/INTERNET.DSA,ecf049f39a3bf94c6e6e4d1f342cbc40da9b298699ac6564423e4e4fd0c3c980,Aug  4 19:40:35 2010 GMT,2010-08-04T19:40:35,UTC,2010-08-04T19:40:35Z
+opensourcenewstoday.com/20110202050322/breaking.jar,jar,wayback_capture,,,20110202050322,2011-02-02T05:03:22,UTC,2011-02-02T05:03:22Z
 www.opensourcenewstoday.com/20110202050322/breaking.jar,jar,zip_entry_timestamp,,,2010-05-06T15:40:28,2010-05-06T15:40:28,unspecified,
 www.opensourcenewstoday.com/20110202050322/breaking.jar,jar,zip_entry_timestamp,,,2010-05-06T15:40:34,2010-05-06T15:40:34,unspecified,
 www.opensourcenewstoday.com/20110202050322/breaking.jar,jar,certificate_notBefore,META-INF/INTERNET.DSA,ecf049f39a3bf94c6e6e4d1f342cbc40da9b298699ac6564423e4e4fd0c3c980,May  6 19:40:35 2010 GMT,2010-05-06T19:40:35,UTC,2010-05-06T19:40:35Z
 www.opensourcenewstoday.com/20110202050322/breaking.jar,jar,certificate_notAfter,META-INF/INTERNET.DSA,ecf049f39a3bf94c6e6e4d1f342cbc40da9b298699ac6564423e4e4fd0c3c980,Aug  4 19:40:35 2010 GMT,2010-08-04T19:40:35,UTC,2010-08-04T19:40:35Z
 www.opensourcenewstoday.com/20110202050322/breaking.jar,jar,wayback_capture,,,20110202050322,2011-02-02T05:03:22,UTC,2011-02-02T05:03:22Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/onlineenglishexercises.com/onlineenglishexercises.com/20110202001158/english.jar,jar,config_date_comment,b/a/a/applet.configs,,Wed May 12 12:04:46 AMT 2010,2010-05-12T12:04:46,AMT,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/onlineenglishexercises.com/onlineenglishexercises.com/20110202001158/english.jar,jar,zip_entry_timestamp,,,2010-05-12T13:26:18,2010-05-12T13:26:18,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/onlineenglishexercises.com/onlineenglishexercises.com/20110202001158/english.jar,jar,wayback_capture,,,20110202001158,2011-02-02T00:11:58,UTC,2011-02-02T00:11:58Z
+onlineenglishexercises.com/20110202001158/english.jar,jar,config_date_comment,b/a/a/applet.configs,,Wed May 12 12:04:46 AMT 2010,2010-05-12T12:04:46,AMT,
+onlineenglishexercises.com/20110202001158/english.jar,jar,zip_entry_timestamp,,,2010-05-12T13:26:18,2010-05-12T13:26:18,unspecified,
+onlineenglishexercises.com/20110202001158/english.jar,jar,wayback_capture,,,20110202001158,2011-02-02T00:11:58,UTC,2011-02-02T00:11:58Z
 i-pressnews.com/20110202090114/news.jar,jar,config_date_comment,b/a/a/applet.configs,,Thu May 13 16:47:40 EDT 2010,2010-05-13T16:47:40,EDT,
 i-pressnews.com/20110202090114/news.jar,jar,zip_entry_timestamp,,,2010-05-13T16:49:10,2010-05-13T16:49:10,unspecified,
 i-pressnews.com/20110202090114/news.jar,jar,zip_entry_timestamp,,,2010-05-13T16:49:12,2010-05-13T16:49:12,unspecified,
 i-pressnews.com/20110202090114/news.jar,jar,wayback_capture,,,20110202090114,2011-02-02T09:01:14,UTC,2011-02-02T09:01:14Z
 atomworldnews.com/20110128153721/world.jar,jar,config_date_comment,b/a/a/applet.configs,,Wed May 19 11:52:15 AMT 2010,2010-05-19T11:52:15,AMT,
+atomworldnews.com/20130728202631/world.jar,jar,config_date_comment,b/a/a/applet.configs,,Wed May 19 11:52:15 AMT 2010,2010-05-19T11:52:15,AMT,
 atomworldnews.com/20110128153721/world.jar,jar,zip_entry_timestamp,,,2010-05-19T11:52:22,2010-05-19T11:52:22,unspecified,
+atomworldnews.com/20130728202631/world.jar,jar,zip_entry_timestamp,,,2010-05-19T11:52:22,2010-05-19T11:52:22,unspecified,
 atomworldnews.com/20110128153721/world.jar,jar,wayback_capture,,,20110128153721,2011-01-28T15:37:21,UTC,2011-01-28T15:37:21Z
+atomworldnews.com/20130728202631/world.jar,jar,wayback_capture,,,20130728202631,2013-07-28T20:26:31,UTC,2013-07-28T20:26:31Z
+techbriefly.com/20110201203519/bmeter.jar,jar,zip_entry_timestamp,,,2010-05-21T18:00:28,2010-05-21T18:00:28,unspecified,
+techbriefly.com/20110201203519/bmeter.jar,jar,wayback_capture,,,20110201203519,2011-02-01T20:35:19,UTC,2011-02-01T20:35:19Z
+directfreekick.com/20110202220304/fan.jar,jar,config_date_comment,b/a/a/applet.configs,,Tue May 25 15:45:00 AMT 2010,2010-05-25T15:45:00,AMT,
+directfreekick.com/20110202220304/fan.jar,jar,zip_entry_timestamp,,,2010-05-25T15:45:06,2010-05-25T15:45:06,unspecified,
+directfreekick.com/20110202220304/fan.jar,jar,wayback_capture,,,20110202220304,2011-02-02T22:03:04,UTC,2011-02-02T22:03:04Z
 turkishnewslinks.com/20110129021654/feeds.jar,jar,zip_entry_timestamp,,,2010-05-27T20:45:12,2010-05-27T20:45:12,unspecified,
 turkishnewslinks.com/20110129021654/feeds.jar,jar,zip_entry_timestamp,,,2010-05-27T20:45:14,2010-05-27T20:45:14,unspecified,
 turkishnewslinks.com/20110129021654/feeds.jar,jar,wayback_capture,,,20110129021654,2011-01-29T02:16:54,UTC,2011-01-29T02:16:54Z
@@ -645,13 +1153,21 @@ sportsnewstodayar.com/20110210132114/news.jar,jar,wayback_capture,,,201102101321
 podisticamondiale.com/20110208042318/running.jar,jar,zip_entry_timestamp,,,2010-06-21T13:13:38,2010-06-21T13:13:38,unspecified,
 podisticamondiale.com/20110208042318/running.jar,jar,wayback_capture,,,20110208042318,2011-02-08T04:23:18,UTC,2011-02-08T04:23:18Z
 dryterrainnews.com/20110209045143/rhino.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1277148810409,Mon Jun 21 14:32:02 ACT 2010,2010-06-21T14:32:02,ACT,
+dryterrainnews.com/20130901035643/rhino.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1277148810409,Mon Jun 21 14:32:02 ACT 2010,2010-06-21T14:32:02,ACT,
 dryterrainnews.com/20110209045143/rhino.jar,jar,zip_entry_timestamp,,,2010-06-21T14:34:28,2010-06-21T14:34:28,unspecified,
+dryterrainnews.com/20130901035643/rhino.jar,jar,zip_entry_timestamp,,,2010-06-21T14:34:28,2010-06-21T14:34:28,unspecified,
 dryterrainnews.com/20110209045143/rhino.jar,jar,zip_entry_timestamp,,,2010-06-21T14:34:30,2010-06-21T14:34:30,unspecified,
+dryterrainnews.com/20130901035643/rhino.jar,jar,zip_entry_timestamp,,,2010-06-21T14:34:30,2010-06-21T14:34:30,unspecified,
 dryterrainnews.com/20110209045143/rhino.jar,jar,zip_entry_timestamp,,,2010-06-21T14:34:38,2010-06-21T14:34:38,unspecified,
+dryterrainnews.com/20130901035643/rhino.jar,jar,zip_entry_timestamp,,,2010-06-21T14:34:38,2010-06-21T14:34:38,unspecified,
 dryterrainnews.com/20110209045143/rhino.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1277148810409,1277148810409,2010-06-21T19:33:30.409,UTC,2010-06-21T19:33:30.409Z
+dryterrainnews.com/20130901035643/rhino.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1277148810409,1277148810409,2010-06-21T19:33:30.409,UTC,2010-06-21T19:33:30.409Z
 dryterrainnews.com/20110209045143/rhino.jar,jar,certificate_notBefore,META-INF/CROCODIL.DSA,f18cd3ba51e10dfe8b507fda28f7df830c7ac0ea09c6c1174ed24116212930cd,Jun 21 19:34:37 2010 GMT,2010-06-21T19:34:37,UTC,2010-06-21T19:34:37Z
+dryterrainnews.com/20130901035643/rhino.jar,jar,certificate_notBefore,META-INF/CROCODIL.DSA,f18cd3ba51e10dfe8b507fda28f7df830c7ac0ea09c6c1174ed24116212930cd,Jun 21 19:34:37 2010 GMT,2010-06-21T19:34:37,UTC,2010-06-21T19:34:37Z
 dryterrainnews.com/20110209045143/rhino.jar,jar,certificate_notAfter,META-INF/CROCODIL.DSA,f18cd3ba51e10dfe8b507fda28f7df830c7ac0ea09c6c1174ed24116212930cd,Sep 19 19:34:37 2010 GMT,2010-09-19T19:34:37,UTC,2010-09-19T19:34:37Z
+dryterrainnews.com/20130901035643/rhino.jar,jar,certificate_notAfter,META-INF/CROCODIL.DSA,f18cd3ba51e10dfe8b507fda28f7df830c7ac0ea09c6c1174ed24116212930cd,Sep 19 19:34:37 2010 GMT,2010-09-19T19:34:37,UTC,2010-09-19T19:34:37Z
 dryterrainnews.com/20110209045143/rhino.jar,jar,wayback_capture,,,20110209045143,2011-02-09T04:51:43,UTC,2011-02-09T04:51:43Z
+dryterrainnews.com/20130901035643/rhino.jar,jar,wayback_capture,,,20130901035643,2013-09-01T03:56:43,UTC,2013-09-01T03:56:43Z
 kairuafricanews.com/20110207183707/health.jar,jar,zip_entry_timestamp,,,2010-06-23T11:44:48,2010-06-23T11:44:48,unspecified,
 kairuafricanews.com/20110207183707/health.jar,jar,zip_entry_timestamp,,,2010-06-23T11:44:50,2010-06-23T11:44:50,unspecified,
 kairuafricanews.com/20110207183707/health.jar,jar,wayback_capture,,,20110207183707,2011-02-07T18:37:07,UTC,2011-02-07T18:37:07Z
@@ -660,8 +1176,18 @@ techno-today.com/20110201213839/bmeter.jar,jar,wayback_capture,,,20110201213839,
 rowleyworldpost.com/20110207112131/news.jar,jar,zip_entry_timestamp,,,2010-06-25T15:37:36,2010-06-25T15:37:36,unspecified,
 rowleyworldpost.com/20110207112131/news.jar,jar,zip_entry_timestamp,,,2010-06-25T15:37:38,2010-06-25T15:37:38,unspecified,
 rowleyworldpost.com/20110207112131/news.jar,jar,wayback_capture,,,20110207112131,2011-02-07T11:21:31,UTC,2011-02-07T11:21:31Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/t12travel.com/t12travel.com/20110128234421/travel.jar,jar,config_date_comment,a/a/a/applet.configs,,Fri Jun 25 17:41:28 EDT 2010,2010-06-25T17:41:28,EDT,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/t12travel.com/t12travel.com/20110128234421/travel.jar,jar,zip_entry_timestamp,,,2010-06-25T17:42:04,2010-06-25T17:42:04,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/t12travel.com/t12travel.com/20110128234421/travel.jar,jar,wayback_capture,,,20110128234421,2011-01-28T23:44:21,UTC,2011-01-28T23:44:21Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/t12travel.com/t12travel.com/20131209004904/travel.jar,non-archive,wayback_capture,,,20131209004904,2013-12-09T00:49:04,UTC,2013-12-09T00:49:04Z
+t12travel.com/20110128234421/travel.jar,jar,config_date_comment,a/a/a/applet.configs,,Fri Jun 25 17:41:28 EDT 2010,2010-06-25T17:41:28,EDT,
+t12travel.com/20110128234421/travel.jar,jar,zip_entry_timestamp,,,2010-06-25T17:42:04,2010-06-25T17:42:04,unspecified,
+t12travel.com/20110128234421/travel.jar,jar,wayback_capture,,,20110128234421,2011-01-28T23:44:21,UTC,2011-01-28T23:44:21Z
+t12travel.com/20131209004904/travel.jar,non-archive,wayback_capture,,,20131209004904,2013-12-09T00:49:04,UTC,2013-12-09T00:49:04Z
 guide-daventure.com/20110203080532/touristiques.jar,jar,zip_entry_timestamp,,,2010-07-08T11:21:46,2010-07-08T11:21:46,unspecified,
 guide-daventure.com/20110203080532/touristiques.jar,jar,wayback_capture,,,20110203080532,2011-02-03T08:05:32,UTC,2011-02-03T08:05:32Z
+reggaestreamofsounds.com/20110202155825/itunes.jar,jar,zip_entry_timestamp,,,2010-07-08T13:21:32,2010-07-08T13:21:32,unspecified,
+reggaestreamofsounds.com/20110202155825/itunes.jar,jar,wayback_capture,,,20110202155825,2011-02-02T15:58:25,UTC,2011-02-02T15:58:25Z
 dayenews.com/20110202024052/global.jar,jar,zip_entry_timestamp,,,2010-07-12T18:01:38,2010-07-12T18:01:38,unspecified,
 dayenews.com/20110202024052/global.jar,jar,wayback_capture,,,20110202024052,2011-02-02T02:40:52,UTC,2011-02-02T02:40:52Z
 bleachersfootballnews.com/20110207225524/football.jar,jar,config_date_comment,a/a/b/applet.configs,,Tue Jul 13 08:41:45 AMT 2010,2010-07-13T08:41:45,AMT,
@@ -676,8 +1202,11 @@ theinternationalworld.com/20110202183357/font.jar,jar,config_date_comment,c/a/a/
 theinternationalworld.com/20110202183357/font.jar,jar,zip_entry_timestamp,,,2010-07-21T12:42:52,2010-07-21T12:42:52,unspecified,
 theinternationalworld.com/20110202183357/font.jar,jar,wayback_capture,,,20110202183357,2011-02-02T18:33:57,UTC,2011-02-02T18:33:57Z
 ballbatstumpsandbails.com/20110202032951/bails.jar,jar,config_date_comment,a/a/b/applet.configs,,Fri Jul 23 11:27:48 EDT 2010,2010-07-23T11:27:48,EDT,
+ballbatstumpsandbails.com/20130807082401/bails.jar,jar,config_date_comment,a/a/b/applet.configs,,Fri Jul 23 11:27:48 EDT 2010,2010-07-23T11:27:48,EDT,
 ballbatstumpsandbails.com/20110202032951/bails.jar,jar,zip_entry_timestamp,,,2010-07-23T11:28:10,2010-07-23T11:28:10,unspecified,
+ballbatstumpsandbails.com/20130807082401/bails.jar,jar,zip_entry_timestamp,,,2010-07-23T11:28:10,2010-07-23T11:28:10,unspecified,
 ballbatstumpsandbails.com/20110202032951/bails.jar,jar,wayback_capture,,,20110202032951,2011-02-02T03:29:51,UTC,2011-02-02T03:29:51Z
+ballbatstumpsandbails.com/20130807082401/bails.jar,jar,wayback_capture,,,20130807082401,2013-08-07T08:24:01,UTC,2013-08-07T08:24:01Z
 vuvuzelanews.com/20110202193354/vuvuzela.jar,jar,config_date_comment,a/a/a/applet.configs,,Mon Jul 26 08:54:59 AMT 2010,2010-07-26T08:54:59,AMT,
 vuvuzelanews.com/20110202193354/vuvuzela.jar,jar,zip_entry_timestamp,,,2010-07-26T08:55:18,2010-07-26T08:55:18,unspecified,
 vuvuzelanews.com/20110202193354/vuvuzela.jar,jar,wayback_capture,,,20110202193354,2011-02-02T19:33:54,UTC,2011-02-02T19:33:54Z
@@ -689,9 +1218,18 @@ aeronet-news.com/20110202122601/aeronet.jar,jar,zip_entry_timestamp,,,2010-08-19
 aeronet-news.com/20110202122601/aeronet.jar,jar,wayback_capture,,,20110202122601,2011-02-02T12:26:01,UTC,2011-02-02T12:26:01Z
 tnc-urdu.com/20110211230248/bmeterplus.jar,jar,zip_entry_timestamp,,,2010-08-20T12:35:38,2010-08-20T12:35:38,unspecified,
 tnc-urdu.com/20110211230248/bmeterplus.jar,jar,wayback_capture,,,20110211230248,2011-02-11T23:02:48,UTC,2011-02-11T23:02:48Z
+al-sportal.com/20110207182511/teams.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1282652378974,Mon Aug 23 13:37:00 EDT 2010,2010-08-23T13:37:00,EDT,
+al-sportal.com/20110207182511/teams.jar,jar,zip_entry_timestamp,,,2010-08-24T07:21:02,2010-08-24T07:21:02,unspecified,
+al-sportal.com/20110207182511/teams.jar,jar,zip_entry_timestamp,,,2010-08-24T07:21:20,2010-08-24T07:21:20,unspecified,
+al-sportal.com/20110207182511/teams.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1282652378974,1282652378974,2010-08-24T12:19:38.974,UTC,2010-08-24T12:19:38.974Z
+al-sportal.com/20110207182511/teams.jar,jar,certificate_notBefore,META-INF/PLAYOFFS.DSA,3deccb28a3ce50a2c4ca5e979fcda9e88288b3c3b8cfc37ea45930f6c6011899,Aug 24 12:21:19 2010 GMT,2010-08-24T12:21:19,UTC,2010-08-24T12:21:19Z
+al-sportal.com/20110207182511/teams.jar,jar,certificate_notAfter,META-INF/PLAYOFFS.DSA,3deccb28a3ce50a2c4ca5e979fcda9e88288b3c3b8cfc37ea45930f6c6011899,Nov 22 12:21:19 2010 GMT,2010-11-22T12:21:19,UTC,2010-11-22T12:21:19Z
+al-sportal.com/20110207182511/teams.jar,jar,wayback_capture,,,20110207182511,2011-02-07T18:25:11,UTC,2011-02-07T18:25:11Z
 worldfinancetoday.net/20110107091649/slides.jar,jar,zip_entry_timestamp,,,2010-08-24T13:17:36,2010-08-24T13:17:36,unspecified,
 worldfinancetoday.net/20110107091649/slides.jar,jar,wayback_capture,,,20110107091649,2011-01-07T09:16:49,UTC,2011-01-07T09:16:49Z
 worldfinancetoday.net/20131126235054/slides.jar,non-archive,wayback_capture,,,20131126235054,2013-11-26T23:50:54,UTC,2013-11-26T23:50:54Z
+www.worldfinancetoday.net/20111007191206/slides.jar,jar,zip_entry_timestamp,,,2010-08-24T13:17:36,2010-08-24T13:17:36,unspecified,
+www.worldfinancetoday.net/20111007191206/slides.jar,jar,wayback_capture,,,20111007191206,2011-10-07T19:12:06,UTC,2011-10-07T19:12:06Z
 inquiry-human-past.com/20110201203856/meter.jar,jar,zip_entry_timestamp,,,2010-08-25T10:52:16,2010-08-25T10:52:16,unspecified,
 inquiry-human-past.com/20110201203856/meter.jar,jar,wayback_capture,,,20110201203856,2011-02-01T20:38:56,UTC,2011-02-01T20:38:56Z
 autonewsarabia.com/20110128213858/vehicle.jar,jar,config_date_comment,b/a/b/applet.configs,,Wed Aug 25 17:02:21 AMT 2010,2010-08-25T17:02:21,AMT,
@@ -700,6 +1238,18 @@ autonewsarabia.com/20110128213858/vehicle.jar,jar,wayback_capture,,,201101282138
 indirectfreekick.com/20110201123244/soccer.jar,jar,config_date_comment,a/a/b/applet.configs,,Thu Aug 26 12:53:24 AMT 2010,2010-08-26T12:53:24,AMT,
 indirectfreekick.com/20110201123244/soccer.jar,jar,zip_entry_timestamp,,,2010-08-26T12:53:30,2010-08-26T12:53:30,unspecified,
 indirectfreekick.com/20110201123244/soccer.jar,jar,wayback_capture,,,20110201123244,2011-02-01T12:32:44,UTC,2011-02-01T12:32:44Z
+qsnnews.com/20110201191808/headlines.jar,jar,config_date_comment,c/a/b/applet.configs,,Mon Aug 30 10:29:04 AMT 2010,2010-08-30T10:29:04,AMT,
+qsnnews.com/20110201191808/headlines.jar,jar,zip_entry_timestamp,,,2010-08-30T10:29:32,2010-08-30T10:29:32,unspecified,
+qsnnews.com/20110201191808/headlines.jar,jar,wayback_capture,,,20110201191808,2011-02-01T19:18:08,UTC,2011-02-01T19:18:08Z
+arabicnewsonline.com/20110210072451/news.jar,jar,config_date_comment,b/a/a/applet.configs,,Thu Sep 02 10:46:02 AMT 2010,2010-09-02T10:46:02,AMT,
+arabicnewsonline.com/20110210072451/news.jar,jar,zip_entry_timestamp,,,2010-09-02T10:46:20,2010-09-02T10:46:20,unspecified,
+arabicnewsonline.com/20110210072451/news.jar,jar,wayback_capture,,,20110210072451,2011-02-10T07:24:51,UTC,2011-02-10T07:24:51Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/subcontinentnews.com/subcontinentnews.com/20110208113059/ticker.jar,jar,zip_entry_timestamp,,,2010-09-02T11:33:14,2010-09-02T11:33:14,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/subcontinentnews.com/subcontinentnews.com/20110208113059/ticker.jar,jar,zip_entry_timestamp,,,2010-09-02T11:33:16,2010-09-02T11:33:16,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/subcontinentnews.com/subcontinentnews.com/20110208113059/ticker.jar,jar,wayback_capture,,,20110208113059,2011-02-08T11:30:59,UTC,2011-02-08T11:30:59Z
+subcontinentnews.com/20110208113059/ticker.jar,jar,zip_entry_timestamp,,,2010-09-02T11:33:14,2010-09-02T11:33:14,unspecified,
+subcontinentnews.com/20110208113059/ticker.jar,jar,zip_entry_timestamp,,,2010-09-02T11:33:16,2010-09-02T11:33:16,unspecified,
+subcontinentnews.com/20110208113059/ticker.jar,jar,wayback_capture,,,20110208113059,2011-02-08T11:30:59,UTC,2011-02-08T11:30:59Z
 deprensaenlarevisiondehoy.com/20110202101825/deprensaen.jar,jar,zip_entry_timestamp,,,2010-09-03T09:20:32,2010-09-03T09:20:32,unspecified,
 deprensaenlarevisiondehoy.com/20110202101825/deprensaen.jar,jar,wayback_capture,,,20110202101825,2011-02-02T10:18:25,UTC,2011-02-02T10:18:25Z
 archaeologyreview.net/20101229120902/archaeology.jar,jar,config_date_comment,b/a/b/applet.configs,,Thu Sep 09 13:01:45 AMT 2010,2010-09-09T13:01:45,AMT,
@@ -721,10 +1271,18 @@ iraniangoalkicks.com/20110202091917/clamping.jar,jar,certificate_notBefore,META-
 iraniangoalkicks.com/20110202091917/clamping.jar,jar,certificate_notAfter,META-INF/DEFENDO.DSA,699104a8d9633628214d479f477d3dcb6fb4b4787abb985203919f93d07afd48,Dec 28 15:42:02 2010 GMT,2010-12-28T15:42:02,UTC,2010-12-28T15:42:02Z
 iraniangoalkicks.com/20110202091917/clamping.jar,jar,wayback_capture,,,20110202091917,2011-02-02T09:19:17,UTC,2011-02-02T09:19:17Z
 capture-nature.com/20110201104851/Scenes.jar,jar,zip_entry_timestamp,,,2010-10-12T20:25:30,2010-10-12T20:25:30,unspecified,
+capture-nature.com/20110224193204/Scenes.jar,jar,zip_entry_timestamp,,,2010-10-12T20:25:30,2010-10-12T20:25:30,unspecified,
+capture-nature.com/20130903003254/Scenes.jar,jar,zip_entry_timestamp,,,2010-10-12T20:25:30,2010-10-12T20:25:30,unspecified,
 capture-nature.com/20110201104851/Scenes.jar,jar,wayback_capture,,,20110201104851,2011-02-01T10:48:51,UTC,2011-02-01T10:48:51Z
+capture-nature.com/20110224193204/Scenes.jar,jar,wayback_capture,,,20110224193204,2011-02-24T19:32:04,UTC,2011-02-24T19:32:04Z
+capture-nature.com/20130903003254/Scenes.jar,jar,wayback_capture,,,20130903003254,2013-09-03T00:32:54,UTC,2013-09-03T00:32:54Z
 financial-crisis-news.com/20110203042212/dolls.jar,jar,zip_entry_timestamp,,,2010-10-15T19:01:40,2010-10-15T19:01:40,unspecified,
 financial-crisis-news.com/20110203042212/dolls.jar,jar,zip_entry_timestamp,,,2010-10-15T19:01:42,2010-10-15T19:01:42,unspecified,
 financial-crisis-news.com/20110203042212/dolls.jar,jar,wayback_capture,,,20110203042212,2011-02-03T04:22:12,UTC,2011-02-03T04:22:12Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/thesportsdispatch.com/thesportsdispatch.com/20110208153652/athletes.jar,jar,zip_entry_timestamp,,,2010-10-26T12:58:42,2010-10-26T12:58:42,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/thesportsdispatch.com/thesportsdispatch.com/20110208153652/athletes.jar,jar,wayback_capture,,,20110208153652,2011-02-08T15:36:52,UTC,2011-02-08T15:36:52Z
+thesportsdispatch.com/20110208153652/athletes.jar,jar,zip_entry_timestamp,,,2010-10-26T12:58:42,2010-10-26T12:58:42,unspecified,
+thesportsdispatch.com/20110208153652/athletes.jar,jar,wayback_capture,,,20110208153652,2011-02-08T15:36:52,UTC,2011-02-08T15:36:52Z
 www.crossovernews.net/20111014003646/basketball.jar,jar,config_date_comment,a/a/b/applet.configs,,Fri Nov 05 11:40:05 AMT 2010,2010-11-05T11:40:05,AMT,
 www.crossovernews.net/20111014003646/basketball.jar,jar,zip_entry_timestamp,,,2010-11-05T11:41:04,2010-11-05T11:41:04,unspecified,
 www.crossovernews.net/20111014003646/basketball.jar,jar,wayback_capture,,,20111014003646,2011-10-14T00:36:46,UTC,2011-10-14T00:36:46Z
@@ -748,6 +1306,16 @@ everythingcricket.org/20110704090136/cricket.jar,jar,zip_entry_timestamp,,,2011-
 everythingcricket.org/20110704090136/cricket.jar,jar,zip_entry_timestamp,,,2011-01-04T19:31:40,2011-01-04T19:31:40,unspecified,
 everythingcricket.org/20110704090136/cricket.jar,jar,zip_entry_timestamp,,,2011-01-04T19:31:42,2011-01-04T19:31:42,unspecified,
 everythingcricket.org/20110704090136/cricket.jar,jar,wayback_capture,,,20110704090136,2011-07-04T09:01:36,UTC,2011-07-04T09:01:36Z
+www.everythingcricket.org/20110704090136/cricket.jar,jar,zip_entry_timestamp,,,2011-01-04T19:31:36,2011-01-04T19:31:36,unspecified,
+www.everythingcricket.org/20110910052738/cricket.jar,jar,zip_entry_timestamp,,,2011-01-04T19:31:36,2011-01-04T19:31:36,unspecified,
+www.everythingcricket.org/20110704090136/cricket.jar,jar,zip_entry_timestamp,,,2011-01-04T19:31:38,2011-01-04T19:31:38,unspecified,
+www.everythingcricket.org/20110910052738/cricket.jar,jar,zip_entry_timestamp,,,2011-01-04T19:31:38,2011-01-04T19:31:38,unspecified,
+www.everythingcricket.org/20110704090136/cricket.jar,jar,zip_entry_timestamp,,,2011-01-04T19:31:40,2011-01-04T19:31:40,unspecified,
+www.everythingcricket.org/20110910052738/cricket.jar,jar,zip_entry_timestamp,,,2011-01-04T19:31:40,2011-01-04T19:31:40,unspecified,
+www.everythingcricket.org/20110704090136/cricket.jar,jar,zip_entry_timestamp,,,2011-01-04T19:31:42,2011-01-04T19:31:42,unspecified,
+www.everythingcricket.org/20110910052738/cricket.jar,jar,zip_entry_timestamp,,,2011-01-04T19:31:42,2011-01-04T19:31:42,unspecified,
+www.everythingcricket.org/20110704090136/cricket.jar,jar,wayback_capture,,,20110704090136,2011-07-04T09:01:36,UTC,2011-07-04T09:01:36Z
+www.everythingcricket.org/20110910052738/cricket.jar,jar,wayback_capture,,,20110910052738,2011-09-10T05:27:38,UTC,2011-09-10T05:27:38Z
 technewsforme.com/20110201211509/meter.jar,jar,zip_entry_timestamp,,,2011-01-10T16:48:14,2011-01-10T16:48:14,unspecified,
 technewsforme.com/20110201211509/meter.jar,jar,wayback_capture,,,20110201211509,2011-02-01T21:15:09,UTC,2011-02-01T21:15:09Z
 dailywellnessnews.com/20110201114454/wellness.jar,jar,config_date_comment,a/a/b/applet.configs,,Wed Jan 12 14:10:58 EST 2011,2011-01-12T14:10:58,EST,
@@ -756,6 +1324,20 @@ dailywellnessnews.com/20110201114454/wellness.jar,jar,wayback_capture,,,20110201
 thepyramidnews.com/20110207105046/news.jar,jar,config_date_comment,c/a/b/applet.configs,,Tue Jan 25 11:51:45 EST 2011,2011-01-25T11:51:45,EST,
 thepyramidnews.com/20110207105046/news.jar,jar,zip_entry_timestamp,,,2011-01-25T11:52:10,2011-01-25T11:52:10,unspecified,
 thepyramidnews.com/20110207105046/news.jar,jar,wayback_capture,,,20110207105046,2011-02-07T10:50:46,UTC,2011-02-07T10:50:46Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/stylishlydressed.com/stylishlydressed.com/20110208110223/style.jar,jar,config_date_comment,c/a/a/applet.configs,,Mon Feb 07 16:46:17 EST 2011,2011-02-07T16:46:17,EST,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/stylishlydressed.com/stylishlydressed.com/20110208110223/style.jar,jar,zip_entry_timestamp,,,2011-02-07T16:46:40,2011-02-07T16:46:40,unspecified,
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/stylishlydressed.com/stylishlydressed.com/20110208110223/style.jar,jar,wayback_capture,,,20110208110223,2011-02-08T11:02:23,UTC,2011-02-08T11:02:23Z
+stylishlydressed.com/20110208110223/style.jar,jar,config_date_comment,c/a/a/applet.configs,,Mon Feb 07 16:46:17 EST 2011,2011-02-07T16:46:17,EST,
+stylishlydressed.com/20110208110223/style.jar,jar,zip_entry_timestamp,,,2011-02-07T16:46:40,2011-02-07T16:46:40,unspecified,
+stylishlydressed.com/20110208110223/style.jar,jar,wayback_capture,,,20110208110223,2011-02-08T11:02:23,UTC,2011-02-08T11:02:23Z
+basicdiagnostic.com/20110224203744/eye.jar,jar,zip_entry_timestamp,,,2011-02-23T16:28:30,2011-02-23T16:28:30,unspecified,
+basicdiagnostic.com/20110226105236/eye.jar,jar,zip_entry_timestamp,,,2011-02-23T16:28:30,2011-02-23T16:28:30,unspecified,
+basicdiagnostic.com/20110224203744/eye.jar,jar,zip_entry_timestamp,,,2011-02-23T16:28:32,2011-02-23T16:28:32,unspecified,
+basicdiagnostic.com/20110226105236/eye.jar,jar,zip_entry_timestamp,,,2011-02-23T16:28:32,2011-02-23T16:28:32,unspecified,
+basicdiagnostic.com/20110224203744/eye.jar,jar,zip_entry_timestamp,,,2011-02-23T16:28:34,2011-02-23T16:28:34,unspecified,
+basicdiagnostic.com/20110226105236/eye.jar,jar,zip_entry_timestamp,,,2011-02-23T16:28:34,2011-02-23T16:28:34,unspecified,
+basicdiagnostic.com/20110224203744/eye.jar,jar,wayback_capture,,,20110224203744,2011-02-24T20:37:44,UTC,2011-02-24T20:37:44Z
+basicdiagnostic.com/20110226105236/eye.jar,jar,wayback_capture,,,20110226105236,2011-02-26T10:52:36,UTC,2011-02-26T10:52:36Z
 www.myhealthlibrary.net/20111015023541/dose.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1302531518079,Tue Apr 05 12:03:33 ACT 2011,2011-04-05T12:03:33,ACT,
 www.myhealthlibrary.net/20111015023541/dose.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1302544758013,Mon Apr 11 09:18:19 ACT 2011,2011-04-11T09:18:19,ACT,
 www.myhealthlibrary.net/20111015023541/dose.jar,jar,config_date_comment,resource/resources.bin,Config.properties.old.1302547443438,Mon Apr 11 13:34:14 ACT 2011,2011-04-11T13:34:14,ACT,
@@ -770,3 +1352,5 @@ www.myhealthlibrary.net/20111015023541/dose.jar,jar,backup_filename_epoch_ms,res
 www.myhealthlibrary.net/20111015023541/dose.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1302549442079,1302549442079,2011-04-11T19:17:22.079,UTC,2011-04-11T19:17:22.079Z
 www.myhealthlibrary.net/20111015023541/dose.jar,jar,backup_filename_epoch_ms,resource/resources.bin,Config.properties.old.1302551231798,1302551231798,2011-04-11T19:47:11.798,UTC,2011-04-11T19:47:11.798Z
 www.myhealthlibrary.net/20111015023541/dose.jar,jar,wayback_capture,,,20111015023541,2011-10-15T02:35:41,UTC,2011-10-15T02:35:41Z
+.wayback-machine-download/cleanup-20261125/552000e6d7b5/tri-deportes.com/www.tri-deportes.com/20130328042952/badminton.jar,non-archive,wayback_capture,,,20130328042952,2013-03-28T04:29:52,UTC,2013-03-28T04:29:52Z
+www.tri-deportes.com/20130328042952/badminton.jar,non-archive,wayback_capture,,,20130328042952,2013-03-28T04:29:52,UTC,2013-03-28T04:29:52Z

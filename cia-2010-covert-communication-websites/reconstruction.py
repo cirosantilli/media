@@ -24,6 +24,8 @@ These clients use the same local servers and separate mailbox interfaces.
 
 The archive defaults to ../../cia-2010-websites-dump/, resolved relative to this
 script, independently of the working directory. Open http://127.0.0.1:8000/.
+Archived external feeds and assets use the optional wayback-machine-replay-server
+from cirosantilli.github.io/bin or PATH and the sibling dump directory ending in -external.
 For applets, enable CheerpJ Applet Runner for the local address in a Chromium
 browser, or use --cheerpj to have the page load CheerpJ itself.
 For JAR/JS sites, log in with the demo password printed by the server.
@@ -227,17 +229,19 @@ import datetime
 import gzip
 import hashlib
 import html
+import importlib.machinery
+import importlib.util
 import io
 import json
 import mimetypes
 import os
 import re
-import runpy
 import secrets
 import select
 import shutil
 import struct
 import subprocess
+import sys
 import tempfile
 import threading
 import time
@@ -910,9 +914,23 @@ def archive_request_key(url):
     return re.sub(r'/+', '/', urllib.parse.unquote(html.unescape(url)))
 
 
-def external_resource_tools():
-    script = DEFAULT_DUMP / 'download_external_resources.py'
-    return runpy.run_path(str(script)) if script.is_file() else {}
+def load_replay_server():
+    command = 'wayback-machine-replay-server'
+    path = DEFAULT_DUMP.resolve().parent / 'cirosantilli.github.io' / 'bin' / command
+    if not path.is_file():
+        path = shutil.which(command)
+        if path is None:
+            return None
+    # The executable is also a Python module, but has no .py suffix.
+    loader = importlib.machinery.SourceFileLoader('wayback_machine_replay_server', str(path))
+    spec = importlib.util.spec_from_loader(loader.name, loader)
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    loader.exec_module(module)
+    return module
+
+
+wayback_replay = load_replay_server()
 
 
 class ArchiveReconstruction:
@@ -953,48 +971,61 @@ class ArchiveReconstruction:
             if self.site.hostname in ('iranfootballsource.com', 'shadesofnews.com') and re.fullmatch(r'/rss-index\d+\.php', url):
                 self.archived_feeds[url[:-4] + '.html'] = file
         self.dump = dump.resolve()
-        self.external_tools = external_resource_tools()
         self.external_archive = None
-        if self.external_tools:
-            external_root = self.external_tools['default_external_root'](self.dump)
-            load = self.external_tools['ExternalArchive']
-            self.external_archive = load(external_root)
-            if not self.external_archive.files:
-                self.external_archive = load(self.dump)
-        # Curated feed responses have pinned hashes and can come from a later capture.
-        # Serve the saved script bytes with the original headline links intact.
         self.external_feed_sources = {}
-        records = self.external_archive.files.values() if self.external_archive else ()
-        for metadata in records:
-            if metadata.get('site') != self.site.hostname or 'items' not in metadata:
-                continue
-            file = metadata['path']
-            if hashlib.sha256(file.read_bytes()).hexdigest() != metadata['sha256']:
-                raise ValueError('External feed does not match its recorded archive hash')
-            original = urllib.parse.urlsplit(metadata['original_url'])
-            key = archive_request_key('/' + original.netloc + original.path + '?' + original.query)
-            self.archived_feeds.setdefault(key, file)
-            if self.archived_feeds[key] == file:
-                self.external_feed_sources[key] = metadata
+        if wayback_replay is None:
+            return
+        external_root = self.dump.with_name(self.dump.name + '-external')
+        # Older dumps kept external responses in the main root's manifest.
+        self.external_root = external_root if external_root.is_dir() else self.dump
+        self.external_archive = wayback_replay.Archive([self.external_root], include_loose=False)
+        if self.external_root != self.dump and not self.external_archive.file_count:
+            self.external_root = self.dump
+            self.external_archive = wayback_replay.Archive([self.dump], include_loose=False)
+        for records in self.external_archive.by_host.values():
+            for record in records:
+                metadata = record.metadata or {}
+                if metadata.get('site') != self.site.hostname or 'items' not in metadata:
+                    continue
+                if hashlib.sha256(record.path.read_bytes()).hexdigest() != metadata['sha256']:
+                    raise ValueError('External feed does not match its recorded archive hash')
+                original = urllib.parse.urlsplit(record.url)
+                key = archive_request_key('/' + original.netloc + original.path + '?' + original.query)
+                if self.archived_feeds.setdefault(key, record.path) == record.path:
+                    self.external_feed_sources[key] = record
 
     def rewrite_external(self, text, base, stamp, css=False, absolute=False, script=False):
         if not self.external_archive or not self.external_archive.records:
             return text
 
-        def change(value, base, kind):
-            url = self.external_tools['normalize'](value, base)
-            if url and self.external_archive.nearest(url, stamp):
-                prefix = self.origin if absolute else ''
-                fragment = urllib.parse.urlsplit(value).fragment
-                suffix = '#' + urllib.parse.quote(fragment, safe='%') if fragment else ''
-                return prefix + '/__reconstruction__/archive/' + stamp + '/' + urllib.parse.quote(url, safe='') + suffix
-            return None
+        def resolve(value, stamp, base):
+            if not value or value.startswith('#'):
+                return value
+            try:
+                url = wayback_replay.original_url(urllib.parse.urljoin(base, value))
+                # Site resources must still use the reconstruction server's own handlers.
+                host = urllib.parse.urlsplit(url).hostname or ''
+                if host.removeprefix('www.') == self.site.hostname.removeprefix('www.'):
+                    return value
+                record = self.external_archive.lookup(url, stamp)
+            except (ValueError, UnicodeError):
+                return value
+            if not record:
+                return value
+            url, fragment = urllib.parse.urldefrag(url)
+            prefix = self.origin if absolute else ''
+            suffix = '#' + urllib.parse.quote(fragment, safe='%') if fragment else ''
+            return prefix + '/__reconstruction__/archive/' + stamp + '/' + urllib.parse.quote(url, safe='') + suffix
 
         if css:
-            return self.external_tools['css_urls'](text, base, change)
+            return wayback_replay.rewrite_css(text, base, stamp, resolve)
+
+        def rewrite_html(markup):
+            return wayback_replay.Rewriter(markup, base, stamp, resolve=resolve, embedded_only=True).render()
+
         if script:
-            return self.external_tools['rewrite_written_markup'](text, base, change)
-        return self.external_tools['Markup'](text, base, change).render()
+            return wayback_replay.rewrite_written_markup(text, rewrite_html)
+        return rewrite_html(text)
 
     def rewrite_site_resource(self, text, file, css=False):
         stamp, relative = file.relative_to(self.root).as_posix().split('/', 1)
@@ -1005,20 +1036,21 @@ class ArchiveReconstruction:
         if not self.external_archive or not re.fullmatch(r'\d{14}', stamp):
             return None
         try:
-            record = self.external_archive.nearest(url, stamp)
+            record = self.external_archive.lookup(url, stamp)
         except ValueError:
             return None
         if not record:
             return None
-        data = record['path'].read_bytes()
-        mime = record['content_type']
-        if record.get('sha256') and hashlib.sha256(data).hexdigest() != record['sha256']:
+        data = record.path.read_bytes()
+        mime = record.mime
+        digest = (record.metadata or {}).get('sha256')
+        if digest and hashlib.sha256(data).hexdigest() != digest:
             return None
         kind = mime.split(';', 1)[0].lower()
         javascript = kind in ('application/javascript', 'text/javascript')
         if javascript or kind in ('text/html', 'application/xhtml+xml', 'text/css', 'image/svg+xml'):
-            text = self.external_tools['decode_text'](data, mime)
-            rewritten = self.rewrite_external(text, record['original_url'], record['capture'],
+            text = wayback_replay.decode(data, mime)
+            rewritten = self.rewrite_external(text, record.url, record.stamp,
                                               css=kind == 'text/css', script=javascript, absolute=True)
             if rewritten != text:
                 data = rewritten.encode()
@@ -1028,15 +1060,16 @@ class ArchiveReconstruction:
     def feed_archive_report(self):
         result = []
         for url, file in sorted(self.archived_feeds.items()):
-            metadata = self.external_feed_sources.get(url)
-            source = str(file.relative_to(self.external_archive.root if metadata else self.root))
-            capture = metadata['capture'] if metadata else file.relative_to(self.root).parts[0]
+            record = self.external_feed_sources.get(url)
+            source = str(file.relative_to(self.external_root if record else self.root))
+            capture = record.stamp if record else file.relative_to(self.root).parts[0]
             row = dict(url=url, source=source, sha256=hashlib.sha256(file.read_bytes()).hexdigest(),
                        later_than_homepage=capture > self.site.capture,
                        served='Original response bytes, without rewriting headlines or links')
-            if metadata:
-                row.update(original_url=metadata['original_url'], wayback_url=metadata['wayback_url'],
-                           capture=capture, storage=self.external_archive.root.name)
+            if record:
+                row.update(original_url=record.url, wayback_url=(record.metadata or {}).get('wayback_url')
+                           or f'https://web.archive.org/web/{capture}id_/{record.url}',
+                           capture=capture, storage=self.external_root.name)
             result.append(row)
         return result
 
@@ -4100,8 +4133,6 @@ def main():
         print('Client JAR: ' + str(app.source_jar), flush=True)
     if args.source_js:
         print('Client JavaScript: ' + str(app.source_js), flush=True)
-    if site.kind in APPLET_KINDS and not args.cheerpj and not args.native:
-        print('Enable CheerpJ Applet Runner for the local address, or restart with --cheerpj to load it from the page.', flush=True)
     if site.kind in ('jar', 'js'):
         print('Demo password: ' + args.password, flush=True)
     elif site.kind == 'jar-weather':
