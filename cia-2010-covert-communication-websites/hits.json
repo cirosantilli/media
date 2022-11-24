@@ -129,12 +129,20 @@
   "commsType": "swf",
   "commsAt": [
     "https://web.archive.org/web/20101230175242/http://www.hassannews.net/iframe.html"
-  ]
+  ],
+  "cqcounter": {
+    "img": "404"
+  }
 },
 {
   "host": "health-men-today.com",
   "archive": "https://web.archive.org/web/20110207232317/http://health-men-today.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/health-men-today.com.html",
+  "cqcounter": {
+    "title": "www.healthmentoday.com",
+    "img": "encoding",
+    "imgUrl": "http://dlcache.com/images/602/health-men-today.com.gif",
+    "imgDate": "2011-07-07T00:42"
+  },
   "comms": "https://web.archive.org/web/20110207232346/http://health-men-today.com/cardio.jar",
   "commsType": "jar-password-only",
   "dnsA20110203": [
@@ -491,7 +499,9 @@
 {
   "ip": "62.22.60.40",
   "host": "travel-passage.com",
-  "cqcounter": "http://cqcounter.com/whois/www/travel-passage.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/182/travel-passage.com.gif"
+  }
 },
 {
   "ip": "62.22.60.42",
@@ -576,7 +586,12 @@
   "commsType": "swf",
   "commsAt": [
     "https://web.archive.org/web/20101231032211/http://www.geo-strat.net/iframe.html"
-  ]
+  ],
+  "cqcounter": {
+    "title": "",
+    "imgUrl": "http://dlcache.com/images/d64/geo-strat.net.gif",
+    "imgDate": "2011-06-29T16:46"
+  }
 },
 {
   "ip": "62.22.60.51",
@@ -628,7 +643,9 @@
 {
   "ip": "62.22.60.54",
   "host": "romulusactualites.com",
-  "cqcounter": "http://cqcounter.com/whois/www/romulusactualites.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/27b/romulusactualites.com.gif"
+  }
 },
 {
   "ip": "62.22.60.55",
@@ -846,7 +863,9 @@
 {
   "ip": "62.22.61.215",
   "host": "the-tech-mind.com",
-  "cqcounter": "http://cqcounter.com/whois/www/the-tech-mind.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/b46/the-tech-mind.com.gif"
+  }
 },
 {
   "ip": "62.22.61.217",
@@ -940,7 +959,10 @@
   "host": "technologiewissen.com",
   "archive": "https://web.archive.org/web/20100424051806id_/http://technologiewissen.com/index.html",
   "commsType": "cgi",
-  "commsUrl": "https://tech.technologiewissen.com/cgi-bin/hardware.cgi"
+  "commsUrl": "https://tech.technologiewissen.com/cgi-bin/hardware.cgi",
+  "cqcounter": {
+    "img": "blank"
+  }
 },
 {
   "ip": "63.130.160.60",
@@ -955,7 +977,9 @@
 {
   "ip": "63.130.160.61",
   "host": "bookmarksthis.com",
-  "cqcounter": "http://cqcounter.com/whois/www/bookmarksthis.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/496/bookmarksthis.com.gif"
+  }
 },
 {
   "ip": "63.130.160.62",
@@ -1012,7 +1036,11 @@
 {
   "ip": "63.131.229.6",
   "host": "observador-militar.com",
-  "cqcounter": "http://cqcounter.com/whois/www/observador-militar.com.html",
+  "cqcounter": {
+    "title": "Observador Militar",
+    "imgUrl": "http://dlcache.com/images/269/observador-militar.com.gif",
+    "imgDate": "2011-06-12T12:11"
+  },
   "source": "anonymous-data-source-1"
 },
 {
@@ -1064,7 +1092,11 @@
   "ip": "63.131.229.15",
   "host": "cricketnewsforindia.com",
   "archive": "https://web.archive.org/web/20130422163848/http://cricketnewsforindia.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/cricketnewsforindia.com.html",
+  "cqcounter": {
+    "title": "Welcome to Indian Cricket News",
+    "imgUrl": "http://dlcache.com/images/fa5/cricketnewsforindia.com.gif",
+    "imgDate": "2011-07-11T01:07"
+  },
   "commsType": "js",
   "commsUrl": "http://cricketnewsforindia.com/ball.js",
   "commsAt": [
@@ -1124,24 +1156,32 @@
 {
   "ip": "64.16.204.44",
   "host": "thearabicdailynews.com",
-  "cqcounter": "http://cqcounter.com/whois/www/thearabicdailynews.com.html",
+  "cqcounter": {
+    "title": "أخبار عربية يومية",
+    "imgUrl": "http://dlcache.com/images/60f/thearabicdailynews.com.gif",
+    "imgDate": "2011-06-11T03:35"
+  },
   "source": "anonymous-data-source-1"
 },
 {
   "ip": "64.16.204.53",
   "host": "bosniakbusinessnews.com",
-  "cqcounter": "http://cqcounter.com/whois/www/bosniakbusinessnews.com.html",
   "dnsA20110203": [
     "205.178.189.129"
-  ]
+  ],
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/219/bosniakbusinessnews.com.gif"
+  }
 },
 {
   "ip": "64.16.204.54",
   "host": "affairesdumonde.com",
-  "cqcounter": "http://cqcounter.com/whois/www/affairesdumonde.com.html",
   "dnsA20110203": [
     "205.178.189.129"
-  ]
+  ],
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/be9/affairesdumonde.com.gif"
+  }
 },
 {
   "ip": "64.16.204.55",
@@ -1162,13 +1202,18 @@
   "host": "tech-topix.com",
   "archive": "https://web.archive.org/web/20130620211952/http://tech-topix.com/",
   "commsType": "cgi",
-  "commsUrl": "https://ssl.tech-topix.com/cgi-bin/tech.cgi"
+  "commsUrl": "https://ssl.tech-topix.com/cgi-bin/tech.cgi",
+  "cqcounter": {
+    "img": "404"
+  }
 },
 {
   "ip": "65.61.127.161",
   "host": "european-footballer.com",
   "archive": "https://web.archive.org/web/20110319111233/http://european-footballer.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/european-footballer.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/695/european-footballer.com.gif"
+  }
 },
 {
   "ip": "65.61.127.163",
@@ -1183,7 +1228,11 @@
 {
   "ip": "65.61.127.165",
   "host": "travelconnectionsonline.com",
-  "cqcounter": "http://cqcounter.com/whois/www/travelconnectionsonline.com.html"
+  "cqcounter": {
+    "title": "",
+    "imgUrl": "http://dlcache.com/images/8bc/travelconnectionsonline.com.gif",
+    "imgDate": "2011-07-08T21:30"
+  }
 },
 {
   "ip": "65.61.127.166",
@@ -1195,13 +1244,17 @@
 {
   "ip": "65.61.127.167",
   "host": "internationalwhiskylounge.com",
-  "cqcounter": "http://cqcounter.com/whois/www/internationalwhiskylounge.com.html",
-  "commsType": "cgi"
+  "commsType": "cgi",
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/1fa/internationalwhiskylounge.com.gif"
+  }
 },
 {
   "ip": "65.61.127.168",
   "host": "the-golden-rule.info",
-  "cqcounter": "http://cqcounter.com/whois/www/the-golden-rule.info.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/2df/the-golden-rule.info.gif"
+  }
 },
 {
   "ip": "65.61.127.169",
@@ -1217,20 +1270,26 @@
   "ip": "65.61.127.170",
   "host": "newsidori.com",
   "archive": "https://web.archive.org/web/20130714134510/http://www.newsidori.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/newsidori.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/b27/newsidori.com.gif"
+  }
 },
 {
   "ip": "65.61.127.171",
   "host": "nrgconsultingandnews.com",
-  "cqcounter": "http://cqcounter.com/whois/www/nrgconsultingandnews.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/697/nrgconsultingandnews.com.gif"
+  }
 },
 {
   "ip": "65.61.127.171",
   "host": "premierstriker.com",
-  "cqcounter": "http://cqcounter.com/whois/www/premierstriker.com.html",
   "dnsA20110203": [
     "65.61.127.172"
-  ]
+  ],
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/a50/premierstriker.com.gif"
+  }
 },
 {
   "ip": "65.61.127.174",
@@ -1253,7 +1312,9 @@
 {
   "ip": "65.61.127.176",
   "host": "american-historyonline.com",
-  "cqcounter": "http://cqcounter.com/whois/www/american-historyonline.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/d16/american-historyonline.com.gif"
+  }
 },
 {
   "ip": "65.61.127.177",
@@ -1284,12 +1345,16 @@
 {
   "ip": "65.61.127.180",
   "host": "screencentral.info",
-  "cqcounter": "http://cqcounter.com/whois/www/screencentral.info.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/676/screencentral.info.gif"
+  }
 },
 {
   "ip": "65.61.127.181",
   "host": "worldnewsandtravel.com",
-  "cqcounter": "http://cqcounter.com/whois/www/worldnewsandtravel.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/9a0/worldnewsandtravel.com.gif"
+  }
 },
 {
   "ip": "65.61.127.182",
@@ -1336,7 +1401,9 @@
 {
   "ip": "65.218.91.9",
   "host": "rolling-in-rapids.com",
-  "cqcounter": "http://cqcounter.com/whois/www/rolling-in-rapids.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/c5c/rolling-in-rapids.com.gif"
+  }
 },
 {
   "ip": "65.218.91.9",
@@ -1435,7 +1502,9 @@
 {
   "ip": "66.45.179.200",
   "host": "foodwineandsuch.com",
-  "cqcounter": "http://cqcounter.com/whois/www/foodwineandsuch.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/170/foodwineandsuch.com.gif"
+  }
 },
 {
   "ip": "66.45.179.201",
@@ -1505,7 +1574,9 @@
 {
   "ip": "66.45.179.209",
   "host": "vejaaeuropa.com",
-  "cqcounter": "http://cqcounter.com/whois/www/vejaaeuropa.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/439/vejaaeuropa.com.gif"
+  }
 },
 {
   "ip": "66.45.179.210",
@@ -1784,7 +1855,9 @@
 {
   "ip": "66.104.173.173",
   "host": "worldfeedstoday.com",
-  "cqcounter": "http://cqcounter.com/whois/www/worldfeedstoday.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/554/worldfeedstoday.com.gif"
+  }
 },
 {
   "ip": "66.104.173.175",
@@ -1827,7 +1900,9 @@
 {
   "ip": "66.104.173.179",
   "host": "newsforthetech.com",
-  "cqcounter": "http://cqcounter.com/whois/www/newsforthetech.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/553/newsforthetech.com.gif"
+  }
 },
 {
   "ip": "66.104.173.180",
@@ -1887,7 +1962,13 @@
   "commsType": "jar-content-transport",
   "commsAt": [
     "https://web.archive.org/web/20110202095534/http://baocontact.com/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "",
+    "img": "broken",
+    "imgUrl": "http://dlcache.com/images/f9c/baocontact.com.gif",
+    "imgDate": "2011-06-06T15:51"
+  }
 },
 {
   "ip": "66.104.173.186",
@@ -1962,7 +2043,10 @@
   "commsUrl": "http://www.tri-deportes.com/badminton.jar",
   "commsAt": [
     "https://web.archive.org/web/20110505174308/http://www.tri-deportes.com/"
-  ]
+  ],
+  "cqcounter": {
+    "img": "404"
+  }
 },
 {
   "ip": "66.104.175.40",
@@ -2005,7 +2089,10 @@
   "host": "rollinsnetwork.com",
   "archive": "https://web.archive.org/web/20111129013633/http://rollinsnetwork.com/",
   "commsType": "cgi",
-  "commsUrl": "https://sslrollins.rollinsnetwork.com/cgi-bin/network.cgi"
+  "commsUrl": "https://sslrollins.rollinsnetwork.com/cgi-bin/network.cgi",
+  "cqcounter": {
+    "img": "blank"
+  }
 },
 {
   "ip": "66.104.175.46",
@@ -2211,7 +2298,9 @@
   "ip": "66.175.106.148",
   "host": "activegaminginfo.com",
   "archive": "https://web.archive.org/web/20110208113503/http://activegaminginfo.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/activegaminginfo.com.html",
+  "cqcounter": {
+    "img": "encoding"
+  },
   "comms": "https://web.archive.org/web/20110202130304/http://activegaminginfo.com/gaming.jar",
   "commsType": "jar-content-transport",
   "commsAt": [
@@ -2354,7 +2443,11 @@
   "ip": "66.237.236.235",
   "host": "persephneintl.com",
   "archive": "https://web.archive.org/web/20130620032026/http://persephneintl.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/persephneintl.com.html",
+  "cqcounter": {
+    "title": "Persephne International",
+    "imgUrl": "http://dlcache.com/images/303/persephneintl.com.gif",
+    "imgDate": "2011-06-12T01:47"
+  },
   "commsType": "jar",
   "commsUrl": "http://persephneintl.com/business.jar",
   "commsAt": [
@@ -2418,7 +2511,11 @@
   "ip": "66.237.236.243",
   "host": "mygadgettech.com",
   "archive": "https://web.archive.org/web/20091229181141/http://www.mygadgettech.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/mygadgettech.com.html",
+  "cqcounter": {
+    "title": "",
+    "imgUrl": "http://dlcache.com/images/5ab/mygadgettech.com.gif",
+    "imgDate": "2011-06-19T07:39"
+  },
   "commsType": "cgi",
   "commsUrl": "https://secure.mygadgettech.com/cgi-bin/hurry.cgi"
 },
@@ -2512,7 +2609,9 @@
 {
   "ip": "69.84.156.70",
   "host": "theventurenews.info",
-  "cqcounter": "http://cqcounter.com/whois/www/theventurenews.info.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/a0c/theventurenews.info.gif"
+  }
 },
 {
   "ip": "69.84.156.71",
@@ -2539,7 +2638,12 @@
   "host": "qsnnews.com",
   "comms": "https://web.archive.org/web/20110201191808/http://qsnnews.com/headlines.jar",
   "commsType": "jar-js-content-transport",
-  "source": "anonymous-data-source-1"
+  "source": "anonymous-data-source-1",
+  "cqcounter": {
+    "title": "QSN News",
+    "imgUrl": "http://dlcache.com/images/050/qsnnews.com.gif",
+    "imgDate": "2011-07-09T10:10"
+  }
 },
 {
   "ip": "69.84.156.74",
@@ -2575,7 +2679,9 @@
 {
   "ip": "69.84.156.80",
   "host": "noticiasdenuestromundo.com",
-  "cqcounter": "http://cqcounter.com/whois/www/noticiasdenuestromundo.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/26e/noticiasdenuestromundo.com.gif"
+  }
 },
 {
   "ip": "69.84.156.82",
@@ -2597,17 +2703,23 @@
 {
   "ip": "69.84.156.84",
   "host": "focusonbokeh.com",
-  "cqcounter": "http://cqcounter.com/whois/www/focusonbokeh.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/2d0/focusonbokeh.com.gif"
+  }
 },
 {
   "ip": "69.84.156.85",
   "host": "classic-rocktopia.com",
-  "cqcounter": "http://cqcounter.com/whois/www/classic-rocktopia.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/100/classic-rocktopia.com.gif"
+  }
 },
 {
   "ip": "69.84.156.87",
   "host": "i7diver.com",
-  "cqcounter": "http://cqcounter.com/whois/www/i7diver.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/897/i7diver.com.gif"
+  }
 },
 {
   "ip": "69.84.156.88",
@@ -2838,7 +2950,13 @@
   "host": "thesportsdispatch.com",
   "comms": "https://web.archive.org/web/20110208153652/http://thesportsdispatch.com/athletes.jar",
   "commsType": "jar-password-only",
-  "source": "anonymous-data-source-1"
+  "source": "anonymous-data-source-1",
+  "cqcounter": {
+    "title": "Title",
+    "img": "blank",
+    "imgUrl": "http://dlcache.com/images/028/thesportsdispatch.com.gif",
+    "imgDate": "2011-06-15T06:41"
+  }
 },
 {
   "ip": "72.34.53.174",
@@ -2954,10 +3072,12 @@
 {
   "ip": "74.116.72.238",
   "host": "pohandakhbar.com",
-  "cqcounter": "http://cqcounter.com/whois/www/pohandakhbar.com.html",
   "dnsA20110203": [
     "69.74.45.78"
-  ]
+  ],
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/2b7/pohandakhbar.com.gif"
+  }
 },
 {
   "ip": "74.116.72.239",
@@ -2988,10 +3108,12 @@
 {
   "ip": "74.116.72.241",
   "host": "itechnewstoday.com",
-  "cqcounter": "http://cqcounter.com/whois/www/itechnewstoday.com.html",
   "dnsA20110203": [
     "68.178.232.100"
-  ]
+  ],
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/8c3/itechnewstoday.com.gif"
+  }
 },
 {
   "ip": "74.116.72.242",
@@ -3006,18 +3128,22 @@
 {
   "ip": "74.116.72.243",
   "host": "waronfilmonline.com",
-  "cqcounter": "http://cqcounter.com/whois/www/waronfilmonline.com.html",
   "dnsA20110203": [
     "69.74.45.83"
-  ]
+  ],
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/6d5/waronfilmonline.com.gif"
+  }
 },
 {
   "ip": "74.116.72.244",
   "host": "arborstribune.org",
-  "cqcounter": "http://cqcounter.com/whois/www/arborstribune.org.html",
   "dnsA20110203": [
     "69.74.45.84"
-  ]
+  ],
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/85d/arborstribune.org.gif"
+  }
 },
 {
   "ip": "74.116.72.246",
@@ -3048,10 +3174,12 @@
 {
   "ip": "74.116.72.248",
   "host": "kioni-sailing.com",
-  "cqcounter": "http://cqcounter.com/whois/www/kioni-sailing.com.html",
   "dnsA20110203": [
     "69.74.45.88"
-  ]
+  ],
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/65c/kioni-sailing.com.gif"
+  }
 },
 {
   "ip": "74.116.72.249",
@@ -3142,7 +3270,9 @@
 {
   "ip": "74.254.12.170 ",
   "host": "greek-news.info",
-  "cqcounter": "http://cqcounter.com/whois/www/greek-news.info.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/e11/greek-news.info.gif"
+  }
 },
 {
   "ip": "74.254.12.171",
@@ -3207,7 +3337,9 @@
 {
   "ip": "74.254.12.187",
   "host": "efiinvestment.com",
-  "cqcounter": "http://cqcounter.com/whois/www/efiinvestment.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/11f/efiinvestment.com.gif"
+  }
 },
 {
   "ip": "74.254.12.188",
@@ -3378,7 +3510,11 @@
   "ip": "199.19.110.7",
   "host": "russiansportsworld.com",
   "archive": "https://web.archive.org/web/20100331193337/http://www.russiansportsworld.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/russiansportsworld.com.html",
+  "cqcounter": {
+    "title": "Русский мир спорта",
+    "imgUrl": "http://dlcache.com/images/085/russiansportsworld.com.gif",
+    "imgDate": "2011-06-08T03:31"
+  },
   "comms": "https://web.archive.org/web/20110207171201/http://russiansportsworld.com/snowboard.js",
   "commsType": "js-password-only",
   "dnsA20110203": [
@@ -3401,11 +3537,13 @@
 {
   "ip": "199.19.110.7",
   "host": "urbestbod.com",
-  "cqcounter": "http://cqcounter.com/whois/www/urbestbod.com.html",
   "dnsA20110203": [
     "74.200.252.212"
   ],
-  "commsType": "cgi"
+  "commsType": "cgi",
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/917/urbestbod.com.gif"
+  }
 },
 {
   "ip": "199.85.212.104",
@@ -3648,7 +3786,12 @@
   "host": "reggaestreamofsounds.com",
   "comms": "https://web.archive.org/web/20110202155825/http://reggaestreamofsounds.com/itunes.jar",
   "commsType": "jar-content-transport",
-  "source": "anonymous-data-source-1"
+  "source": "anonymous-data-source-1",
+  "cqcounter": {
+    "title": "Reggae - A stream of sounds!",
+    "imgUrl": "http://dlcache.com/images/0e7/reggaestreamofsounds.com.gif",
+    "imgDate": "2011-05-31T03:18"
+  }
 },
 {
   "ip": "204.176.38.159",
@@ -3681,7 +3824,10 @@
   "commsUrl": "http://www.cubriendonoticias.com/cubriendo.jar",
   "commsAt": [
     "https://web.archive.org/web/20110930125207/http://www.cubriendonoticias.com/"
-  ]
+  ],
+  "cqcounter": {
+    "img": "404"
+  }
 },
 {
   "ip": "204.176.39.100",
@@ -3853,7 +3999,12 @@
   "commsUrl": "http://eldirectoriodenegocios.com/travel.js",
   "commsAt": [
     "https://web.archive.org/web/20110128085943/http://eldirectoriodenegocios.com/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "",
+    "imgUrl": "http://dlcache.com/images/24b/eldirectoriodenegocios.com.gif",
+    "imgDate": "2011-07-06T21:45"
+  }
 },
 {
   "ip": "207.150.191.68",
@@ -3870,7 +4021,11 @@
   "ip": "207.150.191.68",
   "host": "kickofffootballnews.com",
   "archive": "https://web.archive.org/web/20100512232600/http://kickofffootballnews.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/kickofffootballnews.com.html",
+  "cqcounter": {
+    "title": "Kick Off Football News",
+    "imgUrl": "http://dlcache.com/images/14f/kickofffootballnews.com.gif",
+    "imgDate": "2011-07-03T21:14"
+  },
   "commsAt": [
     "http://kickofffootballnews.com/login.html"
   ]
@@ -3931,7 +4086,6 @@
   "ip": "207.210.250.131",
   "host": "starrynightnews.com",
   "archive": "https://web.archive.org/web/20110207161542/http://starrynightnews.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/starrynightnews.com.html",
   "comms": "https://web.archive.org/web/20110207161737/http://starrynightnews.com/snn.js",
   "commsType": "js-polling-xml",
   "commsAt": [
@@ -4022,7 +4176,9 @@
 {
   "ip": "207.210.250.142",
   "host": "russiaupdate.com",
-  "cqcounter": "http://cqcounter.com/whois/www/russiaupdate.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/aa3/russiaupdate.com.gif"
+  }
 },
 {
   "ip": "207.210.250.143",
@@ -4054,7 +4210,9 @@
 {
   "ip": "207.210.250.148",
   "host": "classicalmusic4arab.com",
-  "cqcounter": "http://cqcounter.com/whois/www/classicalmusic4arab.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/610/classicalmusic4arab.com.gif"
+  }
 },
 {
   "ip": "207.210.250.149",
@@ -4094,7 +4252,9 @@
 {
   "ip": "207.210.250.154",
   "host": "news-unlimited.info",
-  "cqcounter": "http://cqcounter.com/whois/www/news-unlimited.info.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/33c/news-unlimited.info.gif"
+  }
 },
 {
   "ip": "208.93.112.105",
@@ -4120,34 +4280,48 @@
   "ip": "208.93.112.108",
   "host": "nbanewsroundup.com",
   "archive": "https://web.archive.org/web/20130704042538/http://nbanewsroundup.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/nbanewsroundup.com.html",
+  "cqcounter": {
+    "title": "NBA News Roundup",
+    "imgUrl": "http://dlcache.com/images/a6f/nbanewsroundup.com.gif",
+    "imgDate": "2011-06-05T02:41"
+  },
   "commsType": "cgi",
   "commsUrl": "https://members.nbanewsroundup.com/cgi-bin/subscriber.cgi"
 },
 {
   "ip": "208.93.112.110",
   "host": "luxuryfive.net",
-  "cqcounter": "http://cqcounter.com/whois/www/luxuryfive.net.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/734/luxuryfive.net.gif"
+  }
 },
 {
   "ip": "208.93.112.111",
   "host": "topfootballnewsonline.com",
-  "cqcounter": "http://cqcounter.com/whois/www/topfootballnewsonline.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/562/topfootballnewsonline.com.gif"
+  }
 },
 {
   "ip": "208.93.112.112",
   "host": "todaysportscores.com",
-  "cqcounter": "http://cqcounter.com/whois/www/todaysportscores.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/f72/todaysportscores.com.gif"
+  }
 },
 {
   "ip": "208.93.112.114",
   "host": "dynamicworldnews.com",
-  "cqcounter": "http://cqcounter.com/whois/www/dynamicworldnews.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/117/dynamicworldnews.com.gif"
+  }
 },
 {
   "ip": "208.93.112.116",
   "host": "gazingvoyage.com",
-  "cqcounter": "http://cqcounter.com/whois/www/gazingvoyage.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/e3a/gazingvoyage.com.gif"
+  }
 },
 {
   "ip": "208.93.112.120",
@@ -4159,7 +4333,12 @@
   "commsAt": [
     "https://web.archive.org/web/20110501153849/http://www.dailydelivery.info/",
     "http://www.dailydelivery.info/login.html"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Tägliche Lieferung",
+    "imgUrl": "http://dlcache.com/images/d77/dailydelivery.info.gif",
+    "imgDate": "2011-06-14T23:27"
+  }
 },
 {
   "ip": "208.93.112.121",
@@ -4186,12 +4365,18 @@
 {
   "ip": "208.93.112.123",
   "host": "garundipost.com",
-  "cqcounter": "http://cqcounter.com/whois/www/garundipost.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/924/garundipost.com.gif"
+  }
 },
 {
   "ip": "208.93.112.124",
   "host": "tussolucionesfinancieras.com",
-  "cqcounter": "http://cqcounter.com/whois/www/tussolucionesfinancieras.com.html",
+  "cqcounter": {
+    "title": "Tus Soluciones Financieras",
+    "imgUrl": "http://dlcache.com/images/547/tussolucionesfinancieras.com.gif",
+    "imgDate": "2011-07-08T16:33"
+  },
   "source": "anonymous-data-source-1"
 },
 {
@@ -4434,7 +4619,6 @@
   "ip": "209.162.192.49",
   "host": "rastadirect.net",
   "archive": "https://web.archive.org/web/20100429002010/http://rastadirect.net/",
-  "cqcounter": "http://cqcounter.com/site/rastadirect.net.html",
   "comms": "https://web.archive.org/web/20110106225504/http://rastadirect.net/africa.jar",
   "commsType": "jar-slideshow",
   "dnsA20110203": [
@@ -4453,7 +4637,6 @@
   "ip": "209.162.192.54",
   "host": "tutkulu-turu.com",
   "archive": "https://web.archive.org/web/20110129065840id_/http://tutkulu-turu.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/tutkulu-turu.com.html",
   "commsAt": [
     "/login.html"
   ]
@@ -4527,7 +4710,12 @@
   "ip": "210.80.75.41",
   "host": "multinews-33.com",
   "comms": "https://web.archive.org/web/20110203051151/http://multinews-33.com/MultiNews.jar",
-  "commsType": "jar-content-transport"
+  "commsType": "jar-content-transport",
+  "cqcounter": {
+    "title": "MultiNews-33",
+    "imgUrl": "http://dlcache.com/images/91f/multinews-33.com.gif",
+    "imgDate": "2011-06-18T00:34"
+  }
 },
 {
   "ip": "210.80.75.42",
@@ -4621,7 +4809,9 @@
 {
   "ip": "210.80.75.53",
   "host": "sportsman-elite.com",
-  "cqcounter": "http://cqcounter.com/whois/www/sportsman-elite.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/14c/sportsman-elite.com.gif"
+  }
 },
 {
   "ip": "210.80.75.54",
@@ -4632,7 +4822,10 @@
   "commsUrl": "http://www.antique-auto.org/antique.jar",
   "commsAt": [
     "https://web.archive.org/web/20110114065704/http://www.antique-auto.org/"
-  ]
+  ],
+  "cqcounter": {
+    "img": "404"
+  }
 },
 {
   "ip": "210.80.75.55",
@@ -4657,7 +4850,9 @@
 {
   "ip": "210.80.75.59",
   "host": "goldeportesnoticias.com",
-  "cqcounter": "http://cqcounter.com/whois/www/goldeportesnoticias.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/8d3/goldeportesnoticias.com.gif"
+  }
 },
 {
   "ip": "210.80.75.60",
@@ -4709,7 +4904,10 @@
   "commsUrl": "http://saktimarsgolf.com/golf.jar",
   "commsAt": [
     "https://web.archive.org/web/20081202070949/http://saktimarsgolf.com/"
-  ]
+  ],
+  "cqcounter": {
+    "img": "blank"
+  }
 },
 {
   "ip": "212.4.16.245",
@@ -4964,12 +5162,14 @@
   "ip": "212.209.74.122",
   "host": "atthemovies.biz",
   "archive": "https://web.archive.org/web/20110709152844/http://www.atthemovies.biz/",
-  "cqcounter": "http://cqcounter.com/whois/www/atthemovies.biz.html",
   "commsType": "jar",
   "commsUrl": "http://www.atthemovies.biz/movieslides.jar",
   "commsAt": [
     "https://web.archive.org/web/20110709152844/http://www.atthemovies.biz/"
-  ]
+  ],
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/23c/atthemovies.biz.gif"
+  }
 },
 {
   "ip": "212.209.74.123",
@@ -4984,7 +5184,9 @@
 {
   "ip": "212.209.74.124",
   "host": "urouttahere.com",
-  "cqcounter": "http://cqcounter.com/whois/www/urouttahere.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/a98/urouttahere.com.gif"
+  }
 },
 {
   "ip": "212.209.74.125",
@@ -5175,7 +5377,9 @@
 {
   "ip": "212.209.90.72",
   "host": "talkingpointnews.info",
-  "cqcounter": "http://cqcounter.com/whois/www/talkingpointnews.info.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/131/talkingpointnews.info.gif"
+  }
 },
 {
   "ip": "212.209.90.74",
@@ -5190,7 +5394,9 @@
 {
   "ip": "212.209.90.75",
   "host": "prebitinvestment.com",
-  "cqcounter": "http://cqcounter.com/whois/www/prebitinvestment.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/b09/prebitinvestment.com.gif"
+  }
 },
 {
   "ip": "212.209.90.77",
@@ -5412,7 +5618,11 @@
   "ip": "216.93.248.194",
   "host": "tech-geek-news.com",
   "archive": "https://web.archive.org/web/20101020043712/http://tech-geek-news.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/tech-geek-news.com.html",
+  "cqcounter": {
+    "title": "التكنولوجيا المهوس الأخبار",
+    "imgUrl": "http://dlcache.com/images/1a7/tech-geek-news.com.gif",
+    "imgDate": "2011-06-24T16:06"
+  },
   "commsType": "js",
   "commsUrl": "http://tech-geek-news.com/techgeek.js",
   "commsAt": [
@@ -5544,7 +5754,11 @@
   "ip": "216.104.38.114",
   "host": "wahidfutbol.com",
   "archive": "https://web.archive.org/web/20110202203450/http://wahidfutbol.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/wahidfutbol.com.html",
+  "cqcounter": {
+    "title": "index",
+    "imgUrl": "http://dlcache.com/images/987/wahidfutbol.com.gif",
+    "imgDate": "2011-06-28T15:25"
+  },
   "comms": "https://web.archive.org/web/20110202203517/http://wahidfutbol.com/wahid.js",
   "commsType": "js-password-only",
   "commsAt": [
@@ -5569,28 +5783,36 @@
 {
   "ip": "216.105.98.134",
   "host": "fuenteneta.com",
-  "cqcounter": "http://cqcounter.com/whois/www/fuenteneta.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/a4c/fuenteneta.com.gif"
+  }
 },
 {
   "ip": "216.105.98.135",
   "host": "ilat-news.com",
-  "cqcounter": "http://cqcounter.com/whois/www/ilat-news.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/ac8/ilat-news.com.gif"
+  }
 },
 {
   "ip": "216.105.98.136",
   "host": "etherealinspirations.net",
-  "cqcounter": "http://cqcounter.com/whois/www/etherealinspirations.net.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/d36/etherealinspirations.net.gif"
+  }
 },
 {
   "ip": "216.105.98.137",
   "host": "the-news-zone.com",
   "archive": "https://web.archive.org/web/20130814194744/http://the-news-zone.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/the-news-zone.com.html",
   "commsType": "jar",
   "commsUrl": "http://the-news-zone.com/flowers.jar",
   "commsAt": [
     "https://web.archive.org/web/20130814194744/http://the-news-zone.com"
-  ]
+  ],
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/380/the-news-zone.com.gif"
+  }
 },
 {
   "ip": "216.105.98.139",
@@ -5606,7 +5828,11 @@
   "ip": "216.105.98.140",
   "host": "uaeshoppingspree.com",
   "archive": "https://web.archive.org/web/20130521064536/http://www.uaeshoppingspree.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/uaeshoppingspree.com.html",
+  "cqcounter": {
+    "title": "UAE Shopping Spree",
+    "imgUrl": "http://dlcache.com/images/c70/uaeshoppingspree.com.gif",
+    "imgDate": "2011-06-09T11:37"
+  },
   "commsType": "jar",
   "commsUrl": "http://www.uaeshoppingspree.com/shop.jar",
   "commsAt": [
@@ -5621,13 +5847,23 @@
   "commsUrl": "http://www.garanziadellasicurezza.com/garanzia.jar",
   "commsAt": [
     "https://web.archive.org/web/20110424044637/http://www.garanziadellasicurezza.com:80/"
-  ]
+  ],
+  "cqcounter": {
+    "title": "Garanzia Della Sicurezza",
+    "img": "pixel",
+    "imgUrl": "http://dlcache.com/images/5df/garanziadellasicurezza.com.gif",
+    "imgDate": "2026-11-27T14:57"
+  }
 },
 {
   "ip": "216.105.98.145",
   "host": "montanismoaventura.com",
   "archive": "https://web.archive.org/web/20120429042725/http://montanismoaventura.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/montanismoaventura.com.html",
+  "cqcounter": {
+    "title": "www.montanismoaventura.com",
+    "imgUrl": "http://dlcache.com/images/7fe/montanismoaventura.com.gif",
+    "imgDate": "2011-07-03T03:22"
+  },
   "commsType": "js",
   "commsUrl": "http://montanismoaventura.com/path.js",
   "commsAt": [
@@ -5637,7 +5873,9 @@
 {
   "ip": "216.105.98.146",
   "host": "large-format-news.com",
-  "cqcounter": "http://cqcounter.com/whois/www/large-format-news.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/384/large-format-news.com.gif"
+  }
 },
 {
   "ip": "216.105.98.147",
@@ -5655,27 +5893,42 @@
 {
   "ip": "216.105.98.148",
   "host": "teclafinance.com",
-  "cqcounter": "http://cqcounter.com/whois/www/teclafinance.com.html"
+  "cqcounter": {
+    "img": "encoding",
+    "imgUrl": "http://dlcache.com/images/490/teclafinance.com.gif"
+  }
 },
 {
   "ip": "216.105.98.149",
   "host": "entreman.com",
   "archive": "https://web.archive.org/web/20110128212738/http://entreman.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/entreman.com.html",
+  "cqcounter": {
+    "title": "Entreman",
+    "imgUrl": "http://dlcache.com/images/442/entreman.com.gif",
+    "imgDate": "2011-07-09T23:47"
+  },
   "commsType": "cgi",
   "commsUrl": "https://secure.entreman.com/cgi-bin/login.cgi"
 },
 {
   "ip": "216.105.98.151",
   "host": "the3pointer.com",
-  "cqcounter": "http://cqcounter.com/whois/www/the3pointer.com.html",
+  "cqcounter": {
+    "title": "The 3 Pointer",
+    "imgUrl": "http://dlcache.com/images/ac7/the3pointer.com.gif",
+    "imgDate": "2011-06-18T12:26"
+  },
   "source": "anonymous-data-source-1"
 },
 {
   "ip": "216.105.98.152",
   "host": "modernarabicnews.com",
   "archive": "https://web.archive.org/web/20130620020250/http://modernarabicnews.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/modernarabicnews.com.html",
+  "cqcounter": {
+    "title": "أخبار عربية حديثة قياسي",
+    "imgUrl": "http://dlcache.com/images/688/modernarabicnews.com.gif",
+    "imgDate": "2011-06-21T03:19"
+  },
   "comms": "https://web.archive.org/web/20131127031550/http://modernarabicnews.com/news.jar",
   "commsType": "jar-js-content-transport",
   "commsAt": [
@@ -5685,7 +5938,9 @@
 {
   "ip": "216.105.98.153",
   "host": "global-headlines.com",
-  "cqcounter": "http://cqcounter.com/whois/www/global-headlines.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/34a/global-headlines.com.gif"
+  }
 },
 {
   "ip": "216.105.98.154",
@@ -5712,17 +5967,25 @@
 {
   "ip": "216.105.98.157",
   "host": "delacorne.com",
-  "cqcounter": "http://cqcounter.com/whois/www/delacorne.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/c53/delacorne.com.gif"
+  }
 },
 {
   "ip": "216.105.98.158",
   "host": "econfutures.com",
-  "cqcounter": "http://cqcounter.com/whois/www/econfutures.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/1f8/econfutures.com.gif"
+  }
 },
 {
   "ip": "219.90.61.105",
   "host": "victoriafamanews.com",
-  "cqcounter": "http://cqcounter.com/whois/www/victoriafamanews.com.html",
+  "cqcounter": {
+    "title": "Victoria Fama News",
+    "imgUrl": "http://dlcache.com/images/961/victoriafamanews.com.gif",
+    "imgDate": "2011-06-05T00:18"
+  },
   "source": "anonymous-data-source-1"
 },
 {
@@ -5740,7 +6003,6 @@
   "ip": "219.90.61.107",
   "host": "the-meridian.net",
   "archive": "https://web.archive.org/web/20101230040257id_/http://the-meridian.net/",
-  "cqcounter": "http://cqcounter.com/whois/www/the-meridian.net.html",
   "comms": "https://web.archive.org/web/20101230041439/http://the-meridian.net/the-meridian.swf",
   "source": "anonymous-data-source-1",
   "commsType": "swf",
@@ -5823,7 +6085,9 @@
 {
   "ip": "219.90.61.119",
   "host": "aviation-navigation.com",
-  "cqcounter": "http://cqcounter.com/whois/www/aviation-navigation.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/e74/aviation-navigation.com.gif"
+  }
 },
 {
   "ip": "219.90.61.120",
@@ -5886,7 +6150,6 @@
   "ip": "219.90.62.232",
   "host": "race26point2.com",
   "archive": "https://web.archive.org/web/20110202020622id_/http://race26point2.com/",
-  "cqcounter": "http://cqcounter.com/whois/www/race26point2.com.html",
   "commsType": "cgi",
   "commsUrl": "https://secure.race26point2.com/cgi-bin/foot.cgi"
 },
@@ -5907,7 +6170,9 @@
 {
   "ip": "219.90.62.235",
   "host": "ordenpolicial.com",
-  "cqcounter": "http://cqcounter.com/whois/www/ordenpolicial.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/2fd/ordenpolicial.com.gif"
+  }
 },
 {
   "ip": "219.90.62.237",
@@ -5929,7 +6194,9 @@
 {
   "ip": "219.90.62.240",
   "host": "cityworldnewsnow.com",
-  "cqcounter": "http://cqcounter.com/whois/www/cityworldnewsnow.com.html"
+  "cqcounter": {
+    "imgUrl": "http://dlcache.com/images/fd0/cityworldnewsnow.com.gif"
+  }
 },
 {
   "ip": "219.90.62.241",
